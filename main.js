@@ -1,5 +1,7 @@
 import { BANK, CATS, LEVELS, TRIGGERS, CANON_COURSES, BUZZER_CLUES } from './questions.js';
 
+const BANK_RANGES = [[0, 257], [258, 521], [522, 785], [786, 1049], [1050, 1313], [1314, 1576]];
+
 const app = document.getElementById('app');
 const todayKey = () => { const now = new Date(); return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`; };
 const escapeHTML = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
@@ -14,6 +16,7 @@ store.canonMastery = store.canonMastery || {};
 store.canonStudied = store.canonStudied || {};
 store.canonCurrent = store.canonCurrent || {};
 store.level = Number.isInteger(store.level) ? store.level : 2;
+store.banks = Array.isArray(store.banks) ? [...new Set(store.banks.filter((i) => Number.isInteger(i) && i >= 0 && i < BANK_RANGES.length))] : [0];
 store.name = store.name || 'You';
 const clampAudio = (value, fallback) => {
   const number = Number(value);
@@ -80,6 +83,16 @@ document.addEventListener('pointerdown', () => {
 
 function save() {
   localStorage.setItem('tt-save', JSON.stringify(store));
+}
+
+function bankRows() {
+  if (!store.banks.length) return BANK;
+  return BANK.filter((q) => store.banks.some((bank) => q.id >= BANK_RANGES[bank][0] && q.id <= BANK_RANGES[bank][1]));
+}
+
+function bankPool(matches) {
+  const rows = bankRows().filter(matches);
+  return rows.length ? rows : BANK.filter(matches);
 }
 
 function play(name) {
@@ -317,10 +330,17 @@ function home() {
     const icons = ['globe', 'history', 'flask', 'literature', 'arts', 'sports'];
     return `<button class="course-row" data-go="category" data-arg="${ci}"><span class="course-row-icon">${icon(icons[ci], 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${qs.length} Qs</span></button>`;
   }).join('');
+  const bankChips = BANK_RANGES.map(([start, end], i) => {
+    const total = end - start + 1;
+    let done = 0;
+    for (let id = start; id <= end; id++) if (completionIds.has(id)) done++;
+    return `<button class="level-chip-option bank-chip ${store.banks.includes(i) ? 'selected' : ''}" data-bank="${i}">Bank ${i + 1} <small>${Math.round(done / total * 100)}%</small></button>`;
+  }).join('');
   show(`<header class="home-top"><div class="brand-title">Trivia <span>Trainer</span></div>
       <div class="home-tools"><div class="streak-chip"><span class="flame">♨</span>${store.streak.count ? `${store.streak.count}-day streak` : 'Start a streak'}</div>
       <label class="level-chip"><span>Level:</span><select id="levelSelect" aria-label="Difficulty">${LEVELS.map((level, i) => `<option value="${i}" ${store.level === i ? 'selected' : ''}>${level}</option>`).join('')}</select><span>▾</span></label></div>
       <p class="home-tagline">Train like the <b>best players</b> train.</p>
+      <div class="bank-picker"><div class="level-chips bank-chips"><button class="level-chip-option ${store.banks.length === BANK_RANGES.length ? 'selected' : ''}" id="bankAll">All</button>${bankChips}</div><p class="bank-note">Pick a bank and master it — or add banks together.</p></div>
     </header>
     <section class="today-card"><div class="today-head"><span>TODAY’S TRAINING</span><b>${doneCount} of 3 done</b></div>
       ${steps.map((step, i) => {
@@ -345,6 +365,14 @@ function home() {
   });
   const picker = document.getElementById('levelSelect');
   if (picker) picker.onchange = () => { store.level = Number(picker.value); save(); };
+  app.querySelectorAll('[data-bank]').forEach((chip) => (chip.onclick = () => {
+    const bank = Number(chip.dataset.bank);
+    store.banks = store.banks.includes(bank) ? store.banks.filter((i) => i !== bank) : [...store.banks, bank].sort((a, b) => a - b);
+    save();
+    home();
+  }));
+  const allChip = document.getElementById('bankAll');
+  if (allChip) allChip.onclick = () => { store.banks = BANK_RANGES.map((_, i) => i); save(); home(); };
 }
 
 function allCourses() {
@@ -392,7 +420,7 @@ function runSolo(arg = '', untimed = false) {
   const parts = String(arg).split(',');
   const c = parts[0] === '' ? NaN : Number(parts[0]);
   const l = parts[1] === undefined ? Number(store.level) : parts[1] === '' ? NaN : Number(parts[1]);
-  const pool = BANK.filter((q) => (Number.isNaN(c) || q.c === c) && (Number.isNaN(l) || q.l === l));
+  const pool = bankPool((q) => (Number.isNaN(c) || q.c === c) && (Number.isNaN(l) || q.l === l));
   const questions = shuffle(pool).slice(0, 5);
   let index = 0, score = 0, streak = 0, bestStreak = 0;
   const next = () => {
@@ -416,7 +444,7 @@ function mixedRun() {
 }
 
 function runMixed(untimed = false) {
-  const questions = shuffle(CATS.flatMap((_, ci) => shuffle(BANK.filter((q) => q.c === ci)).slice(0, 2)));
+  const questions = shuffle(CATS.flatMap((_, ci) => shuffle(bankPool((q) => q.c === ci)).slice(0, 2)));
   const runStats = CATS.map(() => ({ r: 0, n: 0 }));
   let index = 0, score = 0, streak = 0, bestStreak = 0;
   const next = () => {
@@ -587,7 +615,7 @@ function misses(categoryIndex = null) {
 }
 
 function pavlovItems() {
-  const bankTriggers = BANK.filter((q) => q.f === 'P').map((q) => ({ ...q, prompt: q.q, source: 'Pavlov Sprint' }));
+  const bankTriggers = bankPool((q) => q.f === 'P').map((q) => ({ ...q, prompt: q.q, source: 'Pavlov Sprint' }));
   const categoryMap = [3, 1, 2, 0, 1, 1, 1, 0, 1, 2, 1, 4];
   const extra = TRIGGERS.map(([prompt, answer], i) => {
     const c = categoryMap[i];
@@ -803,7 +831,8 @@ const BOTS = [['Ada', 0.8], ['Niels', 0.65]];
 function startMatch() {
   const chosen = store.matchCategory;
   const level = Number.isInteger(store.matchLevel) ? store.matchLevel : store.level;
-  const pool = BANK.filter((q) => (chosen < 0 || q.c === chosen) && q.l === level);
+  const inBank = bankRows().filter((q) => (chosen < 0 || q.c === chosen) && q.l === level);
+  const pool = inBank.length ? inBank : BANK.filter((q) => (chosen < 0 || q.c === chosen) && q.l === level);
   const questions = shuffle(pool.length ? pool : BANK.filter((q) => chosen < 0 || q.c === chosen)).slice(0, 6);
   const matchBots = BOTS.slice(0, store.botCount ?? 2);
   const scores = { [store.name]: 0, ...Object.fromEntries(matchBots.map(([name]) => [name, 0])) };
@@ -860,7 +889,7 @@ function startMatch() {
 
 function group() {
   const teams = [0, 0, 0];
-  const questions = shuffle(BANK);
+  const questions = shuffle(bankRows());
   let index = 0, revealed = false;
   let recordedTeams = new Set();
   const render = () => {
@@ -895,7 +924,7 @@ function boardRun() {
       position = (position + roll) % 12; turns++;
       const c = position % 6;
       render(`You rolled ${roll}. Landed on ${CATS[c]}.`);
-      later(() => ask(pick(BANK.filter((q) => q.c === c)), { title: 'Board Run', time: 15, source: 'Board Run', active: 'drills', done: (correct) => {
+      later(() => ask(pick(bankPool((q) => q.c === c)), { title: 'Board Run', time: 15, source: 'Board Run', active: 'drills', done: (correct) => {
         if (correct) wedges.add(c);
         if (wedges.size === CATS.length) return resultScreen('Board Run complete', `<div class="result-number">6/6</div><p>category badges · ${turns} turns</p>`, boardRun, 'drills');
         render(correct ? `${CATS[c]} badge earned.` : 'Not this time. Roll again.');
