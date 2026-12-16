@@ -327,7 +327,7 @@ function home() {
   const categories = CATS.map((name, ci) => {
     const qs = BANK.filter((q) => q.c === ci);
     const completed = qs.filter((q) => completionIds.has(q.id)).length;
-    const icons = ['globe', 'history', 'flask', 'literature', 'arts', 'sports'];
+    const icons = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match'];
     return `<button class="course-row" data-go="category" data-arg="${ci}"><span class="course-row-icon">${icon(icons[ci], 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${qs.length} Qs</span></button>`;
   }).join('');
   const bankChips = BANK_RANGES.map(([start, end], i) => {
@@ -380,7 +380,7 @@ function allCourses() {
   const rows = CATS.map((name, ci) => {
     const questions = BANK.filter((q) => q.c === ci);
     const completed = questions.filter((q) => completionIds.has(q.id)).length;
-    const glyph = ['globe', 'history', 'flask', 'literature', 'arts', 'sports'][ci];
+    const glyph = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match'][ci];
     return `<button class="course-row" data-go="category" data-arg="${ci}"><span class="course-row-icon">${icon(glyph, 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${questions.length ? completed / questions.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${questions.length} Qs</span></button>`;
   }).join('');
   show(`${screenHeader('Category courses', 'Completion tracks answered questions.')}
@@ -395,7 +395,7 @@ function category(arg) {
   const levels = LEVELS.map((level, li) => `<button class="level-row" data-go="solo" data-arg="${ci},${li}"><span class="level-index">0${li + 1}</span><span><b>${level}</b><small>${(li + 1) * 200} practice points per correct answer</small></span>${icon('arrow', 19)}</button>`).join('');
   const completed = qs.filter((q) => store.courseCompleted.includes(q.id)).length;
   show(`${screenHeader(CATS[ci], 'Category course')}
-    <section class="category-intro"><div class="category-symbol">${icon(['globe', 'history', 'flask', 'literature', 'arts', 'sports'][ci], 29)}</div><div><b>${completed}/${qs.length} completed</b><span>Course progress · completion only</span></div><div class="mini-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></div></section>
+    <section class="category-intro"><div class="category-symbol">${icon(['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match'][ci], 29)}</div><div><b>${completed}/${qs.length} completed</b><span>Course progress · completion only</span></div><div class="mini-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></div></section>
     <div class="content-eyebrow">CHOOSE A LEVEL</div><div class="level-list">${levels}</div>
     <button class="button button-navy full-button" data-go="solo" data-arg="${ci},">Mixed-level practice</button>`, 'drills', 'hub');
   bind({});
@@ -915,18 +915,18 @@ function group() {
 function boardRun() {
   let position = 0, turns = 0, wedges = new Set();
   const render = (message = 'Roll to move. Answer to earn a category badge.') => {
-    const spaces = Array.from({ length: 12 }, (_, i) => `<span class="board-space ${position === i ? 'current' : ''}">${position === i ? '●' : CATS[i % 6].slice(0, 3)}</span>`).join('');
-    show(`${screenHeader('Board Run', 'Collect all six category badges.', 'drills')}
-      <section class="run-board">${spaces}</section><section class="run-status"><b>${wedges.size}/6 badges</b><span>Turn ${turns}</span><div class="badge-row">${CATS.map((name, i) => `<i class="${wedges.has(i) ? 'earned' : ''}" title="${name}">${wedges.has(i) ? icon('check', 14) : '·'}</i>`).join('')}</div><p>${escapeHTML(message)}</p></section>
+    const spaces = Array.from({ length: 12 }, (_, i) => `<span class="board-space ${position === i ? 'current' : ''}">${position === i ? '●' : CATS[i % CATS.length].slice(0, 3)}</span>`).join('');
+    show(`${screenHeader('Board Run', 'Collect all seven category badges.', 'drills')}
+      <section class="run-board">${spaces}</section><section class="run-status"><b>${wedges.size}/${CATS.length} badges</b><span>Turn ${turns}</span><div class="badge-row">${CATS.map((name, i) => `<i class="${wedges.has(i) ? 'earned' : ''}" title="${name}">${wedges.has(i) ? icon('check', 14) : '·'}</i>`).join('')}</div><p>${escapeHTML(message)}</p></section>
       <button class="button button-navy full-button" data-go="roll">Roll to move</button>`, 'drills', 'speed');
     bind({ roll: () => {
       const roll = 1 + Math.floor(Math.random() * 6);
       position = (position + roll) % 12; turns++;
-      const c = position % 6;
+      const c = position % CATS.length;
       render(`You rolled ${roll}. Landed on ${CATS[c]}.`);
       later(() => ask(pick(bankPool((q) => q.c === c)), { title: 'Board Run', time: 15, source: 'Board Run', active: 'drills', done: (correct) => {
         if (correct) wedges.add(c);
-        if (wedges.size === CATS.length) return resultScreen('Board Run complete', `<div class="result-number">6/6</div><p>category badges · ${turns} turns</p>`, boardRun, 'drills');
+        if (wedges.size === CATS.length) return resultScreen('Board Run complete', `<div class="result-number">${CATS.length}/${CATS.length}</div><p>category badges · ${turns} turns</p>`, boardRun, 'drills');
         render(correct ? `${CATS[c]} badge earned.` : 'Not this time. Roll again.');
       } }), 450);
     } });
@@ -1002,7 +1002,7 @@ function accuracy() {
 
 function drills() {
   const items = [
-    ['Solo Quiz', 'Timed or your own pace · 258 Qs', 'Questions by category, at your speed.', 'match', () => solo('')],
+    ['Solo Quiz', `Timed or your own pace · ${BANK.length} Qs`, 'Questions by category, at your speed.', 'match', () => solo('')],
     ['Mixed Run', 'All categories · shuffled', 'Questions from every category, shuffled — no picking just one subject.', 'globe', () => mixedRun()],
     ['Pavlov Sprint', '5 min round', 'One fast clue, 4 seconds to answer — train instant recall.', 'drills', pavlov],
     ['Buzzer Trainer', '10 clues · Best 188 ms', 'Buzz as soon as you know it — wrong buzzes lose the clue.', 'timer', buzzer],
@@ -1012,14 +1012,14 @@ function drills() {
   const categories = CATS.map((name, ci) => {
     const questions = BANK.filter((q) => q.c === ci);
     const completed = questions.filter((q) => completionIds.has(q.id)).length;
-    const glyph = ['globe', 'history', 'flask', 'literature', 'arts', 'sports'][ci];
+    const glyph = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match'][ci];
     return `<button class="course-row" data-go="category" data-arg="${ci}"><span class="course-row-icon">${icon(glyph, 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${questions.length ? completed / questions.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${questions.length} Qs</span></button>`;
   }).join('');
   show(`${screenHeader('Drills', 'Pick a practice round')}
     <p class="mode-description">Short rounds that make the facts stick. Every one says what it does — tap one and go.</p>
     <div class="drill-list">${items.map(([name, metadata, description, glyph], i) => `<button class="drill-row" data-drill="${i}"><span class="drill-icon">${icon(glyph, 22)}</span><span class="drill-copy"><span class="drill-row-top"><b>${name}</b><small>${metadata}</small></span><span class="drill-description">${description}</span></span>${icon('arrow', 18)}</button>`).join('')}</div>
     <section class="courses-section drill-courses"><div class="section-label-row"><h2>SOLO QUIZ — BY CATEGORY</h2></div><p class="category-subtext">Practice one subject at a time, at your own pace.</p><div class="course-list">${categories}</div></section>
-    <details class="more-modes"><summary>More ways to play</summary><div><button class="more-mode-link" data-more-mode="board">Board Run <span>Collect all six category badges ›</span></button><button class="more-mode-link" data-more-mode="group">Group Trivia <span>Host a team round ›</span></button></div></details>`, 'drills', 'hub');
+    <details class="more-modes"><summary>More ways to play</summary><div><button class="more-mode-link" data-more-mode="board">Board Run <span>Collect all seven category badges ›</span></button><button class="more-mode-link" data-more-mode="group">Group Trivia <span>Host a team round ›</span></button></div></details>`, 'drills', 'hub');
   bind({ category });
   app.querySelectorAll('[data-drill]').forEach((button) => (button.onclick = () => items[Number(button.dataset.drill)][4]()));
   app.querySelectorAll('[data-more-mode]').forEach((button) => (button.onclick = () => button.dataset.moreMode === 'board' ? boardRun() : group()));
