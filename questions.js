@@ -2,14 +2,14 @@
  TEMPLATE NOTES — question data format
  Each entry: [category, level, form, prompt, answer, wrong1, wrong2, wrong3]
    category: 0 Geography, 1 History, 2 Science, 3 Literature, 4 Arts, 5 Sports & Pop Culture
-   level: 0 Junior, 1 High School, 2 College, 3 Rhodes Scholar
+   level: 0 Junior, 1 High School, 2 College, 3 Trivia PhD
    form: "Q" straight question, "P" Pavlov trigger, "B" before-and-after, "C" common bond
  To grow the bank, append rows. Points = (level + 1) * 200.
  TRIGGERS: extra [trigger phrase, answer] pairs used by Pavlov Sprint.
  CANON: { name: [[front, back], ...] } study lists for The Canon.
 */
 export const CATS = ['Geography', 'History', 'Science', 'Literature', 'Arts', 'Sports & Pop Culture'];
-export const LEVELS = ['Junior', 'High School', 'College', 'Rhodes Scholar'];
+export const LEVELS = ['Junior', 'High School', 'College', 'Trivia PhD'];
 
 const RAW = [
   [0, 0, 'Q', 'Which ocean is the largest?', 'Pacific', 'Atlantic', 'Indian', 'Arctic'],
