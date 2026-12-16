@@ -81,6 +81,36 @@ document.addEventListener('pointerdown', () => {
   if (store.musicEnabled && store.musicVolume > 0) music.play().catch(() => {});
 }, { once: true });
 
+let audioPausedForBackground = false;
+let musicWasPlayingBeforeBackground = false;
+
+function pauseAudioForBackground() {
+  if (!audioPausedForBackground) {
+    musicWasPlayingBeforeBackground = !music.paused;
+    audioPausedForBackground = true;
+  }
+  music.pause();
+  sfx.ok.pause();
+  sfx.bad.pause();
+}
+
+function resumeAudioAfterForeground() {
+  if (!audioPausedForBackground) return;
+  audioPausedForBackground = false;
+  const shouldResume = musicWasPlayingBeforeBackground;
+  musicWasPlayingBeforeBackground = false;
+  if (shouldResume && store.musicEnabled && audioUnlocked && store.musicVolume > 0) music.play().catch(() => {});
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) pauseAudioForBackground();
+  else resumeAudioAfterForeground();
+});
+window.addEventListener('pagehide', pauseAudioForBackground);
+window.addEventListener('pageshow', resumeAudioAfterForeground);
+window.__ttPauseAudio = pauseAudioForBackground;
+window.__ttResumeAudio = resumeAudioAfterForeground;
+
 function save() {
   localStorage.setItem('tt-save', JSON.stringify(store));
 }
