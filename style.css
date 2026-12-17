@@ -665,3 +665,5 @@ button { color:inherit; -webkit-tap-highlight-color:transparent; }
   .drill-courses .course-progress { height:5px; }
   .drill-courses .course-fraction { font-size:10px; }
 }
+
+.ads-note{margin:14px 4px 4px;padding:10px 12px;border:1px solid rgba(212,175,55,.35);border-radius:10px;font-size:13px;line-height:1.45;opacity:.85}
