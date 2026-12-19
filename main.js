@@ -387,7 +387,8 @@ function home() {
     </div></section>
     <section class="courses-section"><div class="section-label-row"><h2>SOLO QUIZ — BY CATEGORY</h2><button data-go="allCourses">All ›</button></div><div class="course-list">${categories}</div></section>
     <div class="home-summary">${totalAttempts ? `${totalAttempts} answers practiced` : 'Start small. Keep showing up.'}</div>
-    <div class="ads-note">A note on ads: Trivia Trainer is free right now, with no ads. Down the road I'll add light ads to help keep the lights on — and there will always be a one-time $2.99 remove-ads option. No subscriptions, ever.</div>`, 'home', 'hub');
+    <div class="ads-note">A note on ads: Trivia Trainer is free right now, with no ads. Down the road I'll add light ads to help keep the lights on — and there will always be a one-time $2.99 remove-ads option. No subscriptions, ever.</div>
+    <div class="ads-note">Get the app: Trivia Trainer is free on <a href="https://play.google.com/store/apps/details?id=com.nelsonapp.triviatrainer" target="_blank" rel="noopener">Google Play for Android</a>. On an iPhone? There's no App Store version — this web version is the iPhone version. Tap Share, then “Add to Home Screen,” and it works like an app.</div>`, 'home', 'hub');
   bind({
     todayCanon: () => studySession('presidents', 20, 10, true),
     todayMisses: () => misses(),
