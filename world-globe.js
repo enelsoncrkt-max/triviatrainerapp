@@ -82,6 +82,34 @@ function unwrapRing(ring, referenceLongitude = null) {
   return unwrapped;
 }
 
+// Earcut triangles are flat chords strung between points on the sphere.
+// A chord spanning more than ~10 degrees sags below the ocean sphere
+// (radius 1) and is hidden by it, which hollowed out every large country:
+// only a coastal band of small triangles stayed above the surface.
+// Split each triangle on the sphere until its edges are short enough
+// that the whole chord stays above the surface, re-projecting the edge
+// midpoints back onto the sphere as we go.
+const MAX_FILL_EDGE = 3.5 * Math.PI / 180;
+
+function pushSphericalTriangle(vertices, a, b, c, radius) {
+  const stack = [[a, b, c]];
+  while (stack.length) {
+    const [p, q, r] = stack.pop();
+    if (p.angleTo(q) <= MAX_FILL_EDGE && q.angleTo(r) <= MAX_FILL_EDGE && r.angleTo(p) <= MAX_FILL_EDGE) {
+      vertices.push(
+        p.x * radius, p.y * radius, p.z * radius,
+        q.x * radius, q.y * radius, q.z * radius,
+        r.x * radius, r.y * radius, r.z * radius,
+      );
+      continue;
+    }
+    const pq = p.clone().add(q).normalize();
+    const qr = q.clone().add(r).normalize();
+    const rp = r.clone().add(p).normalize();
+    stack.push([p, pq, rp], [pq, q, qr], [rp, qr, r], [pq, qr, rp]);
+  }
+}
+
 function makeSurfaceGeometry(outlines, radius, maxPoints = 96) {
   const entries = Array.isArray(outlines) ? outlines : Object.values(outlines || {});
   const vertices = [];
@@ -96,11 +124,11 @@ function makeSurfaceGeometry(outlines, radius, maxPoints = 96) {
       const triangles = THREE.ShapeUtils.triangulateShape(outer, holes);
       const flat = contours.flat();
       for (const triangle of triangles) {
-        for (const index of triangle) {
+        const corners = triangle.map((index) => {
           const point = flat[index];
-          const position = pointOnGlobe(point.x, point.y, radius);
-          vertices.push(position.x, position.y, position.z);
-        }
+          return pointOnGlobe(point.x, point.y, 1);
+        });
+        pushSphericalTriangle(vertices, corners[0], corners[1], corners[2], radius);
       }
     }
   }
