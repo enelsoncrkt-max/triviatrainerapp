@@ -9,6 +9,27 @@ const BANK_RANGES = [[0, 257], [258, 521], [522, 785], [786, 1049], [1050, 1313]
 const APP_CATS = [...CATS, 'Fun Facts'];
 const BANK = [...CORE_BANK, ...FUN_FACT_QUESTIONS.map((question, index) => ({ ...question, id: CORE_BANK.length + index, c: CATS.length, f: 'Q' }))];
 
+// Champion quote cards — verbatim public quotes with attribution only (no images, no endorsement framing).
+// Wording copied exactly from ~/workspace/goals/trivia-trainer/files/champion-quotes-2026-12-19.md.
+const CHAMPION_QUOTES = {
+  home: { text: "Jeopardy! victory most often goes not to the biggest brain; it goes to the smoothest thumb.", name: "Ken Jennings" },
+  geography: { text: "Know world capitals.", name: "Ken Jennings" },
+  history: { text: "When I'm learning them, they don't feel like trivia. I think it's important to know how the world works, so I study history. Because I really want to know.", name: "Matt Amodio" },
+  science: { text: "One of the things I had to remember on the science categories was that responses to clues are typically simple and neither overly complex nor involved.", name: "Paul Glaser" },
+  literature: { text: "When I first got serious about wanting to win on Jeopardy!, I thought I would finally read all those classic works of literature they always ask about. That plan lasted through one scene of Hamlet, before I fell asleep from boredom.", name: "James Holzhauer" },
+  arts: { text: "I'm not necessarily the biggest opera fan in the world, but my grandpa lives and breathes opera, so just through talking with him I found I absorbed a lot.", name: "Matt Amodio" },
+  sports: { text: "If you know very little about boxing, like I did, then that's what you need to read about.", name: "Matt Amodio" },
+  popculture: { text: "That's one thing I do have to really make an effort with. Keep up with what's going on, on like the billboard, top 40 and what the latest internet memes are and stuff like that.", name: "Brad Rutter" },
+  funfacts: { text: "My big secret for studying subjects I find uninteresting is to check out the children's section of the library. The books there are filled with pictures and fun facts, and they're a great way to learn the nuts and bolts of any subject.", name: "James Holzhauer" },
+  missdeck: { text: "Whenever I get something wrong on Jeopardy!, or in a trivia match, and I miss a question, I make another card on that topic.", name: "Aaron Levine" },
+  canon: { text: "So what happened was about 3.5 million reviews on a popular spaced-repetition flashcard system, along with a whole lot of just playing trivia and exposing myself to things.", name: "Victoria Groce" },
+};
+const CATEGORY_QUOTE_KEYS = ['geography', 'history', 'science', 'literature', 'arts', 'sports', 'popculture', 'funfacts'];
+function championQuote(key) {
+  const quote = CHAMPION_QUOTES[key];
+  return quote ? `<aside class="quote-card"><p class="quote-text">&ldquo;${escapeHTML(quote.text)}&rdquo;</p><p class="quote-name">&mdash; ${escapeHTML(quote.name)}</p></aside>` : '';
+}
+
 const app = document.getElementById('app');
 const todayKey = () => { const now = new Date(); return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`; };
 const escapeHTML = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
@@ -424,6 +445,7 @@ function home() {
       <p class="home-tagline">Train like the <b>best players</b> train.</p>
       <div class="bank-picker"><div class="level-chips bank-chips"><button class="level-chip-option ${store.banks.length === BANK_RANGES.length ? 'selected' : ''}" id="bankAll">All</button>${bankChips}</div><p class="bank-note">Pick a bank and master it — or add banks together.</p></div>
     </header>
+    ${championQuote('home')}
     <section class="today-card"><div class="today-head"><span>TODAY’S TRAINING</span><b>${doneCount} of 3 done</b></div>
       ${steps.map((step, i) => {
         const done = daily.steps[step.key];
@@ -483,6 +505,7 @@ function category(arg) {
       <button class="world-entry-card state-entry-card" data-go="stateMap"><span class="world-entry-orb" aria-hidden="true">US</span><span class="world-entry-copy"><b>US States</b><small>Find the blank state on the globe</small></span><span class="world-entry-link">Start ›</span></button>
     </section>` : '';
   show(`${screenHeader(APP_CATS[ci], 'Category course')}
+    ${championQuote(CATEGORY_QUOTE_KEYS[ci])}
     <section class="category-intro"><div class="category-symbol">${icon(['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'][ci], 29)}</div><div><b>${completed}/${qs.length} completed</b><span>Course progress · completion only</span></div><div class="mini-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></div></section>
     ${mapGames}
     <div class="content-eyebrow">CHOOSE A LEVEL</div><div class="level-list">${levels}</div>
@@ -583,6 +606,7 @@ function canonCourses() {
     return `<button class="canon-course-card" data-go="canonDetail" data-arg="${course.id}"><span class="course-icon">${icon(courseIcons[course.id] || 'book', 23)}</span><span class="canon-course-copy"><b>${title}</b><small>${descriptions[course.id] || ''}</small><span class="small-progress"><i style="width:${progress}%"></i></span></span><span class="canon-course-count">${mastered.size}/${course.entries.length} mastered</span></button>`;
   }).join('');
   show(`${screenHeader('The Canon', 'The facts champions memorize cold: presidents, capitals, Shakespeare, element symbols, flags, and more.')}
+    ${championQuote('canon')}
     <div class="content-eyebrow canon-courses-label">COURSES</div>
     <div class="canon-course-list">${cards}</div>`, 'canon', 'study');
   bind({});
@@ -712,6 +736,7 @@ function misses(categoryIndex = null) {
   const item = dueNow[0];
   if (!items.length) {
     show(`${screenHeader('Miss Deck', "Cards come back right before you'd forget them · ~4 min")}
+      ${championQuote('missdeck')}
       <p class="mode-description">Every question you miss becomes a flashcard until you own it.</p>
       <section class="miss-count-panel"><div class="due-count"><b>0</b><span>due today</span><i>·</i><b>0</b><span>in deck</span></div></section>
       <section class="empty-review"><div class="empty-icon">${icon('check', 28)}</div><h2>Clear for now.</h2><p>Keep practicing. Your review cards will collect here.</p><button class="button button-navy" data-go="drills">Choose a drill</button></section>`, 'drills', 'study');
@@ -723,6 +748,7 @@ function misses(categoryIndex = null) {
     const nextDate = nextItem.nextAt ? new Date(nextItem.nextAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : 'soon';
     const allDueReviewed = items.some((entry) => entry.nextAt <= now) && items.filter((entry) => entry.nextAt <= now).every((entry) => session.reviewed.includes(entry.key));
     show(`${screenHeader('Miss Deck', "Cards come back right before you'd forget them · ~4 min")}
+      ${championQuote('missdeck')}
       <p class="mode-description">Every question you miss becomes a flashcard until you own it.</p>
       <section class="miss-count-panel"><div class="due-count"><b>${todayDue}</b><span>due today</span><i>·</i><b>${items.length}</b><span>in deck</span></div><p>${allDueReviewed ? 'Today’s queue is clear.' : `Next review ${nextDate}.`}</p></section>
       <section class="empty-review"><div class="empty-icon">${icon('check', 28)}</div><h2>${allDueReviewed ? 'You’re done for now.' : 'Nothing due just yet.'}</h2><p>${allDueReviewed ? 'Good work. Your next review will be ready when it is due.' : `Your next card is scheduled for ${nextDate}.`}</p><button class="button button-quiet" data-go="resetReview">Review today’s cards again</button></section>`, 'drills', 'study');
@@ -733,6 +759,7 @@ function misses(categoryIndex = null) {
   const reviewedCount = session.reviewed.filter((key) => items.some((entry) => entry.key === key)).length;
   const cardNumber = reviewedCount + 1;
   show(`${screenHeader('Miss Deck', "Cards come back right before you'd forget them · ~4 min")}
+    ${championQuote('missdeck')}
     <p class="mode-description">Every question you miss becomes a flashcard until you own it.</p>
     <section class="miss-count-panel"><div class="due-count"><b>${todayDue}</b><span>due today</span><i>·</i><b>${items.length}</b><span>in deck</span></div></section>
     <div class="miss-progress-row"><b>Card ${cardNumber} of ${todayDue}</b><div class="review-dots">${Array.from({ length: todayDue }, (_, i) => `<i class="${i < cardNumber ? 'filled' : ''}"></i>`).join('')}</div><span>${reviewedCount} reviewed</span></div>
