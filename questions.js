@@ -1681,12 +1681,1572 @@ export const CANON_COURSES = [
     })),
   },
   {
-    id: 'capitals', name: 'World Capitals', subtitle: 'Country → capital', category: 0,
-    entries: [
-      ['Australia', 'Canberra'], ['Canada', 'Ottawa'], ['Brazil', 'Brasília'], ['Turkey', 'Ankara'], ['Nigeria', 'Abuja'], ['Kazakhstan', 'Astana'],
-      ['Myanmar', 'Naypyidaw'], ['New Zealand', 'Wellington'], ['Morocco', 'Rabat'], ['Switzerland', 'Bern'], ['Pakistan', 'Islamabad'], ['Bolivia (seat of government)', 'La Paz'],
-      ['Mongolia', 'Ulaanbaatar'], ['Senegal', 'Dakar'], ['Ghana', 'Accra'], ['Portugal', 'Lisbon'], ['Ethiopia', 'Addis Ababa'], ['Uruguay', 'Montevideo'],
-    ].map(([country, capital], index) => ({ id: `capital-${index + 1}`, front: country, answer: capital, date: 'Capital city', meta: 'Geography', detail: `${capital} is the capital of ${country}.` })),
+    "id": "capitals",
+    "name": "World Capitals",
+    "subtitle": "Country → capital",
+    "category": 0,
+    "entries": [
+      {
+        "id": "capital-1",
+        "front": "Afghanistan",
+        "answer": "Kabul",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Kabul is the capital of Afghanistan."
+      },
+      {
+        "id": "capital-2",
+        "front": "Albania",
+        "answer": "Tirana",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tirana is the capital of Albania."
+      },
+      {
+        "id": "capital-3",
+        "front": "Algeria",
+        "answer": "Algiers",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Algiers is the capital of Algeria."
+      },
+      {
+        "id": "capital-4",
+        "front": "Andorra",
+        "answer": "Andorra la Vella",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Andorra la Vella is the capital of Andorra."
+      },
+      {
+        "id": "capital-5",
+        "front": "Angola",
+        "answer": "Luanda",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Luanda is the capital of Angola."
+      },
+      {
+        "id": "capital-6",
+        "front": "Antigua and Barbuda",
+        "answer": "St. John's",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "St. John's is the capital of Antigua and Barbuda."
+      },
+      {
+        "id": "capital-7",
+        "front": "Argentina",
+        "answer": "Buenos Aires",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Buenos Aires is the capital of Argentina."
+      },
+      {
+        "id": "capital-8",
+        "front": "Armenia",
+        "answer": "Yerevan",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Yerevan is the capital of Armenia."
+      },
+      {
+        "id": "capital-9",
+        "front": "Australia",
+        "answer": "Canberra",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Canberra is the capital of Australia."
+      },
+      {
+        "id": "capital-10",
+        "front": "Austria",
+        "answer": "Vienna",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Vienna is the capital of Austria."
+      },
+      {
+        "id": "capital-11",
+        "front": "Azerbaijan",
+        "answer": "Baku",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Baku is the capital of Azerbaijan."
+      },
+      {
+        "id": "capital-12",
+        "front": "Bahamas",
+        "answer": "Nassau",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Nassau is the capital of Bahamas."
+      },
+      {
+        "id": "capital-13",
+        "front": "Bahrain",
+        "answer": "Manama",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Manama is the capital of Bahrain."
+      },
+      {
+        "id": "capital-14",
+        "front": "Bangladesh",
+        "answer": "Dhaka",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Dhaka is the capital of Bangladesh."
+      },
+      {
+        "id": "capital-15",
+        "front": "Barbados",
+        "answer": "Bridgetown",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bridgetown is the capital of Barbados."
+      },
+      {
+        "id": "capital-16",
+        "front": "Belarus",
+        "answer": "Minsk",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Minsk is the capital of Belarus."
+      },
+      {
+        "id": "capital-17",
+        "front": "Belgium",
+        "answer": "Brussels",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Brussels is the capital of Belgium."
+      },
+      {
+        "id": "capital-18",
+        "front": "Belize",
+        "answer": "Belmopan",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Belmopan is the capital of Belize."
+      },
+      {
+        "id": "capital-19",
+        "front": "Benin",
+        "answer": "Porto-Novo",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Porto-Novo is the capital of Benin."
+      },
+      {
+        "id": "capital-20",
+        "front": "Bhutan",
+        "answer": "Thimphu",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Thimphu is the capital of Bhutan."
+      },
+      {
+        "id": "capital-21",
+        "front": "Bolivia",
+        "answer": "Sucre",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Sucre is the capital of Bolivia."
+      },
+      {
+        "id": "capital-22",
+        "front": "Bosnia and Herzegovina",
+        "answer": "Sarajevo",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Sarajevo is the capital of Bosnia and Herzegovina."
+      },
+      {
+        "id": "capital-23",
+        "front": "Botswana",
+        "answer": "Gaborone",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Gaborone is the capital of Botswana."
+      },
+      {
+        "id": "capital-24",
+        "front": "Brazil",
+        "answer": "Brasília",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Brasília is the capital of Brazil."
+      },
+      {
+        "id": "capital-25",
+        "front": "Brunei",
+        "answer": "Bandar Seri Begawan",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bandar Seri Begawan is the capital of Brunei."
+      },
+      {
+        "id": "capital-26",
+        "front": "Bulgaria",
+        "answer": "Sofia",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Sofia is the capital of Bulgaria."
+      },
+      {
+        "id": "capital-27",
+        "front": "Burkina Faso",
+        "answer": "Ouagadougou",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Ouagadougou is the capital of Burkina Faso."
+      },
+      {
+        "id": "capital-28",
+        "front": "Burundi",
+        "answer": "Gitega",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Gitega is the capital of Burundi."
+      },
+      {
+        "id": "capital-29",
+        "front": "Cabo Verde",
+        "answer": "Praia",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Praia is the capital of Cabo Verde."
+      },
+      {
+        "id": "capital-30",
+        "front": "Cambodia",
+        "answer": "Phnom Penh",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Phnom Penh is the capital of Cambodia."
+      },
+      {
+        "id": "capital-31",
+        "front": "Cameroon",
+        "answer": "Yaoundé",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Yaoundé is the capital of Cameroon."
+      },
+      {
+        "id": "capital-32",
+        "front": "Canada",
+        "answer": "Ottawa",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Ottawa is the capital of Canada."
+      },
+      {
+        "id": "capital-33",
+        "front": "Central African Republic",
+        "answer": "Bangui",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bangui is the capital of Central African Republic."
+      },
+      {
+        "id": "capital-34",
+        "front": "Chad",
+        "answer": "N'Djamena",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "N'Djamena is the capital of Chad."
+      },
+      {
+        "id": "capital-35",
+        "front": "Chile",
+        "answer": "Santiago",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Santiago is the capital of Chile."
+      },
+      {
+        "id": "capital-36",
+        "front": "China",
+        "answer": "Beijing",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Beijing is the capital of China."
+      },
+      {
+        "id": "capital-37",
+        "front": "Colombia",
+        "answer": "Bogotá",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bogotá is the capital of Colombia."
+      },
+      {
+        "id": "capital-38",
+        "front": "Comoros",
+        "answer": "Moroni",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Moroni is the capital of Comoros."
+      },
+      {
+        "id": "capital-39",
+        "front": "Costa Rica",
+        "answer": "San José",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "San José is the capital of Costa Rica."
+      },
+      {
+        "id": "capital-40",
+        "front": "Croatia",
+        "answer": "Zagreb",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Zagreb is the capital of Croatia."
+      },
+      {
+        "id": "capital-41",
+        "front": "Cuba",
+        "answer": "Havana",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Havana is the capital of Cuba."
+      },
+      {
+        "id": "capital-42",
+        "front": "Cyprus",
+        "answer": "Nicosia",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Nicosia is the capital of Cyprus."
+      },
+      {
+        "id": "capital-43",
+        "front": "Czechia",
+        "answer": "Prague",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Prague is the capital of Czechia."
+      },
+      {
+        "id": "capital-44",
+        "front": "Côte d'Ivoire",
+        "answer": "Yamoussoukro",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Yamoussoukro is the capital of Côte d'Ivoire."
+      },
+      {
+        "id": "capital-45",
+        "front": "DR Congo",
+        "answer": "Kinshasa",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Kinshasa is the capital of DR Congo."
+      },
+      {
+        "id": "capital-46",
+        "front": "Denmark",
+        "answer": "Copenhagen",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Copenhagen is the capital of Denmark."
+      },
+      {
+        "id": "capital-47",
+        "front": "Djibouti",
+        "answer": "Djibouti City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Djibouti City is the capital of Djibouti."
+      },
+      {
+        "id": "capital-48",
+        "front": "Dominica",
+        "answer": "Roseau",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Roseau is the capital of Dominica."
+      },
+      {
+        "id": "capital-49",
+        "front": "Dominican Republic",
+        "answer": "Santo Domingo",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Santo Domingo is the capital of Dominican Republic."
+      },
+      {
+        "id": "capital-50",
+        "front": "Ecuador",
+        "answer": "Quito",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Quito is the capital of Ecuador."
+      },
+      {
+        "id": "capital-51",
+        "front": "Egypt",
+        "answer": "Cairo",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Cairo is the capital of Egypt."
+      },
+      {
+        "id": "capital-52",
+        "front": "El Salvador",
+        "answer": "San Salvador",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "San Salvador is the capital of El Salvador."
+      },
+      {
+        "id": "capital-53",
+        "front": "Equatorial Guinea",
+        "answer": "Ciudad de la Paz",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Ciudad de la Paz is the capital of Equatorial Guinea."
+      },
+      {
+        "id": "capital-54",
+        "front": "Eritrea",
+        "answer": "Asmara",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Asmara is the capital of Eritrea."
+      },
+      {
+        "id": "capital-55",
+        "front": "Estonia",
+        "answer": "Tallinn",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tallinn is the capital of Estonia."
+      },
+      {
+        "id": "capital-56",
+        "front": "Eswatini",
+        "answer": "Mbabane",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Mbabane is the capital of Eswatini."
+      },
+      {
+        "id": "capital-57",
+        "front": "Ethiopia",
+        "answer": "Addis Ababa",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Addis Ababa is the capital of Ethiopia."
+      },
+      {
+        "id": "capital-58",
+        "front": "Fiji",
+        "answer": "Suva",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Suva is the capital of Fiji."
+      },
+      {
+        "id": "capital-59",
+        "front": "Finland",
+        "answer": "Helsinki",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Helsinki is the capital of Finland."
+      },
+      {
+        "id": "capital-60",
+        "front": "France",
+        "answer": "Paris",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Paris is the capital of France."
+      },
+      {
+        "id": "capital-61",
+        "front": "Gabon",
+        "answer": "Libreville",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Libreville is the capital of Gabon."
+      },
+      {
+        "id": "capital-62",
+        "front": "Gambia",
+        "answer": "Banjul",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Banjul is the capital of Gambia."
+      },
+      {
+        "id": "capital-63",
+        "front": "Georgia",
+        "answer": "Tbilisi",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tbilisi is the capital of Georgia."
+      },
+      {
+        "id": "capital-64",
+        "front": "Germany",
+        "answer": "Berlin",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Berlin is the capital of Germany."
+      },
+      {
+        "id": "capital-65",
+        "front": "Ghana",
+        "answer": "Accra",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Accra is the capital of Ghana."
+      },
+      {
+        "id": "capital-66",
+        "front": "Greece",
+        "answer": "Athens",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Athens is the capital of Greece."
+      },
+      {
+        "id": "capital-67",
+        "front": "Grenada",
+        "answer": "St. George's",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "St. George's is the capital of Grenada."
+      },
+      {
+        "id": "capital-68",
+        "front": "Guatemala",
+        "answer": "Guatemala City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Guatemala City is the capital of Guatemala."
+      },
+      {
+        "id": "capital-69",
+        "front": "Guinea",
+        "answer": "Conakry",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Conakry is the capital of Guinea."
+      },
+      {
+        "id": "capital-70",
+        "front": "Guinea-Bissau",
+        "answer": "Bissau",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bissau is the capital of Guinea-Bissau."
+      },
+      {
+        "id": "capital-71",
+        "front": "Guyana",
+        "answer": "Georgetown",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Georgetown is the capital of Guyana."
+      },
+      {
+        "id": "capital-72",
+        "front": "Haiti",
+        "answer": "Port-au-Prince",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Port-au-Prince is the capital of Haiti."
+      },
+      {
+        "id": "capital-73",
+        "front": "Honduras",
+        "answer": "Tegucigalpa",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tegucigalpa is the capital of Honduras."
+      },
+      {
+        "id": "capital-74",
+        "front": "Hungary",
+        "answer": "Budapest",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Budapest is the capital of Hungary."
+      },
+      {
+        "id": "capital-75",
+        "front": "Iceland",
+        "answer": "Reykjavík",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Reykjavík is the capital of Iceland."
+      },
+      {
+        "id": "capital-76",
+        "front": "India",
+        "answer": "New Delhi",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "New Delhi is the capital of India."
+      },
+      {
+        "id": "capital-77",
+        "front": "Indonesia",
+        "answer": "Jakarta",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Jakarta is the capital of Indonesia."
+      },
+      {
+        "id": "capital-78",
+        "front": "Iran",
+        "answer": "Tehran",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tehran is the capital of Iran."
+      },
+      {
+        "id": "capital-79",
+        "front": "Iraq",
+        "answer": "Baghdad",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Baghdad is the capital of Iraq."
+      },
+      {
+        "id": "capital-80",
+        "front": "Ireland",
+        "answer": "Dublin",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Dublin is the capital of Ireland."
+      },
+      {
+        "id": "capital-81",
+        "front": "Israel",
+        "answer": "Jerusalem",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Jerusalem is the capital of Israel."
+      },
+      {
+        "id": "capital-82",
+        "front": "Italy",
+        "answer": "Rome",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Rome is the capital of Italy."
+      },
+      {
+        "id": "capital-83",
+        "front": "Jamaica",
+        "answer": "Kingston",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Kingston is the capital of Jamaica."
+      },
+      {
+        "id": "capital-84",
+        "front": "Japan",
+        "answer": "Tokyo",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tokyo is the capital of Japan."
+      },
+      {
+        "id": "capital-85",
+        "front": "Jordan",
+        "answer": "Amman",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Amman is the capital of Jordan."
+      },
+      {
+        "id": "capital-86",
+        "front": "Kazakhstan",
+        "answer": "Astana",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Astana is the capital of Kazakhstan."
+      },
+      {
+        "id": "capital-87",
+        "front": "Kenya",
+        "answer": "Nairobi",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Nairobi is the capital of Kenya."
+      },
+      {
+        "id": "capital-88",
+        "front": "Kiribati",
+        "answer": "Tarawa",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tarawa is the capital of Kiribati."
+      },
+      {
+        "id": "capital-89",
+        "front": "Kuwait",
+        "answer": "Kuwait City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Kuwait City is the capital of Kuwait."
+      },
+      {
+        "id": "capital-90",
+        "front": "Kyrgyzstan",
+        "answer": "Bishkek",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bishkek is the capital of Kyrgyzstan."
+      },
+      {
+        "id": "capital-91",
+        "front": "Laos",
+        "answer": "Vientiane",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Vientiane is the capital of Laos."
+      },
+      {
+        "id": "capital-92",
+        "front": "Latvia",
+        "answer": "Riga",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Riga is the capital of Latvia."
+      },
+      {
+        "id": "capital-93",
+        "front": "Lebanon",
+        "answer": "Beirut",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Beirut is the capital of Lebanon."
+      },
+      {
+        "id": "capital-94",
+        "front": "Lesotho",
+        "answer": "Maseru",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Maseru is the capital of Lesotho."
+      },
+      {
+        "id": "capital-95",
+        "front": "Liberia",
+        "answer": "Monrovia",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Monrovia is the capital of Liberia."
+      },
+      {
+        "id": "capital-96",
+        "front": "Libya",
+        "answer": "Tripoli",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tripoli is the capital of Libya."
+      },
+      {
+        "id": "capital-97",
+        "front": "Liechtenstein",
+        "answer": "Vaduz",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Vaduz is the capital of Liechtenstein."
+      },
+      {
+        "id": "capital-98",
+        "front": "Lithuania",
+        "answer": "Vilnius",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Vilnius is the capital of Lithuania."
+      },
+      {
+        "id": "capital-99",
+        "front": "Luxembourg",
+        "answer": "Luxembourg City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Luxembourg City is the capital of Luxembourg."
+      },
+      {
+        "id": "capital-100",
+        "front": "Madagascar",
+        "answer": "Antananarivo",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Antananarivo is the capital of Madagascar."
+      },
+      {
+        "id": "capital-101",
+        "front": "Malawi",
+        "answer": "Lilongwe",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Lilongwe is the capital of Malawi."
+      },
+      {
+        "id": "capital-102",
+        "front": "Malaysia",
+        "answer": "Kuala Lumpur",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Kuala Lumpur is the capital of Malaysia."
+      },
+      {
+        "id": "capital-103",
+        "front": "Maldives",
+        "answer": "Malé",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Malé is the capital of Maldives."
+      },
+      {
+        "id": "capital-104",
+        "front": "Mali",
+        "answer": "Bamako",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bamako is the capital of Mali."
+      },
+      {
+        "id": "capital-105",
+        "front": "Malta",
+        "answer": "Valletta",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Valletta is the capital of Malta."
+      },
+      {
+        "id": "capital-106",
+        "front": "Marshall Islands",
+        "answer": "Majuro",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Majuro is the capital of Marshall Islands."
+      },
+      {
+        "id": "capital-107",
+        "front": "Mauritania",
+        "answer": "Nouakchott",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Nouakchott is the capital of Mauritania."
+      },
+      {
+        "id": "capital-108",
+        "front": "Mauritius",
+        "answer": "Port Louis",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Port Louis is the capital of Mauritius."
+      },
+      {
+        "id": "capital-109",
+        "front": "Mexico",
+        "answer": "Mexico City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Mexico City is the capital of Mexico."
+      },
+      {
+        "id": "capital-110",
+        "front": "Micronesia",
+        "answer": "Palikir",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Palikir is the capital of Micronesia."
+      },
+      {
+        "id": "capital-111",
+        "front": "Moldova",
+        "answer": "Chișinău",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Chișinău is the capital of Moldova."
+      },
+      {
+        "id": "capital-112",
+        "front": "Monaco",
+        "answer": "Monaco",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Monaco is the capital of Monaco."
+      },
+      {
+        "id": "capital-113",
+        "front": "Mongolia",
+        "answer": "Ulaanbaatar",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Ulaanbaatar is the capital of Mongolia."
+      },
+      {
+        "id": "capital-114",
+        "front": "Montenegro",
+        "answer": "Podgorica",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Podgorica is the capital of Montenegro."
+      },
+      {
+        "id": "capital-115",
+        "front": "Morocco",
+        "answer": "Rabat",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Rabat is the capital of Morocco."
+      },
+      {
+        "id": "capital-116",
+        "front": "Mozambique",
+        "answer": "Maputo",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Maputo is the capital of Mozambique."
+      },
+      {
+        "id": "capital-117",
+        "front": "Myanmar",
+        "answer": "Naypyidaw",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Naypyidaw is the capital of Myanmar."
+      },
+      {
+        "id": "capital-118",
+        "front": "Namibia",
+        "answer": "Windhoek",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Windhoek is the capital of Namibia."
+      },
+      {
+        "id": "capital-119",
+        "front": "Nauru",
+        "answer": "Yaren (de facto)",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Yaren (de facto) is the capital of Nauru."
+      },
+      {
+        "id": "capital-120",
+        "front": "Nepal",
+        "answer": "Kathmandu",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Kathmandu is the capital of Nepal."
+      },
+      {
+        "id": "capital-121",
+        "front": "Netherlands",
+        "answer": "Amsterdam",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Amsterdam is the capital of Netherlands."
+      },
+      {
+        "id": "capital-122",
+        "front": "New Zealand",
+        "answer": "Wellington",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Wellington is the capital of New Zealand."
+      },
+      {
+        "id": "capital-123",
+        "front": "Nicaragua",
+        "answer": "Managua",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Managua is the capital of Nicaragua."
+      },
+      {
+        "id": "capital-124",
+        "front": "Niger",
+        "answer": "Niamey",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Niamey is the capital of Niger."
+      },
+      {
+        "id": "capital-125",
+        "front": "Nigeria",
+        "answer": "Abuja",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Abuja is the capital of Nigeria."
+      },
+      {
+        "id": "capital-126",
+        "front": "North Korea",
+        "answer": "Pyongyang",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Pyongyang is the capital of North Korea."
+      },
+      {
+        "id": "capital-127",
+        "front": "North Macedonia",
+        "answer": "Skopje",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Skopje is the capital of North Macedonia."
+      },
+      {
+        "id": "capital-128",
+        "front": "Norway",
+        "answer": "Oslo",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Oslo is the capital of Norway."
+      },
+      {
+        "id": "capital-129",
+        "front": "Oman",
+        "answer": "Muscat",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Muscat is the capital of Oman."
+      },
+      {
+        "id": "capital-130",
+        "front": "Pakistan",
+        "answer": "Islamabad",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Islamabad is the capital of Pakistan."
+      },
+      {
+        "id": "capital-131",
+        "front": "Palau",
+        "answer": "Ngerulmud",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Ngerulmud is the capital of Palau."
+      },
+      {
+        "id": "capital-132",
+        "front": "Palestine",
+        "answer": "East Jerusalem",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "East Jerusalem is the capital of Palestine."
+      },
+      {
+        "id": "capital-133",
+        "front": "Panama",
+        "answer": "Panama City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Panama City is the capital of Panama."
+      },
+      {
+        "id": "capital-134",
+        "front": "Papua New Guinea",
+        "answer": "Port Moresby",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Port Moresby is the capital of Papua New Guinea."
+      },
+      {
+        "id": "capital-135",
+        "front": "Paraguay",
+        "answer": "Asunción",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Asunción is the capital of Paraguay."
+      },
+      {
+        "id": "capital-136",
+        "front": "Peru",
+        "answer": "Lima",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Lima is the capital of Peru."
+      },
+      {
+        "id": "capital-137",
+        "front": "Philippines",
+        "answer": "Manila",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Manila is the capital of Philippines."
+      },
+      {
+        "id": "capital-138",
+        "front": "Poland",
+        "answer": "Warsaw",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Warsaw is the capital of Poland."
+      },
+      {
+        "id": "capital-139",
+        "front": "Portugal",
+        "answer": "Lisbon",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Lisbon is the capital of Portugal."
+      },
+      {
+        "id": "capital-140",
+        "front": "Qatar",
+        "answer": "Doha",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Doha is the capital of Qatar."
+      },
+      {
+        "id": "capital-141",
+        "front": "Republic of the Congo",
+        "answer": "Brazzaville",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Brazzaville is the capital of Republic of the Congo."
+      },
+      {
+        "id": "capital-142",
+        "front": "Romania",
+        "answer": "Bucharest",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bucharest is the capital of Romania."
+      },
+      {
+        "id": "capital-143",
+        "front": "Russia",
+        "answer": "Moscow",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Moscow is the capital of Russia."
+      },
+      {
+        "id": "capital-144",
+        "front": "Rwanda",
+        "answer": "Kigali",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Kigali is the capital of Rwanda."
+      },
+      {
+        "id": "capital-145",
+        "front": "Saint Kitts and Nevis",
+        "answer": "Basseterre",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Basseterre is the capital of Saint Kitts and Nevis."
+      },
+      {
+        "id": "capital-146",
+        "front": "Saint Lucia",
+        "answer": "Castries",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Castries is the capital of Saint Lucia."
+      },
+      {
+        "id": "capital-147",
+        "front": "Saint Vincent and the Grenadines",
+        "answer": "Kingstown",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Kingstown is the capital of Saint Vincent and the Grenadines."
+      },
+      {
+        "id": "capital-148",
+        "front": "Samoa",
+        "answer": "Apia",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Apia is the capital of Samoa."
+      },
+      {
+        "id": "capital-149",
+        "front": "San Marino",
+        "answer": "City of San Marino",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "City of San Marino is the capital of San Marino."
+      },
+      {
+        "id": "capital-150",
+        "front": "Saudi Arabia",
+        "answer": "Riyadh",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Riyadh is the capital of Saudi Arabia."
+      },
+      {
+        "id": "capital-151",
+        "front": "Senegal",
+        "answer": "Dakar",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Dakar is the capital of Senegal."
+      },
+      {
+        "id": "capital-152",
+        "front": "Serbia",
+        "answer": "Belgrade",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Belgrade is the capital of Serbia."
+      },
+      {
+        "id": "capital-153",
+        "front": "Seychelles",
+        "answer": "Victoria",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Victoria is the capital of Seychelles."
+      },
+      {
+        "id": "capital-154",
+        "front": "Sierra Leone",
+        "answer": "Freetown",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Freetown is the capital of Sierra Leone."
+      },
+      {
+        "id": "capital-155",
+        "front": "Singapore",
+        "answer": "Singapore",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Singapore is the capital of Singapore."
+      },
+      {
+        "id": "capital-156",
+        "front": "Slovakia",
+        "answer": "Bratislava",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bratislava is the capital of Slovakia."
+      },
+      {
+        "id": "capital-157",
+        "front": "Slovenia",
+        "answer": "Ljubljana",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Ljubljana is the capital of Slovenia."
+      },
+      {
+        "id": "capital-158",
+        "front": "Solomon Islands",
+        "answer": "Honiara",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Honiara is the capital of Solomon Islands."
+      },
+      {
+        "id": "capital-159",
+        "front": "Somalia",
+        "answer": "Mogadishu",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Mogadishu is the capital of Somalia."
+      },
+      {
+        "id": "capital-160",
+        "front": "South Africa",
+        "answer": "Pretoria",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Pretoria is the capital of South Africa."
+      },
+      {
+        "id": "capital-161",
+        "front": "South Korea",
+        "answer": "Seoul",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Seoul is the capital of South Korea."
+      },
+      {
+        "id": "capital-162",
+        "front": "South Sudan",
+        "answer": "Juba",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Juba is the capital of South Sudan."
+      },
+      {
+        "id": "capital-163",
+        "front": "Spain",
+        "answer": "Madrid",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Madrid is the capital of Spain."
+      },
+      {
+        "id": "capital-164",
+        "front": "Sri Lanka",
+        "answer": "Sri Jayawardenepura Kotte",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Sri Jayawardenepura Kotte is the capital of Sri Lanka."
+      },
+      {
+        "id": "capital-165",
+        "front": "Sudan",
+        "answer": "Khartoum",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Khartoum is the capital of Sudan."
+      },
+      {
+        "id": "capital-166",
+        "front": "Suriname",
+        "answer": "Paramaribo",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Paramaribo is the capital of Suriname."
+      },
+      {
+        "id": "capital-167",
+        "front": "Sweden",
+        "answer": "Stockholm",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Stockholm is the capital of Sweden."
+      },
+      {
+        "id": "capital-168",
+        "front": "Switzerland",
+        "answer": "Bern",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bern is the capital of Switzerland."
+      },
+      {
+        "id": "capital-169",
+        "front": "Syria",
+        "answer": "Damascus",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Damascus is the capital of Syria."
+      },
+      {
+        "id": "capital-170",
+        "front": "São Tomé and Príncipe",
+        "answer": "São Tomé",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "São Tomé is the capital of São Tomé and Príncipe."
+      },
+      {
+        "id": "capital-171",
+        "front": "Tajikistan",
+        "answer": "Dushanbe",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Dushanbe is the capital of Tajikistan."
+      },
+      {
+        "id": "capital-172",
+        "front": "Tanzania",
+        "answer": "Dodoma",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Dodoma is the capital of Tanzania."
+      },
+      {
+        "id": "capital-173",
+        "front": "Thailand",
+        "answer": "Bangkok",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bangkok is the capital of Thailand."
+      },
+      {
+        "id": "capital-174",
+        "front": "Timor-Leste",
+        "answer": "Dili",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Dili is the capital of Timor-Leste."
+      },
+      {
+        "id": "capital-175",
+        "front": "Togo",
+        "answer": "Lomé",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Lomé is the capital of Togo."
+      },
+      {
+        "id": "capital-176",
+        "front": "Tonga",
+        "answer": "Nukuʻalofa",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Nukuʻalofa is the capital of Tonga."
+      },
+      {
+        "id": "capital-177",
+        "front": "Trinidad and Tobago",
+        "answer": "Port of Spain",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Port of Spain is the capital of Trinidad and Tobago."
+      },
+      {
+        "id": "capital-178",
+        "front": "Tunisia",
+        "answer": "Tunis",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tunis is the capital of Tunisia."
+      },
+      {
+        "id": "capital-179",
+        "front": "Turkey",
+        "answer": "Ankara",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Ankara is the capital of Turkey."
+      },
+      {
+        "id": "capital-180",
+        "front": "Turkmenistan",
+        "answer": "Ashgabat",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Ashgabat is the capital of Turkmenistan."
+      },
+      {
+        "id": "capital-181",
+        "front": "Tuvalu",
+        "answer": "Funafuti",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Funafuti is the capital of Tuvalu."
+      },
+      {
+        "id": "capital-182",
+        "front": "Uganda",
+        "answer": "Kampala",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Kampala is the capital of Uganda."
+      },
+      {
+        "id": "capital-183",
+        "front": "Ukraine",
+        "answer": "Kyiv",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Kyiv is the capital of Ukraine."
+      },
+      {
+        "id": "capital-184",
+        "front": "United Arab Emirates",
+        "answer": "Abu Dhabi",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Abu Dhabi is the capital of United Arab Emirates."
+      },
+      {
+        "id": "capital-185",
+        "front": "United Kingdom",
+        "answer": "London",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "London is the capital of United Kingdom."
+      },
+      {
+        "id": "capital-186",
+        "front": "United States",
+        "answer": "Washington, D.C.",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Washington, D.C. is the capital of United States."
+      },
+      {
+        "id": "capital-187",
+        "front": "Uruguay",
+        "answer": "Montevideo",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Montevideo is the capital of Uruguay."
+      },
+      {
+        "id": "capital-188",
+        "front": "Uzbekistan",
+        "answer": "Tashkent",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tashkent is the capital of Uzbekistan."
+      },
+      {
+        "id": "capital-189",
+        "front": "Vanuatu",
+        "answer": "Port Vila",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Port Vila is the capital of Vanuatu."
+      },
+      {
+        "id": "capital-190",
+        "front": "Vatican City",
+        "answer": "Vatican City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Vatican City is the capital of Vatican City."
+      },
+      {
+        "id": "capital-191",
+        "front": "Venezuela",
+        "answer": "Caracas",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Caracas is the capital of Venezuela."
+      },
+      {
+        "id": "capital-192",
+        "front": "Vietnam",
+        "answer": "Hanoi",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Hanoi is the capital of Vietnam."
+      },
+      {
+        "id": "capital-193",
+        "front": "Yemen",
+        "answer": "Sanaa",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Sanaa is the capital of Yemen."
+      },
+      {
+        "id": "capital-194",
+        "front": "Zambia",
+        "answer": "Lusaka",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Lusaka is the capital of Zambia."
+      },
+      {
+        "id": "capital-195",
+        "front": "Zimbabwe",
+        "answer": "Harare",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Harare is the capital of Zimbabwe."
+      }
+    ]
   },
   {
     id: 'shakespeare', name: 'Shakespeare Plays', subtitle: 'Character → play', category: 3,
@@ -3870,6 +5430,7406 @@ export const CANON_COURSES = [
         "date": "Taoism",
         "meta": "World religions",
         "detail": "The Tao Te Ching is attributed to Laozi."
+      }
+    ]
+  },
+  {
+    "id": "state-capitals",
+    "name": "State Capitals",
+    "subtitle": "State → capital",
+    "category": 0,
+    "entries": [
+      {
+        "id": "state-capital-1",
+        "front": "Alabama",
+        "answer": "Montgomery",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Montgomery is the capital of Alabama."
+      },
+      {
+        "id": "state-capital-2",
+        "front": "Alaska",
+        "answer": "Juneau",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Juneau is the capital of Alaska."
+      },
+      {
+        "id": "state-capital-3",
+        "front": "Arizona",
+        "answer": "Phoenix",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Phoenix is the capital of Arizona."
+      },
+      {
+        "id": "state-capital-4",
+        "front": "Arkansas",
+        "answer": "Little Rock",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Little Rock is the capital of Arkansas."
+      },
+      {
+        "id": "state-capital-5",
+        "front": "California",
+        "answer": "Sacramento",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Sacramento is the capital of California."
+      },
+      {
+        "id": "state-capital-6",
+        "front": "Colorado",
+        "answer": "Denver",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Denver is the capital of Colorado."
+      },
+      {
+        "id": "state-capital-7",
+        "front": "Connecticut",
+        "answer": "Hartford",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Hartford is the capital of Connecticut."
+      },
+      {
+        "id": "state-capital-8",
+        "front": "Delaware",
+        "answer": "Dover",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Dover is the capital of Delaware."
+      },
+      {
+        "id": "state-capital-9",
+        "front": "Florida",
+        "answer": "Tallahassee",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Tallahassee is the capital of Florida."
+      },
+      {
+        "id": "state-capital-10",
+        "front": "Georgia",
+        "answer": "Atlanta",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Atlanta is the capital of Georgia."
+      },
+      {
+        "id": "state-capital-11",
+        "front": "Hawaii",
+        "answer": "Honolulu",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Honolulu is the capital of Hawaii."
+      },
+      {
+        "id": "state-capital-12",
+        "front": "Idaho",
+        "answer": "Boise",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Boise is the capital of Idaho."
+      },
+      {
+        "id": "state-capital-13",
+        "front": "Illinois",
+        "answer": "Springfield",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Springfield is the capital of Illinois."
+      },
+      {
+        "id": "state-capital-14",
+        "front": "Indiana",
+        "answer": "Indianapolis",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Indianapolis is the capital of Indiana."
+      },
+      {
+        "id": "state-capital-15",
+        "front": "Iowa",
+        "answer": "Des Moines",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Des Moines is the capital of Iowa."
+      },
+      {
+        "id": "state-capital-16",
+        "front": "Kansas",
+        "answer": "Topeka",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Topeka is the capital of Kansas."
+      },
+      {
+        "id": "state-capital-17",
+        "front": "Kentucky",
+        "answer": "Frankfort",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Frankfort is the capital of Kentucky."
+      },
+      {
+        "id": "state-capital-18",
+        "front": "Louisiana",
+        "answer": "Baton Rouge",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Baton Rouge is the capital of Louisiana."
+      },
+      {
+        "id": "state-capital-19",
+        "front": "Maine",
+        "answer": "Augusta",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Augusta is the capital of Maine."
+      },
+      {
+        "id": "state-capital-20",
+        "front": "Maryland",
+        "answer": "Annapolis",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Annapolis is the capital of Maryland."
+      },
+      {
+        "id": "state-capital-21",
+        "front": "Massachusetts",
+        "answer": "Boston",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Boston is the capital of Massachusetts."
+      },
+      {
+        "id": "state-capital-22",
+        "front": "Michigan",
+        "answer": "Lansing",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Lansing is the capital of Michigan."
+      },
+      {
+        "id": "state-capital-23",
+        "front": "Minnesota",
+        "answer": "Saint Paul",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Saint Paul is the capital of Minnesota."
+      },
+      {
+        "id": "state-capital-24",
+        "front": "Mississippi",
+        "answer": "Jackson",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Jackson is the capital of Mississippi."
+      },
+      {
+        "id": "state-capital-25",
+        "front": "Missouri",
+        "answer": "Jefferson City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Jefferson City is the capital of Missouri."
+      },
+      {
+        "id": "state-capital-26",
+        "front": "Montana",
+        "answer": "Helena",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Helena is the capital of Montana."
+      },
+      {
+        "id": "state-capital-27",
+        "front": "Nebraska",
+        "answer": "Lincoln",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Lincoln is the capital of Nebraska."
+      },
+      {
+        "id": "state-capital-28",
+        "front": "Nevada",
+        "answer": "Carson City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Carson City is the capital of Nevada."
+      },
+      {
+        "id": "state-capital-29",
+        "front": "New Hampshire",
+        "answer": "Concord",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Concord is the capital of New Hampshire."
+      },
+      {
+        "id": "state-capital-30",
+        "front": "New Jersey",
+        "answer": "Trenton",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Trenton is the capital of New Jersey."
+      },
+      {
+        "id": "state-capital-31",
+        "front": "New Mexico",
+        "answer": "Santa Fe",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Santa Fe is the capital of New Mexico."
+      },
+      {
+        "id": "state-capital-32",
+        "front": "New York",
+        "answer": "Albany",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Albany is the capital of New York."
+      },
+      {
+        "id": "state-capital-33",
+        "front": "North Carolina",
+        "answer": "Raleigh",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Raleigh is the capital of North Carolina."
+      },
+      {
+        "id": "state-capital-34",
+        "front": "North Dakota",
+        "answer": "Bismarck",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Bismarck is the capital of North Dakota."
+      },
+      {
+        "id": "state-capital-35",
+        "front": "Ohio",
+        "answer": "Columbus",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Columbus is the capital of Ohio."
+      },
+      {
+        "id": "state-capital-36",
+        "front": "Oklahoma",
+        "answer": "Oklahoma City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Oklahoma City is the capital of Oklahoma."
+      },
+      {
+        "id": "state-capital-37",
+        "front": "Oregon",
+        "answer": "Salem",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Salem is the capital of Oregon."
+      },
+      {
+        "id": "state-capital-38",
+        "front": "Pennsylvania",
+        "answer": "Harrisburg",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Harrisburg is the capital of Pennsylvania."
+      },
+      {
+        "id": "state-capital-39",
+        "front": "Rhode Island",
+        "answer": "Providence",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Providence is the capital of Rhode Island."
+      },
+      {
+        "id": "state-capital-40",
+        "front": "South Carolina",
+        "answer": "Columbia",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Columbia is the capital of South Carolina."
+      },
+      {
+        "id": "state-capital-41",
+        "front": "South Dakota",
+        "answer": "Pierre",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Pierre is the capital of South Dakota."
+      },
+      {
+        "id": "state-capital-42",
+        "front": "Tennessee",
+        "answer": "Nashville",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Nashville is the capital of Tennessee."
+      },
+      {
+        "id": "state-capital-43",
+        "front": "Texas",
+        "answer": "Austin",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Austin is the capital of Texas."
+      },
+      {
+        "id": "state-capital-44",
+        "front": "Utah",
+        "answer": "Salt Lake City",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Salt Lake City is the capital of Utah."
+      },
+      {
+        "id": "state-capital-45",
+        "front": "Vermont",
+        "answer": "Montpelier",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Montpelier is the capital of Vermont."
+      },
+      {
+        "id": "state-capital-46",
+        "front": "Virginia",
+        "answer": "Richmond",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Richmond is the capital of Virginia."
+      },
+      {
+        "id": "state-capital-47",
+        "front": "Washington",
+        "answer": "Olympia",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Olympia is the capital of Washington."
+      },
+      {
+        "id": "state-capital-48",
+        "front": "West Virginia",
+        "answer": "Charleston",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Charleston is the capital of West Virginia."
+      },
+      {
+        "id": "state-capital-49",
+        "front": "Wisconsin",
+        "answer": "Madison",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Madison is the capital of Wisconsin."
+      },
+      {
+        "id": "state-capital-50",
+        "front": "Wyoming",
+        "answer": "Cheyenne",
+        "date": "Capital city",
+        "meta": "Geography",
+        "detail": "Cheyenne is the capital of Wyoming."
+      }
+    ]
+  },
+  {
+    "id": "word-origins",
+    "name": "Word Origins",
+    "subtitle": "Word → origin",
+    "category": 3,
+    "entries": [
+      {
+        "id": "word-origin-1",
+        "front": "Salary",
+        "answer": "Latin salarium — stipend, said to be 'salt-money,' from sal (salt)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Latin salarium — stipend, said to be 'salt-money,' from sal (salt)"
+      },
+      {
+        "id": "word-origin-2",
+        "front": "Muscle",
+        "answer": "Latin musculus — 'little mouse,' diminutive of mus (mouse)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Latin musculus — 'little mouse,' diminutive of mus (mouse)"
+      },
+      {
+        "id": "word-origin-3",
+        "front": "Disaster",
+        "answer": "Italian disastro — 'ill-starred,' dis- (bad) + astro (star)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Italian disastro — 'ill-starred,' dis- (bad) + astro (star)"
+      },
+      {
+        "id": "word-origin-4",
+        "front": "Trivia",
+        "answer": "Latin trivia — plural of trivium, 'place where three roads meet'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Latin trivia — plural of trivium, 'place where three roads meet'"
+      },
+      {
+        "id": "word-origin-5",
+        "front": "Clue",
+        "answer": "Variant of clew — 'ball of thread'; Ariadne's thread guided Theseus",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Variant of clew — 'ball of thread'; Ariadne's thread guided Theseus"
+      },
+      {
+        "id": "word-origin-6",
+        "front": "Lord",
+        "answer": "Old English hlafweard — 'loaf-guardian,' hlaf (bread) + weard (keeper)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Old English hlafweard — 'loaf-guardian,' hlaf (bread) + weard (keeper)"
+      },
+      {
+        "id": "word-origin-7",
+        "front": "Companion",
+        "answer": "Late Latin companio — 'bread fellow,' com (with) + panis (bread)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Late Latin companio — 'bread fellow,' com (with) + panis (bread)"
+      },
+      {
+        "id": "word-origin-8",
+        "front": "Panic",
+        "answer": "Greek panikon — 'of Pan'; panikon deima, 'panic fright' from god Pan",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek panikon — 'of Pan'; panikon deima, 'panic fright' from god Pan"
+      },
+      {
+        "id": "word-origin-9",
+        "front": "Tantalize",
+        "answer": "From Tantalus — Greek myth king teased by receding food and water",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "From Tantalus — Greek myth king teased by receding food and water"
+      },
+      {
+        "id": "word-origin-10",
+        "front": "Siren",
+        "answer": "Greek Seiren — sea nymph whose song lured sailors to destruction",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek Seiren — sea nymph whose song lured sailors to destruction"
+      },
+      {
+        "id": "word-origin-11",
+        "front": "Atlas",
+        "answer": "Greek Atlas — Titan upholding heaven; pictured on Mercator's map book",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek Atlas — Titan upholding heaven; pictured on Mercator's map book"
+      },
+      {
+        "id": "word-origin-12",
+        "front": "Cereal",
+        "answer": "Latin Cerealis — 'of Ceres,' Italic goddess of agriculture / grain",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Latin Cerealis — 'of Ceres,' Italic goddess of agriculture / grain"
+      },
+      {
+        "id": "word-origin-13",
+        "front": "Tragedy",
+        "answer": "Greek tragodia — apparently 'goat song,' tragos (goat) + oide (song)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek tragodia — apparently 'goat song,' tragos (goat) + oide (song)"
+      },
+      {
+        "id": "word-origin-14",
+        "front": "Sarcasm",
+        "answer": "Greek sarkasmos — sneer, from sarkazein, lit. 'strip flesh,' sarx (flesh)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek sarkasmos — sneer, from sarkazein, lit. 'strip flesh,' sarx (flesh)"
+      },
+      {
+        "id": "word-origin-15",
+        "front": "School",
+        "answer": "Greek skhole — 'leisure, spare time,' later learned discussion / school",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek skhole — 'leisure, spare time,' later learned discussion / school"
+      },
+      {
+        "id": "word-origin-16",
+        "front": "Gymnasium",
+        "answer": "Greek gymnasion — place to 'train naked,' from gymnos (naked)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek gymnasion — place to 'train naked,' from gymnos (naked)"
+      },
+      {
+        "id": "word-origin-17",
+        "front": "Galaxy",
+        "answer": "Greek galaxias kyklos — 'milky circle,' from gala (milk)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek galaxias kyklos — 'milky circle,' from gala (milk)"
+      },
+      {
+        "id": "word-origin-18",
+        "front": "Amethyst",
+        "answer": "Greek amethystos — 'not drunken,' a- (not) + methyskein (make drunk)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek amethystos — 'not drunken,' a- (not) + methyskein (make drunk)"
+      },
+      {
+        "id": "word-origin-19",
+        "front": "January",
+        "answer": "Latin Ianuarius (mensis) — '(month) of Janus,' god of beginnings",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Latin Ianuarius (mensis) — '(month) of Janus,' god of beginnings"
+      },
+      {
+        "id": "word-origin-20",
+        "front": "March",
+        "answer": "Latin Martius (mensis) — '(month) of Mars,' Roman god of war",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Latin Martius (mensis) — '(month) of Mars,' Roman god of war"
+      },
+      {
+        "id": "word-origin-21",
+        "front": "July",
+        "answer": "Latin Iulius — renamed for Julius Caesar; formerly Quintilis, 'fifth'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Latin Iulius — renamed for Julius Caesar; formerly Quintilis, 'fifth'"
+      },
+      {
+        "id": "word-origin-22",
+        "front": "August",
+        "answer": "Latin Augustus (mensis) — renamed from Sextilis 'sixth' for Augustus Caesar",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Latin Augustus (mensis) — renamed from Sextilis 'sixth' for Augustus Caesar"
+      },
+      {
+        "id": "word-origin-23",
+        "front": "September",
+        "answer": "Latin September — from septem 'seven'; 7th month of old Roman calendar",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Latin September — from septem 'seven'; 7th month of old Roman calendar"
+      },
+      {
+        "id": "word-origin-24",
+        "front": "Wednesday",
+        "answer": "Old English wodnesdæg — 'Woden's day' (Woden = Odin)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Old English wodnesdæg — 'Woden's day' (Woden = Odin)"
+      },
+      {
+        "id": "word-origin-25",
+        "front": "Thursday",
+        "answer": "Old English thunresdæg — 'Thor's day,' calque of Latin 'Jupiter's day'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Old English thunresdæg — 'Thor's day,' calque of Latin 'Jupiter's day'"
+      },
+      {
+        "id": "word-origin-26",
+        "front": "Window",
+        "answer": "Old Norse vindauga — 'wind-eye,' vindr (wind) + auga (eye)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Old Norse vindauga — 'wind-eye,' vindr (wind) + auga (eye)"
+      },
+      {
+        "id": "word-origin-27",
+        "front": "Berserk",
+        "answer": "Old Norse berserkr — probably 'bear-shirt,' a warrior in a bearskin",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Old Norse berserkr — probably 'bear-shirt,' a warrior in a bearskin"
+      },
+      {
+        "id": "word-origin-28",
+        "front": "Goodbye",
+        "answer": "English godbwye — contraction of 'God be with ye'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "English godbwye — contraction of 'God be with ye'"
+      },
+      {
+        "id": "word-origin-29",
+        "front": "Assassin",
+        "answer": "Arabic hashishin — 'hashish users' (Crusades-era sect)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Arabic hashishin — 'hashish users' (Crusades-era sect)"
+      },
+      {
+        "id": "word-origin-30",
+        "front": "Alcohol",
+        "answer": "Arabic al-kuhul — 'the kohl', fine powder for eyelids",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Arabic al-kuhul — 'the kohl', fine powder for eyelids"
+      },
+      {
+        "id": "word-origin-31",
+        "front": "Algebra",
+        "answer": "Arabic al-jabr — 'reunion of broken parts'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Arabic al-jabr — 'reunion of broken parts'"
+      },
+      {
+        "id": "word-origin-32",
+        "front": "Checkmate",
+        "answer": "Persian shah mat — 'the king is helpless'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Persian shah mat — 'the king is helpless'"
+      },
+      {
+        "id": "word-origin-33",
+        "front": "Magazine",
+        "answer": "Arabic makhazin — 'storehouses' (via Italian)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Arabic makhazin — 'storehouses' (via Italian)"
+      },
+      {
+        "id": "word-origin-34",
+        "front": "Arsenal",
+        "answer": "Arabic dar as-sina'ah — 'house of manufacture'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Arabic dar as-sina'ah — 'house of manufacture'"
+      },
+      {
+        "id": "word-origin-35",
+        "front": "Safari",
+        "answer": "Swahili, from Arabic safar — 'journey, expedition'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Swahili, from Arabic safar — 'journey, expedition'"
+      },
+      {
+        "id": "word-origin-36",
+        "front": "Zero",
+        "answer": "Arabic sifr — 'empty, cipher', for Sanskrit sunya 'empty'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Arabic sifr — 'empty, cipher', for Sanskrit sunya 'empty'"
+      },
+      {
+        "id": "word-origin-37",
+        "front": "Zenith",
+        "answer": "Arabic samt ar-ras — 'the way over the head'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Arabic samt ar-ras — 'the way over the head'"
+      },
+      {
+        "id": "word-origin-38",
+        "front": "Paradise",
+        "answer": "Avestan pairidaeza — 'enclosure, park' (walled around)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Avestan pairidaeza — 'enclosure, park' (walled around)"
+      },
+      {
+        "id": "word-origin-39",
+        "front": "Sugar",
+        "answer": "Sanskrit sharkara 'grit, ground sugar' via Persian/Arabic sukkar",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Sanskrit sharkara 'grit, ground sugar' via Persian/Arabic sukkar"
+      },
+      {
+        "id": "word-origin-40",
+        "front": "Coffee",
+        "answer": "Arabic qahwah via Turkish kahveh — 'coffee'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Arabic qahwah via Turkish kahveh — 'coffee'"
+      },
+      {
+        "id": "word-origin-41",
+        "front": "Tycoon",
+        "answer": "Japanese taikun — 'great lord' (the shogun's title)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Japanese taikun — 'great lord' (the shogun's title)"
+      },
+      {
+        "id": "word-origin-42",
+        "front": "Shampoo",
+        "answer": "Hindi champo — 'press! knead!' (originally a massage)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Hindi champo — 'press! knead!' (originally a massage)"
+      },
+      {
+        "id": "word-origin-43",
+        "front": "Jungle",
+        "answer": "Hindi jangal — 'wasteland, forest', from Sanskrit 'arid'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Hindi jangal — 'wasteland, forest', from Sanskrit 'arid'"
+      },
+      {
+        "id": "word-origin-44",
+        "front": "Orange",
+        "answer": "Arabic naranj, from Persian/Sanskrit naranga — 'orange tree'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Arabic naranj, from Persian/Sanskrit naranga — 'orange tree'"
+      },
+      {
+        "id": "word-origin-45",
+        "front": "Quarantine",
+        "answer": "Italian quaranta giorni — 'forty days' (Venice held ships 40 days, from 1377)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Italian quaranta giorni — 'forty days' (Venice held ships 40 days, from 1377)"
+      },
+      {
+        "id": "word-origin-46",
+        "front": "Malaria",
+        "answer": "Italian mal'aria — 'bad air' (the marsh air once blamed for the fever)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Italian mal'aria — 'bad air' (the marsh air once blamed for the fever)"
+      },
+      {
+        "id": "word-origin-47",
+        "front": "Influenza",
+        "answer": "Italian influenza — 'influence' (of the stars), Medieval Latin influentia",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Italian influenza — 'influence' (of the stars), Medieval Latin influentia"
+      },
+      {
+        "id": "word-origin-48",
+        "front": "Candidate",
+        "answer": "Latin candidatus — 'white-robed' (Roman office-seekers wore white togas)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Latin candidatus — 'white-robed' (Roman office-seekers wore white togas)"
+      },
+      {
+        "id": "word-origin-49",
+        "front": "Mentor",
+        "answer": "Greek Mentor — Odysseus's friend, adviser to Telemachus in the Odyssey",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek Mentor — Odysseus's friend, adviser to Telemachus in the Odyssey"
+      },
+      {
+        "id": "word-origin-50",
+        "front": "Hypocrite",
+        "answer": "Greek hypokrites — 'stage actor; pretender, dissembler'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek hypokrites — 'stage actor; pretender, dissembler'"
+      },
+      {
+        "id": "word-origin-51",
+        "front": "Cynic",
+        "answer": "Greek kynikos — 'dog-like,' from kyon 'dog' (Diogenes' sect)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek kynikos — 'dog-like,' from kyon 'dog' (Diogenes' sect)"
+      },
+      {
+        "id": "word-origin-52",
+        "front": "Stoic",
+        "answer": "Greek stoikos — from stoa 'porch'; Zeno taught at the Painted Porch",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek stoikos — from stoa 'porch'; Zeno taught at the Painted Porch"
+      },
+      {
+        "id": "word-origin-53",
+        "front": "Volcano",
+        "answer": "Italian vulcano — 'burning mountain,' from Vulcan, Roman god of fire",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Italian vulcano — 'burning mountain,' from Vulcan, Roman god of fire"
+      },
+      {
+        "id": "word-origin-54",
+        "front": "Robot",
+        "answer": "Czech robota — 'forced labor' (from Capek's 1920 play R.U.R.)",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Czech robota — 'forced labor' (from Capek's 1920 play R.U.R.)"
+      },
+      {
+        "id": "word-origin-55",
+        "front": "Boycott",
+        "answer": "Capt. Charles Boycott — Irish land agent ostracized in 1880 for refusing rent cuts",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Capt. Charles Boycott — Irish land agent ostracized in 1880 for refusing rent cuts"
+      },
+      {
+        "id": "word-origin-56",
+        "front": "Sandwich",
+        "answer": "John Montagu, 4th Earl of Sandwich — said to eat meat in bread at gaming table, 1762",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "John Montagu, 4th Earl of Sandwich — said to eat meat in bread at gaming table, 1762"
+      },
+      {
+        "id": "word-origin-57",
+        "front": "Silhouette",
+        "answer": "Etienne de Silhouette — French finance minister, 1759; name mocked his petty economies",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Etienne de Silhouette — French finance minister, 1759; name mocked his petty economies"
+      },
+      {
+        "id": "word-origin-58",
+        "front": "Mesmerize",
+        "answer": "Franz Anton Mesmer — Austrian physician behind 'animal magnetism,' propounded 1778",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Franz Anton Mesmer — Austrian physician behind 'animal magnetism,' propounded 1778"
+      },
+      {
+        "id": "word-origin-59",
+        "front": "Maverick",
+        "answer": "Samuel A. Maverick — Texas rancher notoriously negligent in branding his calves, 1867",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Samuel A. Maverick — Texas rancher notoriously negligent in branding his calves, 1867"
+      },
+      {
+        "id": "word-origin-60",
+        "front": "Sideburns",
+        "answer": "Gen. Ambrose E. Burnside — Civil War general; his side-whiskers were first 'burnsides'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Gen. Ambrose E. Burnside — Civil War general; his side-whiskers were first 'burnsides'"
+      },
+      {
+        "id": "word-origin-61",
+        "front": "Diesel",
+        "answer": "Rudolf Diesel — German mechanical engineer who designed this engine type, 1894",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Rudolf Diesel — German mechanical engineer who designed this engine type, 1894"
+      },
+      {
+        "id": "word-origin-62",
+        "front": "Leotard",
+        "answer": "Jules Leotard — French trapeze artist who performed in such a garment; word from 1881",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Jules Leotard — French trapeze artist who performed in such a garment; word from 1881"
+      },
+      {
+        "id": "word-origin-63",
+        "front": "Saxophone",
+        "answer": "Adolphe Sax — Belgian instrument maker who devised it c.1840, + Greek phone 'sound'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Adolphe Sax — Belgian instrument maker who devised it c.1840, + Greek phone 'sound'"
+      },
+      {
+        "id": "word-origin-64",
+        "front": "Jeans",
+        "answer": "Genoa, Italy — short for 'jean fustian,' twilled cotton cloth of Genoa",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Genoa, Italy — short for 'jean fustian,' twilled cotton cloth of Genoa"
+      },
+      {
+        "id": "word-origin-65",
+        "front": "Denim",
+        "answer": "Nimes, France — from French serge de Nimes, 'serge from Nimes,' 1690s",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Nimes, France — from French serge de Nimes, 'serge from Nimes,' 1690s"
+      },
+      {
+        "id": "word-origin-66",
+        "front": "Bikini",
+        "answer": "Bikini Atoll — named for the 1946 U.S. A-bomb test there; swimsuit coined 1947",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Bikini Atoll — named for the 1946 U.S. A-bomb test there; swimsuit coined 1947"
+      },
+      {
+        "id": "word-origin-67",
+        "front": "Canary",
+        "answer": "Canary Islands — bird native there; Spanish canario, 'of the Canary Islands'",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Canary Islands — bird native there; Spanish canario, 'of the Canary Islands'"
+      },
+      {
+        "id": "word-origin-68",
+        "front": "Vandal",
+        "answer": "The Vandals — Germanic tribe that sacked Rome in 455 under Genseric",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "The Vandals — Germanic tribe that sacked Rome in 455 under Genseric"
+      },
+      {
+        "id": "word-origin-69",
+        "front": "Ostracize",
+        "answer": "Greek ostrakon, 'potsherd' — Athenians voted to banish by scratching names on potsherds",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Greek ostrakon, 'potsherd' — Athenians voted to banish by scratching names on potsherds"
+      },
+      {
+        "id": "word-origin-70",
+        "front": "Marathon",
+        "answer": "Marathon, Greece — town in Attica; long-distance race named for it, 1896 Olympics",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Marathon, Greece — town in Attica; long-distance race named for it, 1896 Olympics"
+      },
+      {
+        "id": "word-origin-71",
+        "front": "Spartan",
+        "answer": "Sparta, Greece — city famed for frugality and valor; extended sense from 1640s",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Sparta, Greece — city famed for frugality and valor; extended sense from 1640s"
+      },
+      {
+        "id": "word-origin-72",
+        "front": "Dollar",
+        "answer": "Joachimsthal, Bohemia — from Joachimstaler, coin minted 1519 from silver mined there",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Joachimsthal, Bohemia — from Joachimstaler, coin minted 1519 from silver mined there"
+      },
+      {
+        "id": "word-origin-73",
+        "front": "Coach",
+        "answer": "Hungarian kocsi — '(carriage) of Kocs,' the village where it was first made",
+        "date": "Word origin",
+        "meta": "Words",
+        "detail": "Hungarian kocsi — '(carriage) of Kocs,' the village where it was first made"
+      }
+    ]
+  },
+  {
+    "id": "hits-60s",
+    "name": "#1 Hits of the '60s",
+    "subtitle": "Song → artist",
+    "category": 6,
+    "entries": [
+      {
+        "id": "hit60-1",
+        "front": "El Paso",
+        "answer": "Marty Robbins",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'El Paso' — Marty Robbins hit #1 in 1960."
+      },
+      {
+        "id": "hit60-2",
+        "front": "Running Bear",
+        "answer": "Johnny Preston",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Running Bear' — Johnny Preston hit #1 in 1960."
+      },
+      {
+        "id": "hit60-3",
+        "front": "Teen Angel",
+        "answer": "Mark Dinning",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Teen Angel' — Mark Dinning hit #1 in 1960."
+      },
+      {
+        "id": "hit60-4",
+        "front": "Theme from 'A Summer Place'",
+        "answer": "Percy Faith",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Theme from 'A Summer Place'' — Percy Faith hit #1 in 1960."
+      },
+      {
+        "id": "hit60-5",
+        "front": "Stuck on You",
+        "answer": "Elvis Presley",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Stuck on You' — Elvis Presley hit #1 in 1960."
+      },
+      {
+        "id": "hit60-6",
+        "front": "Cathy's Clown",
+        "answer": "The Everly Brothers",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Cathy's Clown' — The Everly Brothers hit #1 in 1960."
+      },
+      {
+        "id": "hit60-7",
+        "front": "Everybody's Somebody's Fool",
+        "answer": "Connie Francis",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Everybody's Somebody's Fool' — Connie Francis hit #1 in 1960."
+      },
+      {
+        "id": "hit60-8",
+        "front": "Alley-Oop",
+        "answer": "Hollywood Argyles",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Alley-Oop' — Hollywood Argyles hit #1 in 1960."
+      },
+      {
+        "id": "hit60-9",
+        "front": "I'm Sorry",
+        "answer": "Brenda Lee",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'I'm Sorry' — Brenda Lee hit #1 in 1960."
+      },
+      {
+        "id": "hit60-10",
+        "front": "Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini",
+        "answer": "Brian Hyland",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini' — Brian Hyland hit #1 in 1960."
+      },
+      {
+        "id": "hit60-11",
+        "front": "It's Now or Never",
+        "answer": "Elvis Presley",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'It's Now or Never' — Elvis Presley hit #1 in 1960."
+      },
+      {
+        "id": "hit60-12",
+        "front": "The Twist",
+        "answer": "Chubby Checker",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'The Twist' — Chubby Checker hit #1 in 1960."
+      },
+      {
+        "id": "hit60-13",
+        "front": "My Heart Has a Mind of Its Own",
+        "answer": "Connie Francis",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'My Heart Has a Mind of Its Own' — Connie Francis hit #1 in 1960."
+      },
+      {
+        "id": "hit60-14",
+        "front": "Mr. Custer",
+        "answer": "Larry Verne",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Mr. Custer' — Larry Verne hit #1 in 1960."
+      },
+      {
+        "id": "hit60-15",
+        "front": "Save the Last Dance for Me",
+        "answer": "The Drifters",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Save the Last Dance for Me' — The Drifters hit #1 in 1960."
+      },
+      {
+        "id": "hit60-16",
+        "front": "I Want to Be Wanted",
+        "answer": "Brenda Lee",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'I Want to Be Wanted' — Brenda Lee hit #1 in 1960."
+      },
+      {
+        "id": "hit60-17",
+        "front": "Georgia on My Mind",
+        "answer": "Ray Charles",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Georgia on My Mind' — Ray Charles hit #1 in 1960."
+      },
+      {
+        "id": "hit60-18",
+        "front": "Stay",
+        "answer": "Maurice Williams and the Zodiacs",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Stay' — Maurice Williams and the Zodiacs hit #1 in 1960."
+      },
+      {
+        "id": "hit60-19",
+        "front": "Are You Lonesome Tonight?",
+        "answer": "Elvis Presley",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Are You Lonesome Tonight?' — Elvis Presley hit #1 in 1960."
+      },
+      {
+        "id": "hit60-20",
+        "front": "Wonderland by Night",
+        "answer": "Bert Kaempfert",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Wonderland by Night' — Bert Kaempfert hit #1 in 1961."
+      },
+      {
+        "id": "hit60-21",
+        "front": "Will You Love Me Tomorrow",
+        "answer": "The Shirelles",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Will You Love Me Tomorrow' — The Shirelles hit #1 in 1961."
+      },
+      {
+        "id": "hit60-22",
+        "front": "Calcutta",
+        "answer": "Lawrence Welk",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Calcutta' — Lawrence Welk hit #1 in 1961."
+      },
+      {
+        "id": "hit60-23",
+        "front": "Pony Time",
+        "answer": "Chubby Checker",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Pony Time' — Chubby Checker hit #1 in 1961."
+      },
+      {
+        "id": "hit60-24",
+        "front": "Surrender",
+        "answer": "Elvis Presley",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Surrender' — Elvis Presley hit #1 in 1961."
+      },
+      {
+        "id": "hit60-25",
+        "front": "Blue Moon",
+        "answer": "The Marcels",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Blue Moon' — The Marcels hit #1 in 1961."
+      },
+      {
+        "id": "hit60-26",
+        "front": "Runaway",
+        "answer": "Del Shannon",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Runaway' — Del Shannon hit #1 in 1961."
+      },
+      {
+        "id": "hit60-27",
+        "front": "Mother-in-Law",
+        "answer": "Ernie K-Doe",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Mother-in-Law' — Ernie K-Doe hit #1 in 1961."
+      },
+      {
+        "id": "hit60-28",
+        "front": "Travelin' Man",
+        "answer": "Ricky Nelson",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Travelin' Man' — Ricky Nelson hit #1 in 1961."
+      },
+      {
+        "id": "hit60-29",
+        "front": "Running Scared",
+        "answer": "Roy Orbison",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Running Scared' — Roy Orbison hit #1 in 1961."
+      },
+      {
+        "id": "hit60-30",
+        "front": "Moody River",
+        "answer": "Pat Boone",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Moody River' — Pat Boone hit #1 in 1961."
+      },
+      {
+        "id": "hit60-31",
+        "front": "Quarter to Three",
+        "answer": "Gary U.S. Bonds",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Quarter to Three' — Gary U.S. Bonds hit #1 in 1961."
+      },
+      {
+        "id": "hit60-32",
+        "front": "Tossin' and Turnin'",
+        "answer": "Bobby Lewis",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Tossin' and Turnin'' — Bobby Lewis hit #1 in 1961."
+      },
+      {
+        "id": "hit60-33",
+        "front": "Wooden Heart (Muss I Denn)",
+        "answer": "Joe Dowell",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Wooden Heart (Muss I Denn)' — Joe Dowell hit #1 in 1961."
+      },
+      {
+        "id": "hit60-34",
+        "front": "Michael",
+        "answer": "The Highwaymen",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Michael' — The Highwaymen hit #1 in 1961."
+      },
+      {
+        "id": "hit60-35",
+        "front": "Take Good Care of My Baby",
+        "answer": "Bobby Vee",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Take Good Care of My Baby' — Bobby Vee hit #1 in 1961."
+      },
+      {
+        "id": "hit60-36",
+        "front": "Hit the Road Jack",
+        "answer": "Ray Charles",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Hit the Road Jack' — Ray Charles hit #1 in 1961."
+      },
+      {
+        "id": "hit60-37",
+        "front": "Runaround Sue",
+        "answer": "Dion",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Runaround Sue' — Dion hit #1 in 1961."
+      },
+      {
+        "id": "hit60-38",
+        "front": "Big Bad John",
+        "answer": "Jimmy Dean",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Big Bad John' — Jimmy Dean hit #1 in 1961."
+      },
+      {
+        "id": "hit60-39",
+        "front": "Please Mr. Postman",
+        "answer": "The Marvelettes",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Please Mr. Postman' — The Marvelettes hit #1 in 1961."
+      },
+      {
+        "id": "hit60-40",
+        "front": "The Lion Sleeps Tonight",
+        "answer": "The Tokens",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'The Lion Sleeps Tonight' — The Tokens hit #1 in 1961."
+      },
+      {
+        "id": "hit60-41",
+        "front": "The Twist",
+        "answer": "Chubby Checker",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'The Twist' — Chubby Checker hit #1 in 1962."
+      },
+      {
+        "id": "hit60-42",
+        "front": "Peppermint Twist",
+        "answer": "Joey Dee and the Starliters",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Peppermint Twist' — Joey Dee and the Starliters hit #1 in 1962."
+      },
+      {
+        "id": "hit60-43",
+        "front": "Duke of Earl",
+        "answer": "Gene Chandler",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Duke of Earl' — Gene Chandler hit #1 in 1962."
+      },
+      {
+        "id": "hit60-44",
+        "front": "Hey! Baby",
+        "answer": "Bruce Channel",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Hey! Baby' — Bruce Channel hit #1 in 1962."
+      },
+      {
+        "id": "hit60-45",
+        "front": "Don't Break the Heart That Loves You",
+        "answer": "Connie Francis",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Don't Break the Heart That Loves You' — Connie Francis hit #1 in 1962."
+      },
+      {
+        "id": "hit60-46",
+        "front": "Johnny Angel",
+        "answer": "Shelley Fabares",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Johnny Angel' — Shelley Fabares hit #1 in 1962."
+      },
+      {
+        "id": "hit60-47",
+        "front": "Good Luck Charm",
+        "answer": "Elvis Presley",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Good Luck Charm' — Elvis Presley hit #1 in 1962."
+      },
+      {
+        "id": "hit60-48",
+        "front": "Soldier Boy",
+        "answer": "The Shirelles",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Soldier Boy' — The Shirelles hit #1 in 1962."
+      },
+      {
+        "id": "hit60-49",
+        "front": "Stranger on the Shore",
+        "answer": "Mr. Acker Bilk",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Stranger on the Shore' — Mr. Acker Bilk hit #1 in 1962."
+      },
+      {
+        "id": "hit60-50",
+        "front": "I Can't Stop Loving You",
+        "answer": "Ray Charles",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'I Can't Stop Loving You' — Ray Charles hit #1 in 1962."
+      },
+      {
+        "id": "hit60-51",
+        "front": "The Stripper",
+        "answer": "David Rose",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'The Stripper' — David Rose hit #1 in 1962."
+      },
+      {
+        "id": "hit60-52",
+        "front": "Roses Are Red (My Love)",
+        "answer": "Bobby Vinton",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Roses Are Red (My Love)' — Bobby Vinton hit #1 in 1962."
+      },
+      {
+        "id": "hit60-53",
+        "front": "Breaking Up Is Hard to Do",
+        "answer": "Neil Sedaka",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Breaking Up Is Hard to Do' — Neil Sedaka hit #1 in 1962."
+      },
+      {
+        "id": "hit60-54",
+        "front": "The Loco-Motion",
+        "answer": "Little Eva",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'The Loco-Motion' — Little Eva hit #1 in 1962."
+      },
+      {
+        "id": "hit60-55",
+        "front": "Sheila",
+        "answer": "Tommy Roe",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Sheila' — Tommy Roe hit #1 in 1962."
+      },
+      {
+        "id": "hit60-56",
+        "front": "Sherry",
+        "answer": "The Four Seasons",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Sherry' — The Four Seasons hit #1 in 1962."
+      },
+      {
+        "id": "hit60-57",
+        "front": "Monster Mash",
+        "answer": "Bobby \"Boris\" Pickett and the Crypt-Kickers",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Monster Mash' — Bobby \"Boris\" Pickett and the Crypt-Kickers hit #1 in 1962."
+      },
+      {
+        "id": "hit60-58",
+        "front": "He's a Rebel",
+        "answer": "The Crystals",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'He's a Rebel' — The Crystals hit #1 in 1962."
+      },
+      {
+        "id": "hit60-59",
+        "front": "Big Girls Don't Cry",
+        "answer": "The Four Seasons",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Big Girls Don't Cry' — The Four Seasons hit #1 in 1962."
+      },
+      {
+        "id": "hit60-60",
+        "front": "Telstar",
+        "answer": "The Tornados",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Telstar' — The Tornados hit #1 in 1962."
+      },
+      {
+        "id": "hit60-61",
+        "front": "Go Away Little Girl",
+        "answer": "Steve Lawrence",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Go Away Little Girl' — Steve Lawrence hit #1 in 1963."
+      },
+      {
+        "id": "hit60-62",
+        "front": "Walk Right In",
+        "answer": "The Rooftop Singers",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Walk Right In' — The Rooftop Singers hit #1 in 1963."
+      },
+      {
+        "id": "hit60-63",
+        "front": "Hey Paula",
+        "answer": "Paul & Paula",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Hey Paula' — Paul & Paula hit #1 in 1963."
+      },
+      {
+        "id": "hit60-64",
+        "front": "Walk Like a Man",
+        "answer": "The Four Seasons",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Walk Like a Man' — The Four Seasons hit #1 in 1963."
+      },
+      {
+        "id": "hit60-65",
+        "front": "Our Day Will Come",
+        "answer": "Ruby & the Romantics",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Our Day Will Come' — Ruby & the Romantics hit #1 in 1963."
+      },
+      {
+        "id": "hit60-66",
+        "front": "He's So Fine",
+        "answer": "The Chiffons",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'He's So Fine' — The Chiffons hit #1 in 1963."
+      },
+      {
+        "id": "hit60-67",
+        "front": "I Will Follow Him",
+        "answer": "Little Peggy March",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'I Will Follow Him' — Little Peggy March hit #1 in 1963."
+      },
+      {
+        "id": "hit60-68",
+        "front": "If You Wanna Be Happy",
+        "answer": "Jimmy Soul",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'If You Wanna Be Happy' — Jimmy Soul hit #1 in 1963."
+      },
+      {
+        "id": "hit60-69",
+        "front": "It's My Party",
+        "answer": "Lesley Gore",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'It's My Party' — Lesley Gore hit #1 in 1963."
+      },
+      {
+        "id": "hit60-70",
+        "front": "Sukiyaki",
+        "answer": "Kyu Sakamoto",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Sukiyaki' — Kyu Sakamoto hit #1 in 1963."
+      },
+      {
+        "id": "hit60-71",
+        "front": "Easier Said Than Done",
+        "answer": "The Essex",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Easier Said Than Done' — The Essex hit #1 in 1963."
+      },
+      {
+        "id": "hit60-72",
+        "front": "Surf City",
+        "answer": "Jan and Dean",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Surf City' — Jan and Dean hit #1 in 1963."
+      },
+      {
+        "id": "hit60-73",
+        "front": "So Much in Love",
+        "answer": "The Tymes",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'So Much in Love' — The Tymes hit #1 in 1963."
+      },
+      {
+        "id": "hit60-74",
+        "front": "Fingertips",
+        "answer": "Little Stevie Wonder",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Fingertips' — Little Stevie Wonder hit #1 in 1963."
+      },
+      {
+        "id": "hit60-75",
+        "front": "My Boyfriend's Back",
+        "answer": "The Angels",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'My Boyfriend's Back' — The Angels hit #1 in 1963."
+      },
+      {
+        "id": "hit60-76",
+        "front": "Blue Velvet",
+        "answer": "Bobby Vinton",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Blue Velvet' — Bobby Vinton hit #1 in 1963."
+      },
+      {
+        "id": "hit60-77",
+        "front": "Sugar Shack",
+        "answer": "Jimmy Gilmer and the Fireballs",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Sugar Shack' — Jimmy Gilmer and the Fireballs hit #1 in 1963."
+      },
+      {
+        "id": "hit60-78",
+        "front": "Deep Purple",
+        "answer": "Nino Tempo and April Stevens",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Deep Purple' — Nino Tempo and April Stevens hit #1 in 1963."
+      },
+      {
+        "id": "hit60-79",
+        "front": "I'm Leaving It Up to You",
+        "answer": "Dale & Grace",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'I'm Leaving It Up to You' — Dale & Grace hit #1 in 1963."
+      },
+      {
+        "id": "hit60-80",
+        "front": "Dominique",
+        "answer": "The Singing Nun",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Dominique' — The Singing Nun hit #1 in 1963."
+      },
+      {
+        "id": "hit60-81",
+        "front": "There! I've Said It Again",
+        "answer": "Bobby Vinton",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'There! I've Said It Again' — Bobby Vinton hit #1 in 1964."
+      },
+      {
+        "id": "hit60-82",
+        "front": "I Want to Hold Your Hand",
+        "answer": "The Beatles",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'I Want to Hold Your Hand' — The Beatles hit #1 in 1964."
+      },
+      {
+        "id": "hit60-83",
+        "front": "She Loves You",
+        "answer": "The Beatles",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'She Loves You' — The Beatles hit #1 in 1964."
+      },
+      {
+        "id": "hit60-84",
+        "front": "Can't Buy Me Love",
+        "answer": "The Beatles",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Can't Buy Me Love' — The Beatles hit #1 in 1964."
+      },
+      {
+        "id": "hit60-85",
+        "front": "Hello, Dolly!",
+        "answer": "Louis Armstrong",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Hello, Dolly!' — Louis Armstrong hit #1 in 1964."
+      },
+      {
+        "id": "hit60-86",
+        "front": "My Guy",
+        "answer": "Mary Wells",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'My Guy' — Mary Wells hit #1 in 1964."
+      },
+      {
+        "id": "hit60-87",
+        "front": "Love Me Do",
+        "answer": "The Beatles",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Love Me Do' — The Beatles hit #1 in 1964."
+      },
+      {
+        "id": "hit60-88",
+        "front": "Chapel of Love",
+        "answer": "The Dixie Cups",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Chapel of Love' — The Dixie Cups hit #1 in 1964."
+      },
+      {
+        "id": "hit60-89",
+        "front": "A World Without Love",
+        "answer": "Peter and Gordon",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'A World Without Love' — Peter and Gordon hit #1 in 1964."
+      },
+      {
+        "id": "hit60-90",
+        "front": "I Get Around",
+        "answer": "The Beach Boys",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'I Get Around' — The Beach Boys hit #1 in 1964."
+      },
+      {
+        "id": "hit60-91",
+        "front": "Rag Doll",
+        "answer": "The Four Seasons",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Rag Doll' — The Four Seasons hit #1 in 1964."
+      },
+      {
+        "id": "hit60-92",
+        "front": "A Hard Day's Night",
+        "answer": "The Beatles",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'A Hard Day's Night' — The Beatles hit #1 in 1964."
+      },
+      {
+        "id": "hit60-93",
+        "front": "Everybody Loves Somebody",
+        "answer": "Dean Martin",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Everybody Loves Somebody' — Dean Martin hit #1 in 1964."
+      },
+      {
+        "id": "hit60-94",
+        "front": "Where Did Our Love Go",
+        "answer": "The Supremes",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Where Did Our Love Go' — The Supremes hit #1 in 1964."
+      },
+      {
+        "id": "hit60-95",
+        "front": "The House of the Rising Sun",
+        "answer": "The Animals",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'The House of the Rising Sun' — The Animals hit #1 in 1964."
+      },
+      {
+        "id": "hit60-96",
+        "front": "Oh, Pretty Woman",
+        "answer": "Roy Orbison",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Oh, Pretty Woman' — Roy Orbison hit #1 in 1964."
+      },
+      {
+        "id": "hit60-97",
+        "front": "Do Wah Diddy Diddy",
+        "answer": "Manfred Mann",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Do Wah Diddy Diddy' — Manfred Mann hit #1 in 1964."
+      },
+      {
+        "id": "hit60-98",
+        "front": "Baby Love",
+        "answer": "The Supremes",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Baby Love' — The Supremes hit #1 in 1964."
+      },
+      {
+        "id": "hit60-99",
+        "front": "Leader of the Pack",
+        "answer": "The Shangri-Las",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Leader of the Pack' — The Shangri-Las hit #1 in 1964."
+      },
+      {
+        "id": "hit60-100",
+        "front": "Ringo",
+        "answer": "Lorne Greene",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Ringo' — Lorne Greene hit #1 in 1964."
+      },
+      {
+        "id": "hit60-101",
+        "front": "Mr. Lonely",
+        "answer": "Bobby Vinton",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Mr. Lonely' — Bobby Vinton hit #1 in 1964."
+      },
+      {
+        "id": "hit60-102",
+        "front": "Come See About Me",
+        "answer": "The Supremes",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Come See About Me' — The Supremes hit #1 in 1964."
+      },
+      {
+        "id": "hit60-103",
+        "front": "I Feel Fine",
+        "answer": "The Beatles",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'I Feel Fine' — The Beatles hit #1 in 1964."
+      },
+      {
+        "id": "hit60-104",
+        "front": "Downtown",
+        "answer": "Petula Clark",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Downtown' — Petula Clark hit #1 in 1965."
+      },
+      {
+        "id": "hit60-105",
+        "front": "You've Lost That Lovin' Feelin'",
+        "answer": "The Righteous Brothers",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'You've Lost That Lovin' Feelin'' — The Righteous Brothers hit #1 in 1965."
+      },
+      {
+        "id": "hit60-106",
+        "front": "This Diamond Ring",
+        "answer": "Gary Lewis & The Playboys",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'This Diamond Ring' — Gary Lewis & The Playboys hit #1 in 1965."
+      },
+      {
+        "id": "hit60-107",
+        "front": "My Girl",
+        "answer": "The Temptations",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'My Girl' — The Temptations hit #1 in 1965."
+      },
+      {
+        "id": "hit60-108",
+        "front": "Eight Days a Week",
+        "answer": "The Beatles",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Eight Days a Week' — The Beatles hit #1 in 1965."
+      },
+      {
+        "id": "hit60-109",
+        "front": "Stop! In the Name of Love",
+        "answer": "The Supremes",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Stop! In the Name of Love' — The Supremes hit #1 in 1965."
+      },
+      {
+        "id": "hit60-110",
+        "front": "I'm Telling You Now",
+        "answer": "Freddie and the Dreamers",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'I'm Telling You Now' — Freddie and the Dreamers hit #1 in 1965."
+      },
+      {
+        "id": "hit60-111",
+        "front": "Game of Love",
+        "answer": "Wayne Fontana & The Mindbenders",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Game of Love' — Wayne Fontana & The Mindbenders hit #1 in 1965."
+      },
+      {
+        "id": "hit60-112",
+        "front": "Mrs. Brown, You've Got a Lovely Daughter",
+        "answer": "Herman's Hermits",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Mrs. Brown, You've Got a Lovely Daughter' — Herman's Hermits hit #1 in 1965."
+      },
+      {
+        "id": "hit60-113",
+        "front": "Ticket to Ride",
+        "answer": "The Beatles",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Ticket to Ride' — The Beatles hit #1 in 1965."
+      },
+      {
+        "id": "hit60-114",
+        "front": "Help Me, Rhonda",
+        "answer": "The Beach Boys",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Help Me, Rhonda' — The Beach Boys hit #1 in 1965."
+      },
+      {
+        "id": "hit60-115",
+        "front": "Back in My Arms Again",
+        "answer": "The Supremes",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Back in My Arms Again' — The Supremes hit #1 in 1965."
+      },
+      {
+        "id": "hit60-116",
+        "front": "I Can't Help Myself (Sugar Pie, Honey Bunch)",
+        "answer": "Four Tops",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'I Can't Help Myself (Sugar Pie, Honey Bunch)' — Four Tops hit #1 in 1965."
+      },
+      {
+        "id": "hit60-117",
+        "front": "Mr. Tambourine Man",
+        "answer": "The Byrds",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Mr. Tambourine Man' — The Byrds hit #1 in 1965."
+      },
+      {
+        "id": "hit60-118",
+        "front": "(I Can't Get No) Satisfaction",
+        "answer": "The Rolling Stones",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'(I Can't Get No) Satisfaction' — The Rolling Stones hit #1 in 1965."
+      },
+      {
+        "id": "hit60-119",
+        "front": "I'm Henry VIII, I Am",
+        "answer": "Herman's Hermits",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'I'm Henry VIII, I Am' — Herman's Hermits hit #1 in 1965."
+      },
+      {
+        "id": "hit60-120",
+        "front": "I Got You Babe",
+        "answer": "Sonny & Cher",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'I Got You Babe' — Sonny & Cher hit #1 in 1965."
+      },
+      {
+        "id": "hit60-121",
+        "front": "Help!",
+        "answer": "The Beatles",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Help!' — The Beatles hit #1 in 1965."
+      },
+      {
+        "id": "hit60-122",
+        "front": "Eve of Destruction",
+        "answer": "Barry McGuire",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Eve of Destruction' — Barry McGuire hit #1 in 1965."
+      },
+      {
+        "id": "hit60-123",
+        "front": "Hang On Sloopy",
+        "answer": "The McCoys",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Hang On Sloopy' — The McCoys hit #1 in 1965."
+      },
+      {
+        "id": "hit60-124",
+        "front": "Yesterday",
+        "answer": "The Beatles",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Yesterday' — The Beatles hit #1 in 1965."
+      },
+      {
+        "id": "hit60-125",
+        "front": "Get Off of My Cloud",
+        "answer": "The Rolling Stones",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Get Off of My Cloud' — The Rolling Stones hit #1 in 1965."
+      },
+      {
+        "id": "hit60-126",
+        "front": "I Hear a Symphony",
+        "answer": "The Supremes",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'I Hear a Symphony' — The Supremes hit #1 in 1965."
+      },
+      {
+        "id": "hit60-127",
+        "front": "Turn! Turn! Turn! (To Everything There Is a Season)",
+        "answer": "The Byrds",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Turn! Turn! Turn! (To Everything There Is a Season)' — The Byrds hit #1 in 1965."
+      },
+      {
+        "id": "hit60-128",
+        "front": "Over and Over",
+        "answer": "The Dave Clark Five",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Over and Over' — The Dave Clark Five hit #1 in 1965."
+      },
+      {
+        "id": "hit60-129",
+        "front": "The Sound of Silence",
+        "answer": "Simon & Garfunkel",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'The Sound of Silence' — Simon & Garfunkel hit #1 in 1966."
+      },
+      {
+        "id": "hit60-130",
+        "front": "We Can Work It Out",
+        "answer": "The Beatles",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'We Can Work It Out' — The Beatles hit #1 in 1966."
+      },
+      {
+        "id": "hit60-131",
+        "front": "My Love",
+        "answer": "Petula Clark",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'My Love' — Petula Clark hit #1 in 1966."
+      },
+      {
+        "id": "hit60-132",
+        "front": "Lightnin' Strikes",
+        "answer": "Lou Christie",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Lightnin' Strikes' — Lou Christie hit #1 in 1966."
+      },
+      {
+        "id": "hit60-133",
+        "front": "These Boots Are Made for Walkin'",
+        "answer": "Nancy Sinatra",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'These Boots Are Made for Walkin'' — Nancy Sinatra hit #1 in 1966."
+      },
+      {
+        "id": "hit60-134",
+        "front": "The Ballad of the Green Berets",
+        "answer": "Barry Sadler",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'The Ballad of the Green Berets' — Barry Sadler hit #1 in 1966."
+      },
+      {
+        "id": "hit60-135",
+        "front": "(You're My) Soul and Inspiration",
+        "answer": "The Righteous Brothers",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'(You're My) Soul and Inspiration' — The Righteous Brothers hit #1 in 1966."
+      },
+      {
+        "id": "hit60-136",
+        "front": "Good Lovin'",
+        "answer": "The Young Rascals",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Good Lovin'' — The Young Rascals hit #1 in 1966."
+      },
+      {
+        "id": "hit60-137",
+        "front": "Monday, Monday",
+        "answer": "The Mamas & the Papas",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Monday, Monday' — The Mamas & the Papas hit #1 in 1966."
+      },
+      {
+        "id": "hit60-138",
+        "front": "When a Man Loves a Woman",
+        "answer": "Percy Sledge",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'When a Man Loves a Woman' — Percy Sledge hit #1 in 1966."
+      },
+      {
+        "id": "hit60-139",
+        "front": "Paint It Black",
+        "answer": "The Rolling Stones",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Paint It Black' — The Rolling Stones hit #1 in 1966."
+      },
+      {
+        "id": "hit60-140",
+        "front": "Paperback Writer",
+        "answer": "The Beatles",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Paperback Writer' — The Beatles hit #1 in 1966."
+      },
+      {
+        "id": "hit60-141",
+        "front": "Strangers in the Night",
+        "answer": "Frank Sinatra",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Strangers in the Night' — Frank Sinatra hit #1 in 1966."
+      },
+      {
+        "id": "hit60-142",
+        "front": "Hanky Panky",
+        "answer": "Tommy James and the Shondells",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Hanky Panky' — Tommy James and the Shondells hit #1 in 1966."
+      },
+      {
+        "id": "hit60-143",
+        "front": "Wild Thing",
+        "answer": "The Troggs",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Wild Thing' — The Troggs hit #1 in 1966."
+      },
+      {
+        "id": "hit60-144",
+        "front": "Summer in the City",
+        "answer": "The Lovin' Spoonful",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Summer in the City' — The Lovin' Spoonful hit #1 in 1966."
+      },
+      {
+        "id": "hit60-145",
+        "front": "Sunshine Superman",
+        "answer": "Donovan",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Sunshine Superman' — Donovan hit #1 in 1966."
+      },
+      {
+        "id": "hit60-146",
+        "front": "You Can't Hurry Love",
+        "answer": "The Supremes",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'You Can't Hurry Love' — The Supremes hit #1 in 1966."
+      },
+      {
+        "id": "hit60-147",
+        "front": "Cherish",
+        "answer": "The Association",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Cherish' — The Association hit #1 in 1966."
+      },
+      {
+        "id": "hit60-148",
+        "front": "Reach Out I'll Be There",
+        "answer": "Four Tops",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Reach Out I'll Be There' — Four Tops hit #1 in 1966."
+      },
+      {
+        "id": "hit60-149",
+        "front": "96 Tears",
+        "answer": "? & the Mysterians",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'96 Tears' — ? & the Mysterians hit #1 in 1966."
+      },
+      {
+        "id": "hit60-150",
+        "front": "Last Train to Clarksville",
+        "answer": "The Monkees",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Last Train to Clarksville' — The Monkees hit #1 in 1966."
+      },
+      {
+        "id": "hit60-151",
+        "front": "Poor Side of Town",
+        "answer": "Johnny Rivers",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Poor Side of Town' — Johnny Rivers hit #1 in 1966."
+      },
+      {
+        "id": "hit60-152",
+        "front": "You Keep Me Hangin' On",
+        "answer": "The Supremes",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'You Keep Me Hangin' On' — The Supremes hit #1 in 1966."
+      },
+      {
+        "id": "hit60-153",
+        "front": "Winchester Cathedral",
+        "answer": "The New Vaudeville Band",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Winchester Cathedral' — The New Vaudeville Band hit #1 in 1966."
+      },
+      {
+        "id": "hit60-154",
+        "front": "Good Vibrations",
+        "answer": "The Beach Boys",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Good Vibrations' — The Beach Boys hit #1 in 1966."
+      },
+      {
+        "id": "hit60-155",
+        "front": "I'm a Believer",
+        "answer": "The Monkees",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'I'm a Believer' — The Monkees hit #1 in 1966."
+      },
+      {
+        "id": "hit60-156",
+        "front": "Kind of a Drag",
+        "answer": "The Buckinghams",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Kind of a Drag' — The Buckinghams hit #1 in 1967."
+      },
+      {
+        "id": "hit60-157",
+        "front": "Ruby Tuesday",
+        "answer": "The Rolling Stones",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Ruby Tuesday' — The Rolling Stones hit #1 in 1967."
+      },
+      {
+        "id": "hit60-158",
+        "front": "Love Is Here and Now You're Gone",
+        "answer": "The Supremes",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Love Is Here and Now You're Gone' — The Supremes hit #1 in 1967."
+      },
+      {
+        "id": "hit60-159",
+        "front": "Penny Lane",
+        "answer": "The Beatles",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Penny Lane' — The Beatles hit #1 in 1967."
+      },
+      {
+        "id": "hit60-160",
+        "front": "Happy Together",
+        "answer": "The Turtles",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Happy Together' — The Turtles hit #1 in 1967."
+      },
+      {
+        "id": "hit60-161",
+        "front": "Somethin' Stupid",
+        "answer": "Nancy Sinatra and Frank Sinatra",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Somethin' Stupid' — Nancy Sinatra and Frank Sinatra hit #1 in 1967."
+      },
+      {
+        "id": "hit60-162",
+        "front": "The Happening",
+        "answer": "The Supremes",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'The Happening' — The Supremes hit #1 in 1967."
+      },
+      {
+        "id": "hit60-163",
+        "front": "Groovin'",
+        "answer": "The Young Rascals",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Groovin'' — The Young Rascals hit #1 in 1967."
+      },
+      {
+        "id": "hit60-164",
+        "front": "Respect",
+        "answer": "Aretha Franklin",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Respect' — Aretha Franklin hit #1 in 1967."
+      },
+      {
+        "id": "hit60-165",
+        "front": "Windy",
+        "answer": "The Association",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Windy' — The Association hit #1 in 1967."
+      },
+      {
+        "id": "hit60-166",
+        "front": "Light My Fire",
+        "answer": "The Doors",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Light My Fire' — The Doors hit #1 in 1967."
+      },
+      {
+        "id": "hit60-167",
+        "front": "All You Need Is Love",
+        "answer": "The Beatles",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'All You Need Is Love' — The Beatles hit #1 in 1967."
+      },
+      {
+        "id": "hit60-168",
+        "front": "Ode to Billie Joe",
+        "answer": "Bobbie Gentry",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Ode to Billie Joe' — Bobbie Gentry hit #1 in 1967."
+      },
+      {
+        "id": "hit60-169",
+        "front": "The Letter",
+        "answer": "Box Tops",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'The Letter' — Box Tops hit #1 in 1967."
+      },
+      {
+        "id": "hit60-170",
+        "front": "To Sir With Love",
+        "answer": "Lulu",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'To Sir With Love' — Lulu hit #1 in 1967."
+      },
+      {
+        "id": "hit60-171",
+        "front": "Incense and Peppermints",
+        "answer": "Strawberry Alarm Clock",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Incense and Peppermints' — Strawberry Alarm Clock hit #1 in 1967."
+      },
+      {
+        "id": "hit60-172",
+        "front": "Daydream Believer",
+        "answer": "The Monkees",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Daydream Believer' — The Monkees hit #1 in 1967."
+      },
+      {
+        "id": "hit60-173",
+        "front": "Hello, Goodbye",
+        "answer": "The Beatles",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Hello, Goodbye' — The Beatles hit #1 in 1967."
+      },
+      {
+        "id": "hit60-174",
+        "front": "Judy in Disguise (With Glasses)",
+        "answer": "John Fred & His Playboy Band",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Judy in Disguise (With Glasses)' — John Fred & His Playboy Band hit #1 in 1968."
+      },
+      {
+        "id": "hit60-175",
+        "front": "Green Tambourine",
+        "answer": "The Lemon Pipers",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Green Tambourine' — The Lemon Pipers hit #1 in 1968."
+      },
+      {
+        "id": "hit60-176",
+        "front": "Love Is Blue",
+        "answer": "Paul Mauriat",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Love Is Blue' — Paul Mauriat hit #1 in 1968."
+      },
+      {
+        "id": "hit60-177",
+        "front": "(Sittin' On) The Dock of the Bay",
+        "answer": "Otis Redding",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'(Sittin' On) The Dock of the Bay' — Otis Redding hit #1 in 1968."
+      },
+      {
+        "id": "hit60-178",
+        "front": "Honey",
+        "answer": "Bobby Goldsboro",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Honey' — Bobby Goldsboro hit #1 in 1968."
+      },
+      {
+        "id": "hit60-179",
+        "front": "Tighten Up",
+        "answer": "Archie Bell & the Drells",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Tighten Up' — Archie Bell & the Drells hit #1 in 1968."
+      },
+      {
+        "id": "hit60-180",
+        "front": "Mrs. Robinson",
+        "answer": "Simon & Garfunkel",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Mrs. Robinson' — Simon & Garfunkel hit #1 in 1968."
+      },
+      {
+        "id": "hit60-181",
+        "front": "This Guy's in Love with You",
+        "answer": "Herb Alpert",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'This Guy's in Love with You' — Herb Alpert hit #1 in 1968."
+      },
+      {
+        "id": "hit60-182",
+        "front": "Grazing in the Grass",
+        "answer": "Hugh Masekela",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Grazing in the Grass' — Hugh Masekela hit #1 in 1968."
+      },
+      {
+        "id": "hit60-183",
+        "front": "Hello, I Love You",
+        "answer": "The Doors",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Hello, I Love You' — The Doors hit #1 in 1968."
+      },
+      {
+        "id": "hit60-184",
+        "front": "People Got to Be Free",
+        "answer": "The Rascals",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'People Got to Be Free' — The Rascals hit #1 in 1968."
+      },
+      {
+        "id": "hit60-185",
+        "front": "Harper Valley P.T.A.",
+        "answer": "Jeannie C. Riley",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Harper Valley P.T.A.' — Jeannie C. Riley hit #1 in 1968."
+      },
+      {
+        "id": "hit60-186",
+        "front": "Hey Jude",
+        "answer": "The Beatles",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Hey Jude' — The Beatles hit #1 in 1968."
+      },
+      {
+        "id": "hit60-187",
+        "front": "Love Child",
+        "answer": "Diana Ross & the Supremes",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Love Child' — Diana Ross & the Supremes hit #1 in 1968."
+      },
+      {
+        "id": "hit60-188",
+        "front": "I Heard It Through the Grapevine",
+        "answer": "Marvin Gaye",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'I Heard It Through the Grapevine' — Marvin Gaye hit #1 in 1968."
+      },
+      {
+        "id": "hit60-189",
+        "front": "Crimson and Clover",
+        "answer": "Tommy James and the Shondells",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Crimson and Clover' — Tommy James and the Shondells hit #1 in 1969."
+      },
+      {
+        "id": "hit60-190",
+        "front": "Everyday People",
+        "answer": "Sly and the Family Stone",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Everyday People' — Sly and the Family Stone hit #1 in 1969."
+      },
+      {
+        "id": "hit60-191",
+        "front": "Dizzy",
+        "answer": "Tommy Roe",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Dizzy' — Tommy Roe hit #1 in 1969."
+      },
+      {
+        "id": "hit60-192",
+        "front": "Aquarius/Let the Sunshine In",
+        "answer": "The 5th Dimension",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Aquarius/Let the Sunshine In' — The 5th Dimension hit #1 in 1969."
+      },
+      {
+        "id": "hit60-193",
+        "front": "Get Back",
+        "answer": "The Beatles with Billy Preston",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Get Back' — The Beatles with Billy Preston hit #1 in 1969."
+      },
+      {
+        "id": "hit60-194",
+        "front": "Love Theme from Romeo and Juliet",
+        "answer": "Henry Mancini",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Love Theme from Romeo and Juliet' — Henry Mancini hit #1 in 1969."
+      },
+      {
+        "id": "hit60-195",
+        "front": "In the Year 2525",
+        "answer": "Zager and Evans",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'In the Year 2525' — Zager and Evans hit #1 in 1969."
+      },
+      {
+        "id": "hit60-196",
+        "front": "Honky Tonk Women",
+        "answer": "The Rolling Stones",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Honky Tonk Women' — The Rolling Stones hit #1 in 1969."
+      },
+      {
+        "id": "hit60-197",
+        "front": "Sugar, Sugar",
+        "answer": "The Archies",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Sugar, Sugar' — The Archies hit #1 in 1969."
+      },
+      {
+        "id": "hit60-198",
+        "front": "I Can't Get Next to You",
+        "answer": "The Temptations",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'I Can't Get Next to You' — The Temptations hit #1 in 1969."
+      },
+      {
+        "id": "hit60-199",
+        "front": "Suspicious Minds",
+        "answer": "Elvis Presley",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Suspicious Minds' — Elvis Presley hit #1 in 1969."
+      },
+      {
+        "id": "hit60-200",
+        "front": "Wedding Bell Blues",
+        "answer": "The 5th Dimension",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Wedding Bell Blues' — The 5th Dimension hit #1 in 1969."
+      },
+      {
+        "id": "hit60-201",
+        "front": "Come Together / Something",
+        "answer": "The Beatles",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Come Together / Something' — The Beatles hit #1 in 1969."
+      },
+      {
+        "id": "hit60-202",
+        "front": "Na Na Hey Hey Kiss Him Goodbye",
+        "answer": "Steam",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Na Na Hey Hey Kiss Him Goodbye' — Steam hit #1 in 1969."
+      },
+      {
+        "id": "hit60-203",
+        "front": "Leaving on a Jet Plane",
+        "answer": "Peter, Paul & Mary",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Leaving on a Jet Plane' — Peter, Paul & Mary hit #1 in 1969."
+      },
+      {
+        "id": "hit60-204",
+        "front": "Someday We'll Be Together",
+        "answer": "Diana Ross & the Supremes",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Someday We'll Be Together' — Diana Ross & the Supremes hit #1 in 1969."
+      }
+    ]
+  },
+  {
+    "id": "hits-70s",
+    "name": "#1 Hits of the '70s",
+    "subtitle": "Song → artist",
+    "category": 6,
+    "entries": [
+      {
+        "id": "hit70-1",
+        "front": "Raindrops Keep Fallin' On My Head",
+        "answer": "B. J. Thomas",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'Raindrops Keep Fallin' On My Head' — B. J. Thomas hit #1 in 1970."
+      },
+      {
+        "id": "hit70-2",
+        "front": "I Want You Back",
+        "answer": "The Jackson 5",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'I Want You Back' — The Jackson 5 hit #1 in 1970."
+      },
+      {
+        "id": "hit70-3",
+        "front": "Venus",
+        "answer": "Shocking Blue",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'Venus' — Shocking Blue hit #1 in 1970."
+      },
+      {
+        "id": "hit70-4",
+        "front": "Thank You (Falettinme Be Mice Elf Agin) / Everybody Is a Star",
+        "answer": "Sly & the Family Stone",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'Thank You (Falettinme Be Mice Elf Agin) / Everybody Is a Star' — Sly & the Family Stone hit #1 in 1970."
+      },
+      {
+        "id": "hit70-5",
+        "front": "Bridge Over Troubled Water",
+        "answer": "Simon & Garfunkel",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'Bridge Over Troubled Water' — Simon & Garfunkel hit #1 in 1970."
+      },
+      {
+        "id": "hit70-6",
+        "front": "Let It Be",
+        "answer": "The Beatles",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'Let It Be' — The Beatles hit #1 in 1970."
+      },
+      {
+        "id": "hit70-7",
+        "front": "ABC",
+        "answer": "The Jackson 5",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'ABC' — The Jackson 5 hit #1 in 1970."
+      },
+      {
+        "id": "hit70-8",
+        "front": "American Woman / No Sugar Tonight",
+        "answer": "The Guess Who",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'American Woman / No Sugar Tonight' — The Guess Who hit #1 in 1970."
+      },
+      {
+        "id": "hit70-9",
+        "front": "Everything Is Beautiful",
+        "answer": "Ray Stevens",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'Everything Is Beautiful' — Ray Stevens hit #1 in 1970."
+      },
+      {
+        "id": "hit70-10",
+        "front": "The Long and Winding Road / For You Blue",
+        "answer": "The Beatles",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'The Long and Winding Road / For You Blue' — The Beatles hit #1 in 1970."
+      },
+      {
+        "id": "hit70-11",
+        "front": "The Love You Save",
+        "answer": "The Jackson 5",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'The Love You Save' — The Jackson 5 hit #1 in 1970."
+      },
+      {
+        "id": "hit70-12",
+        "front": "Mama Told Me (Not to Come)",
+        "answer": "Three Dog Night",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'Mama Told Me (Not to Come)' — Three Dog Night hit #1 in 1970."
+      },
+      {
+        "id": "hit70-13",
+        "front": "(They Long to Be) Close to You",
+        "answer": "The Carpenters",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'(They Long to Be) Close to You' — The Carpenters hit #1 in 1970."
+      },
+      {
+        "id": "hit70-14",
+        "front": "Make It with You",
+        "answer": "Bread",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'Make It with You' — Bread hit #1 in 1970."
+      },
+      {
+        "id": "hit70-15",
+        "front": "War",
+        "answer": "Edwin Starr",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'War' — Edwin Starr hit #1 in 1970."
+      },
+      {
+        "id": "hit70-16",
+        "front": "Ain't No Mountain High Enough",
+        "answer": "Diana Ross",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'Ain't No Mountain High Enough' — Diana Ross hit #1 in 1970."
+      },
+      {
+        "id": "hit70-17",
+        "front": "Cracklin' Rosie",
+        "answer": "Neil Diamond",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'Cracklin' Rosie' — Neil Diamond hit #1 in 1970."
+      },
+      {
+        "id": "hit70-18",
+        "front": "I'll Be There",
+        "answer": "The Jackson 5",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'I'll Be There' — The Jackson 5 hit #1 in 1970."
+      },
+      {
+        "id": "hit70-19",
+        "front": "I Think I Love You",
+        "answer": "The Partridge Family",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'I Think I Love You' — The Partridge Family hit #1 in 1970."
+      },
+      {
+        "id": "hit70-20",
+        "front": "The Tears of a Clown",
+        "answer": "Smokey Robinson & the Miracles",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'The Tears of a Clown' — Smokey Robinson & the Miracles hit #1 in 1970."
+      },
+      {
+        "id": "hit70-21",
+        "front": "My Sweet Lord / Isn't It a Pity",
+        "answer": "George Harrison",
+        "date": "1970",
+        "meta": "Music",
+        "detail": "'My Sweet Lord / Isn't It a Pity' — George Harrison hit #1 in 1970."
+      },
+      {
+        "id": "hit70-22",
+        "front": "Knock Three Times",
+        "answer": "Tony Orlando and Dawn",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Knock Three Times' — Tony Orlando and Dawn hit #1 in 1971."
+      },
+      {
+        "id": "hit70-23",
+        "front": "One Bad Apple",
+        "answer": "The Osmonds",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'One Bad Apple' — The Osmonds hit #1 in 1971."
+      },
+      {
+        "id": "hit70-24",
+        "front": "Me and Bobby McGee",
+        "answer": "Janis Joplin",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Me and Bobby McGee' — Janis Joplin hit #1 in 1971."
+      },
+      {
+        "id": "hit70-25",
+        "front": "Just My Imagination (Running Away with Me)",
+        "answer": "The Temptations",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Just My Imagination (Running Away with Me)' — The Temptations hit #1 in 1971."
+      },
+      {
+        "id": "hit70-26",
+        "front": "Joy to the World",
+        "answer": "Three Dog Night",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Joy to the World' — Three Dog Night hit #1 in 1971."
+      },
+      {
+        "id": "hit70-27",
+        "front": "Brown Sugar",
+        "answer": "The Rolling Stones",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Brown Sugar' — The Rolling Stones hit #1 in 1971."
+      },
+      {
+        "id": "hit70-28",
+        "front": "Want Ads",
+        "answer": "The Honey Cone",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Want Ads' — The Honey Cone hit #1 in 1971."
+      },
+      {
+        "id": "hit70-29",
+        "front": "It's Too Late / I Feel the Earth Move",
+        "answer": "Carole King",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'It's Too Late / I Feel the Earth Move' — Carole King hit #1 in 1971."
+      },
+      {
+        "id": "hit70-30",
+        "front": "Indian Reservation (The Lament of the Cherokee Reservation Indian)",
+        "answer": "Paul Revere & the Raiders",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Indian Reservation (The Lament of the Cherokee Reservation Indian)' — Paul Revere & the Raiders hit #1 in 1971."
+      },
+      {
+        "id": "hit70-31",
+        "front": "You've Got a Friend",
+        "answer": "James Taylor",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'You've Got a Friend' — James Taylor hit #1 in 1971."
+      },
+      {
+        "id": "hit70-32",
+        "front": "How Can You Mend a Broken Heart",
+        "answer": "Bee Gees",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'How Can You Mend a Broken Heart' — Bee Gees hit #1 in 1971."
+      },
+      {
+        "id": "hit70-33",
+        "front": "Uncle Albert/Admiral Halsey",
+        "answer": "Paul McCartney and Linda McCartney",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Uncle Albert/Admiral Halsey' — Paul McCartney and Linda McCartney hit #1 in 1971."
+      },
+      {
+        "id": "hit70-34",
+        "front": "Go Away Little Girl",
+        "answer": "Donny Osmond",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Go Away Little Girl' — Donny Osmond hit #1 in 1971."
+      },
+      {
+        "id": "hit70-35",
+        "front": "Maggie May / Reason to Believe",
+        "answer": "Rod Stewart",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Maggie May / Reason to Believe' — Rod Stewart hit #1 in 1971."
+      },
+      {
+        "id": "hit70-36",
+        "front": "Gypsys, Tramps & Thieves",
+        "answer": "Cher",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Gypsys, Tramps & Thieves' — Cher hit #1 in 1971."
+      },
+      {
+        "id": "hit70-37",
+        "front": "Theme from Shaft",
+        "answer": "Isaac Hayes",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Theme from Shaft' — Isaac Hayes hit #1 in 1971."
+      },
+      {
+        "id": "hit70-38",
+        "front": "Family Affair",
+        "answer": "Sly and the Family Stone",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Family Affair' — Sly and the Family Stone hit #1 in 1971."
+      },
+      {
+        "id": "hit70-39",
+        "front": "Brand New Key",
+        "answer": "Melanie",
+        "date": "1971",
+        "meta": "Music",
+        "detail": "'Brand New Key' — Melanie hit #1 in 1971."
+      },
+      {
+        "id": "hit70-40",
+        "front": "American Pie",
+        "answer": "Don McLean",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'American Pie' — Don McLean hit #1 in 1972."
+      },
+      {
+        "id": "hit70-41",
+        "front": "Let's Stay Together",
+        "answer": "Al Green",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Let's Stay Together' — Al Green hit #1 in 1972."
+      },
+      {
+        "id": "hit70-42",
+        "front": "Without You",
+        "answer": "Nilsson",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Without You' — Nilsson hit #1 in 1972."
+      },
+      {
+        "id": "hit70-43",
+        "front": "Heart of Gold",
+        "answer": "Neil Young",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Heart of Gold' — Neil Young hit #1 in 1972."
+      },
+      {
+        "id": "hit70-44",
+        "front": "A Horse with No Name",
+        "answer": "America",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'A Horse with No Name' — America hit #1 in 1972."
+      },
+      {
+        "id": "hit70-45",
+        "front": "The First Time Ever I Saw Your Face",
+        "answer": "Roberta Flack",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'The First Time Ever I Saw Your Face' — Roberta Flack hit #1 in 1972."
+      },
+      {
+        "id": "hit70-46",
+        "front": "Oh Girl",
+        "answer": "The Chi-Lites",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Oh Girl' — The Chi-Lites hit #1 in 1972."
+      },
+      {
+        "id": "hit70-47",
+        "front": "I'll Take You There",
+        "answer": "The Staple Singers",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'I'll Take You There' — The Staple Singers hit #1 in 1972."
+      },
+      {
+        "id": "hit70-48",
+        "front": "Candy Man",
+        "answer": "Sammy Davis Jr.",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Candy Man' — Sammy Davis Jr. hit #1 in 1972."
+      },
+      {
+        "id": "hit70-49",
+        "front": "Song Sung Blue",
+        "answer": "Neil Diamond",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Song Sung Blue' — Neil Diamond hit #1 in 1972."
+      },
+      {
+        "id": "hit70-50",
+        "front": "Lean On Me",
+        "answer": "Bill Withers",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Lean On Me' — Bill Withers hit #1 in 1972."
+      },
+      {
+        "id": "hit70-51",
+        "front": "Alone Again (Naturally)",
+        "answer": "Gilbert O'Sullivan",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Alone Again (Naturally)' — Gilbert O'Sullivan hit #1 in 1972."
+      },
+      {
+        "id": "hit70-52",
+        "front": "Brandy (You're a Fine Girl)",
+        "answer": "Looking Glass",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Brandy (You're a Fine Girl)' — Looking Glass hit #1 in 1972."
+      },
+      {
+        "id": "hit70-53",
+        "front": "Black and White",
+        "answer": "Three Dog Night",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Black and White' — Three Dog Night hit #1 in 1972."
+      },
+      {
+        "id": "hit70-54",
+        "front": "Baby, Don't Get Hooked on Me",
+        "answer": "Mac Davis",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Baby, Don't Get Hooked on Me' — Mac Davis hit #1 in 1972."
+      },
+      {
+        "id": "hit70-55",
+        "front": "Ben",
+        "answer": "Michael Jackson",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Ben' — Michael Jackson hit #1 in 1972."
+      },
+      {
+        "id": "hit70-56",
+        "front": "My Ding-a-Ling",
+        "answer": "Chuck Berry",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'My Ding-a-Ling' — Chuck Berry hit #1 in 1972."
+      },
+      {
+        "id": "hit70-57",
+        "front": "I Can See Clearly Now",
+        "answer": "Johnny Nash",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'I Can See Clearly Now' — Johnny Nash hit #1 in 1972."
+      },
+      {
+        "id": "hit70-58",
+        "front": "Papa Was a Rollin' Stone",
+        "answer": "The Temptations",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Papa Was a Rollin' Stone' — The Temptations hit #1 in 1972."
+      },
+      {
+        "id": "hit70-59",
+        "front": "I Am Woman",
+        "answer": "Helen Reddy",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'I Am Woman' — Helen Reddy hit #1 in 1972."
+      },
+      {
+        "id": "hit70-60",
+        "front": "Me and Mrs. Jones",
+        "answer": "Billy Paul",
+        "date": "1972",
+        "meta": "Music",
+        "detail": "'Me and Mrs. Jones' — Billy Paul hit #1 in 1972."
+      },
+      {
+        "id": "hit70-61",
+        "front": "You're So Vain",
+        "answer": "Carly Simon",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'You're So Vain' — Carly Simon hit #1 in 1973."
+      },
+      {
+        "id": "hit70-62",
+        "front": "Superstition",
+        "answer": "Stevie Wonder",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Superstition' — Stevie Wonder hit #1 in 1973."
+      },
+      {
+        "id": "hit70-63",
+        "front": "Crocodile Rock",
+        "answer": "Elton John",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Crocodile Rock' — Elton John hit #1 in 1973."
+      },
+      {
+        "id": "hit70-64",
+        "front": "Killing Me Softly with His Song",
+        "answer": "Roberta Flack",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Killing Me Softly with His Song' — Roberta Flack hit #1 in 1973."
+      },
+      {
+        "id": "hit70-65",
+        "front": "Love Train",
+        "answer": "The O'Jays",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Love Train' — The O'Jays hit #1 in 1973."
+      },
+      {
+        "id": "hit70-66",
+        "front": "The Night the Lights Went Out in Georgia",
+        "answer": "Vicki Lawrence",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'The Night the Lights Went Out in Georgia' — Vicki Lawrence hit #1 in 1973."
+      },
+      {
+        "id": "hit70-67",
+        "front": "Tie a Yellow Ribbon Round the Ole Oak Tree",
+        "answer": "Tony Orlando and Dawn",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Tie a Yellow Ribbon Round the Ole Oak Tree' — Tony Orlando and Dawn hit #1 in 1973."
+      },
+      {
+        "id": "hit70-68",
+        "front": "You Are the Sunshine of My Life",
+        "answer": "Stevie Wonder",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'You Are the Sunshine of My Life' — Stevie Wonder hit #1 in 1973."
+      },
+      {
+        "id": "hit70-69",
+        "front": "Frankenstein",
+        "answer": "The Edgar Winter Group",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Frankenstein' — The Edgar Winter Group hit #1 in 1973."
+      },
+      {
+        "id": "hit70-70",
+        "front": "My Love",
+        "answer": "Paul McCartney and Wings",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'My Love' — Paul McCartney and Wings hit #1 in 1973."
+      },
+      {
+        "id": "hit70-71",
+        "front": "Give Me Love (Give Me Peace On Earth)",
+        "answer": "George Harrison",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Give Me Love (Give Me Peace On Earth)' — George Harrison hit #1 in 1973."
+      },
+      {
+        "id": "hit70-72",
+        "front": "Will It Go Round in Circles",
+        "answer": "Billy Preston",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Will It Go Round in Circles' — Billy Preston hit #1 in 1973."
+      },
+      {
+        "id": "hit70-73",
+        "front": "Bad, Bad Leroy Brown",
+        "answer": "Jim Croce",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Bad, Bad Leroy Brown' — Jim Croce hit #1 in 1973."
+      },
+      {
+        "id": "hit70-74",
+        "front": "The Morning After",
+        "answer": "Maureen McGovern",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'The Morning After' — Maureen McGovern hit #1 in 1973."
+      },
+      {
+        "id": "hit70-75",
+        "front": "Touch Me in the Morning",
+        "answer": "Diana Ross",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Touch Me in the Morning' — Diana Ross hit #1 in 1973."
+      },
+      {
+        "id": "hit70-76",
+        "front": "Brother Louie",
+        "answer": "Stories",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Brother Louie' — Stories hit #1 in 1973."
+      },
+      {
+        "id": "hit70-77",
+        "front": "Let's Get It On",
+        "answer": "Marvin Gaye",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Let's Get It On' — Marvin Gaye hit #1 in 1973."
+      },
+      {
+        "id": "hit70-78",
+        "front": "Delta Dawn",
+        "answer": "Helen Reddy",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Delta Dawn' — Helen Reddy hit #1 in 1973."
+      },
+      {
+        "id": "hit70-79",
+        "front": "We're an American Band",
+        "answer": "Grand Funk",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'We're an American Band' — Grand Funk hit #1 in 1973."
+      },
+      {
+        "id": "hit70-80",
+        "front": "Half-Breed",
+        "answer": "Cher",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Half-Breed' — Cher hit #1 in 1973."
+      },
+      {
+        "id": "hit70-81",
+        "front": "Angie",
+        "answer": "The Rolling Stones",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Angie' — The Rolling Stones hit #1 in 1973."
+      },
+      {
+        "id": "hit70-82",
+        "front": "Midnight Train to Georgia",
+        "answer": "Gladys Knight & the Pips",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Midnight Train to Georgia' — Gladys Knight & the Pips hit #1 in 1973."
+      },
+      {
+        "id": "hit70-83",
+        "front": "Keep On Truckin'",
+        "answer": "Eddie Kendricks",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Keep On Truckin'' — Eddie Kendricks hit #1 in 1973."
+      },
+      {
+        "id": "hit70-84",
+        "front": "Photograph",
+        "answer": "Ringo Starr",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Photograph' — Ringo Starr hit #1 in 1973."
+      },
+      {
+        "id": "hit70-85",
+        "front": "Top of the World",
+        "answer": "The Carpenters",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Top of the World' — The Carpenters hit #1 in 1973."
+      },
+      {
+        "id": "hit70-86",
+        "front": "The Most Beautiful Girl",
+        "answer": "Charlie Rich",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'The Most Beautiful Girl' — Charlie Rich hit #1 in 1973."
+      },
+      {
+        "id": "hit70-87",
+        "front": "Time in a Bottle",
+        "answer": "Jim Croce",
+        "date": "1973",
+        "meta": "Music",
+        "detail": "'Time in a Bottle' — Jim Croce hit #1 in 1973."
+      },
+      {
+        "id": "hit70-88",
+        "front": "The Joker",
+        "answer": "Steve Miller Band",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'The Joker' — Steve Miller Band hit #1 in 1974."
+      },
+      {
+        "id": "hit70-89",
+        "front": "Show and Tell",
+        "answer": "Al Wilson",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Show and Tell' — Al Wilson hit #1 in 1974."
+      },
+      {
+        "id": "hit70-90",
+        "front": "You're Sixteen",
+        "answer": "Ringo Starr",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'You're Sixteen' — Ringo Starr hit #1 in 1974."
+      },
+      {
+        "id": "hit70-91",
+        "front": "The Way We Were",
+        "answer": "Barbra Streisand",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'The Way We Were' — Barbra Streisand hit #1 in 1974."
+      },
+      {
+        "id": "hit70-92",
+        "front": "Love's Theme",
+        "answer": "Love Unlimited Orchestra",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Love's Theme' — Love Unlimited Orchestra hit #1 in 1974."
+      },
+      {
+        "id": "hit70-93",
+        "front": "Seasons in the Sun",
+        "answer": "Terry Jacks",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Seasons in the Sun' — Terry Jacks hit #1 in 1974."
+      },
+      {
+        "id": "hit70-94",
+        "front": "Dark Lady",
+        "answer": "Cher",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Dark Lady' — Cher hit #1 in 1974."
+      },
+      {
+        "id": "hit70-95",
+        "front": "Sunshine on My Shoulders",
+        "answer": "John Denver",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Sunshine on My Shoulders' — John Denver hit #1 in 1974."
+      },
+      {
+        "id": "hit70-96",
+        "front": "Hooked on a Feeling",
+        "answer": "Blue Swede",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Hooked on a Feeling' — Blue Swede hit #1 in 1974."
+      },
+      {
+        "id": "hit70-97",
+        "front": "Bennie and the Jets",
+        "answer": "Elton John",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Bennie and the Jets' — Elton John hit #1 in 1974."
+      },
+      {
+        "id": "hit70-98",
+        "front": "TSOP",
+        "answer": "MFSB and The Three Degrees",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'TSOP' — MFSB and The Three Degrees hit #1 in 1974."
+      },
+      {
+        "id": "hit70-99",
+        "front": "The Loco-Motion",
+        "answer": "Grand Funk",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'The Loco-Motion' — Grand Funk hit #1 in 1974."
+      },
+      {
+        "id": "hit70-100",
+        "front": "The Streak",
+        "answer": "Ray Stevens",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'The Streak' — Ray Stevens hit #1 in 1974."
+      },
+      {
+        "id": "hit70-101",
+        "front": "Band on the Run",
+        "answer": "Paul McCartney and Wings",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Band on the Run' — Paul McCartney and Wings hit #1 in 1974."
+      },
+      {
+        "id": "hit70-102",
+        "front": "Billy, Don't Be a Hero",
+        "answer": "Bo Donaldson and The Heywoods",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Billy, Don't Be a Hero' — Bo Donaldson and The Heywoods hit #1 in 1974."
+      },
+      {
+        "id": "hit70-103",
+        "front": "Sundown",
+        "answer": "Gordon Lightfoot",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Sundown' — Gordon Lightfoot hit #1 in 1974."
+      },
+      {
+        "id": "hit70-104",
+        "front": "Rock the Boat",
+        "answer": "The Hues Corporation",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Rock the Boat' — The Hues Corporation hit #1 in 1974."
+      },
+      {
+        "id": "hit70-105",
+        "front": "Rock Your Baby",
+        "answer": "George McCrae",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Rock Your Baby' — George McCrae hit #1 in 1974."
+      },
+      {
+        "id": "hit70-106",
+        "front": "Annie's Song",
+        "answer": "John Denver",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Annie's Song' — John Denver hit #1 in 1974."
+      },
+      {
+        "id": "hit70-107",
+        "front": "Feel Like Makin' Love",
+        "answer": "Roberta Flack",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Feel Like Makin' Love' — Roberta Flack hit #1 in 1974."
+      },
+      {
+        "id": "hit70-108",
+        "front": "The Night Chicago Died",
+        "answer": "Paper Lace",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'The Night Chicago Died' — Paper Lace hit #1 in 1974."
+      },
+      {
+        "id": "hit70-109",
+        "front": "(You're) Having My Baby",
+        "answer": "Paul Anka and Odia Coates",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'(You're) Having My Baby' — Paul Anka and Odia Coates hit #1 in 1974."
+      },
+      {
+        "id": "hit70-110",
+        "front": "I Shot the Sheriff",
+        "answer": "Eric Clapton",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'I Shot the Sheriff' — Eric Clapton hit #1 in 1974."
+      },
+      {
+        "id": "hit70-111",
+        "front": "Can't Get Enough of Your Love, Babe",
+        "answer": "Barry White",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Can't Get Enough of Your Love, Babe' — Barry White hit #1 in 1974."
+      },
+      {
+        "id": "hit70-112",
+        "front": "Rock Me Gently",
+        "answer": "Andy Kim",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Rock Me Gently' — Andy Kim hit #1 in 1974."
+      },
+      {
+        "id": "hit70-113",
+        "front": "I Honestly Love You",
+        "answer": "Olivia Newton-John",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'I Honestly Love You' — Olivia Newton-John hit #1 in 1974."
+      },
+      {
+        "id": "hit70-114",
+        "front": "Nothing from Nothing",
+        "answer": "Billy Preston",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Nothing from Nothing' — Billy Preston hit #1 in 1974."
+      },
+      {
+        "id": "hit70-115",
+        "front": "Then Came You",
+        "answer": "Dionne Warwick and The Spinners",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Then Came You' — Dionne Warwick and The Spinners hit #1 in 1974."
+      },
+      {
+        "id": "hit70-116",
+        "front": "You Haven't Done Nothin'",
+        "answer": "Stevie Wonder",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'You Haven't Done Nothin'' — Stevie Wonder hit #1 in 1974."
+      },
+      {
+        "id": "hit70-117",
+        "front": "You Ain't Seen Nothing Yet",
+        "answer": "Bachman-Turner Overdrive",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'You Ain't Seen Nothing Yet' — Bachman-Turner Overdrive hit #1 in 1974."
+      },
+      {
+        "id": "hit70-118",
+        "front": "Whatever Gets You Thru the Night",
+        "answer": "John Lennon",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Whatever Gets You Thru the Night' — John Lennon hit #1 in 1974."
+      },
+      {
+        "id": "hit70-119",
+        "front": "I Can Help",
+        "answer": "Billy Swan",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'I Can Help' — Billy Swan hit #1 in 1974."
+      },
+      {
+        "id": "hit70-120",
+        "front": "Kung Fu Fighting",
+        "answer": "Carl Douglas",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Kung Fu Fighting' — Carl Douglas hit #1 in 1974."
+      },
+      {
+        "id": "hit70-121",
+        "front": "Cat's in the Cradle",
+        "answer": "Harry Chapin",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Cat's in the Cradle' — Harry Chapin hit #1 in 1974."
+      },
+      {
+        "id": "hit70-122",
+        "front": "Angie Baby",
+        "answer": "Helen Reddy",
+        "date": "1974",
+        "meta": "Music",
+        "detail": "'Angie Baby' — Helen Reddy hit #1 in 1974."
+      },
+      {
+        "id": "hit70-123",
+        "front": "Lucy in the Sky with Diamonds",
+        "answer": "Elton John",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Lucy in the Sky with Diamonds' — Elton John hit #1 in 1975."
+      },
+      {
+        "id": "hit70-124",
+        "front": "Mandy",
+        "answer": "Barry Manilow",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Mandy' — Barry Manilow hit #1 in 1975."
+      },
+      {
+        "id": "hit70-125",
+        "front": "Please Mr. Postman",
+        "answer": "The Carpenters",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Please Mr. Postman' — The Carpenters hit #1 in 1975."
+      },
+      {
+        "id": "hit70-126",
+        "front": "Laughter in the Rain",
+        "answer": "Neil Sedaka",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Laughter in the Rain' — Neil Sedaka hit #1 in 1975."
+      },
+      {
+        "id": "hit70-127",
+        "front": "Fire",
+        "answer": "Ohio Players",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Fire' — Ohio Players hit #1 in 1975."
+      },
+      {
+        "id": "hit70-128",
+        "front": "You're No Good",
+        "answer": "Linda Ronstadt",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'You're No Good' — Linda Ronstadt hit #1 in 1975."
+      },
+      {
+        "id": "hit70-129",
+        "front": "Pick Up the Pieces",
+        "answer": "Average White Band",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Pick Up the Pieces' — Average White Band hit #1 in 1975."
+      },
+      {
+        "id": "hit70-130",
+        "front": "Best of My Love",
+        "answer": "Eagles",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Best of My Love' — Eagles hit #1 in 1975."
+      },
+      {
+        "id": "hit70-131",
+        "front": "Have You Never Been Mellow",
+        "answer": "Olivia Newton-John",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Have You Never Been Mellow' — Olivia Newton-John hit #1 in 1975."
+      },
+      {
+        "id": "hit70-132",
+        "front": "Black Water",
+        "answer": "The Doobie Brothers",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Black Water' — The Doobie Brothers hit #1 in 1975."
+      },
+      {
+        "id": "hit70-133",
+        "front": "My Eyes Adored You",
+        "answer": "Frankie Valli",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'My Eyes Adored You' — Frankie Valli hit #1 in 1975."
+      },
+      {
+        "id": "hit70-134",
+        "front": "Lady Marmalade",
+        "answer": "LaBelle",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Lady Marmalade' — LaBelle hit #1 in 1975."
+      },
+      {
+        "id": "hit70-135",
+        "front": "Lovin' You",
+        "answer": "Minnie Riperton",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Lovin' You' — Minnie Riperton hit #1 in 1975."
+      },
+      {
+        "id": "hit70-136",
+        "front": "Philadelphia Freedom",
+        "answer": "Elton John",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Philadelphia Freedom' — Elton John hit #1 in 1975."
+      },
+      {
+        "id": "hit70-137",
+        "front": "(Hey Won't You Play) Another Somebody Done Somebody Wrong Song",
+        "answer": "B. J. Thomas",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'(Hey Won't You Play) Another Somebody Done Somebody Wrong Song' — B. J. Thomas hit #1 in 1975."
+      },
+      {
+        "id": "hit70-138",
+        "front": "He Don't Love You (Like I Love You)",
+        "answer": "Tony Orlando and Dawn",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'He Don't Love You (Like I Love You)' — Tony Orlando and Dawn hit #1 in 1975."
+      },
+      {
+        "id": "hit70-139",
+        "front": "Shining Star",
+        "answer": "Earth, Wind & Fire",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Shining Star' — Earth, Wind & Fire hit #1 in 1975."
+      },
+      {
+        "id": "hit70-140",
+        "front": "Before the Next Teardrop Falls",
+        "answer": "Freddy Fender",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Before the Next Teardrop Falls' — Freddy Fender hit #1 in 1975."
+      },
+      {
+        "id": "hit70-141",
+        "front": "Thank God I'm a Country Boy",
+        "answer": "John Denver",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Thank God I'm a Country Boy' — John Denver hit #1 in 1975."
+      },
+      {
+        "id": "hit70-142",
+        "front": "Sister Golden Hair",
+        "answer": "America",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Sister Golden Hair' — America hit #1 in 1975."
+      },
+      {
+        "id": "hit70-143",
+        "front": "Love Will Keep Us Together",
+        "answer": "Captain & Tennille",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Love Will Keep Us Together' — Captain & Tennille hit #1 in 1975."
+      },
+      {
+        "id": "hit70-144",
+        "front": "Listen to What the Man Said",
+        "answer": "Paul McCartney and Wings",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Listen to What the Man Said' — Paul McCartney and Wings hit #1 in 1975."
+      },
+      {
+        "id": "hit70-145",
+        "front": "The Hustle",
+        "answer": "Van McCoy and the Soul City Symphony",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'The Hustle' — Van McCoy and the Soul City Symphony hit #1 in 1975."
+      },
+      {
+        "id": "hit70-146",
+        "front": "One of These Nights",
+        "answer": "Eagles",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'One of These Nights' — Eagles hit #1 in 1975."
+      },
+      {
+        "id": "hit70-147",
+        "front": "Jive Talkin'",
+        "answer": "Bee Gees",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Jive Talkin'' — Bee Gees hit #1 in 1975."
+      },
+      {
+        "id": "hit70-148",
+        "front": "Fallin' in Love",
+        "answer": "Hamilton, Joe Frank & Reynolds",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Fallin' in Love' — Hamilton, Joe Frank & Reynolds hit #1 in 1975."
+      },
+      {
+        "id": "hit70-149",
+        "front": "Get Down Tonight",
+        "answer": "KC and the Sunshine Band",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Get Down Tonight' — KC and the Sunshine Band hit #1 in 1975."
+      },
+      {
+        "id": "hit70-150",
+        "front": "Rhinestone Cowboy",
+        "answer": "Glen Campbell",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Rhinestone Cowboy' — Glen Campbell hit #1 in 1975."
+      },
+      {
+        "id": "hit70-151",
+        "front": "Fame",
+        "answer": "David Bowie",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Fame' — David Bowie hit #1 in 1975."
+      },
+      {
+        "id": "hit70-152",
+        "front": "I'm Sorry",
+        "answer": "John Denver",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'I'm Sorry' — John Denver hit #1 in 1975."
+      },
+      {
+        "id": "hit70-153",
+        "front": "Bad Blood",
+        "answer": "Neil Sedaka",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Bad Blood' — Neil Sedaka hit #1 in 1975."
+      },
+      {
+        "id": "hit70-154",
+        "front": "Island Girl",
+        "answer": "Elton John",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Island Girl' — Elton John hit #1 in 1975."
+      },
+      {
+        "id": "hit70-155",
+        "front": "That's the Way (I Like It)",
+        "answer": "KC and the Sunshine Band",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'That's the Way (I Like It)' — KC and the Sunshine Band hit #1 in 1975."
+      },
+      {
+        "id": "hit70-156",
+        "front": "Fly, Robin, Fly",
+        "answer": "Silver Convention",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Fly, Robin, Fly' — Silver Convention hit #1 in 1975."
+      },
+      {
+        "id": "hit70-157",
+        "front": "Let's Do It Again",
+        "answer": "The Staple Singers",
+        "date": "1975",
+        "meta": "Music",
+        "detail": "'Let's Do It Again' — The Staple Singers hit #1 in 1975."
+      },
+      {
+        "id": "hit70-158",
+        "front": "Saturday Night",
+        "answer": "Bay City Rollers",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Saturday Night' — Bay City Rollers hit #1 in 1976."
+      },
+      {
+        "id": "hit70-159",
+        "front": "Convoy",
+        "answer": "C. W. McCall",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Convoy' — C. W. McCall hit #1 in 1976."
+      },
+      {
+        "id": "hit70-160",
+        "front": "I Write the Songs",
+        "answer": "Barry Manilow",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'I Write the Songs' — Barry Manilow hit #1 in 1976."
+      },
+      {
+        "id": "hit70-161",
+        "front": "Theme from Mahogany (Do You Know Where You're Going To)",
+        "answer": "Diana Ross",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Theme from Mahogany (Do You Know Where You're Going To)' — Diana Ross hit #1 in 1976."
+      },
+      {
+        "id": "hit70-162",
+        "front": "Love Rollercoaster",
+        "answer": "Ohio Players",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Love Rollercoaster' — Ohio Players hit #1 in 1976."
+      },
+      {
+        "id": "hit70-163",
+        "front": "50 Ways to Leave Your Lover",
+        "answer": "Paul Simon",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'50 Ways to Leave Your Lover' — Paul Simon hit #1 in 1976."
+      },
+      {
+        "id": "hit70-164",
+        "front": "Theme From S.W.A.T.",
+        "answer": "Rhythm Heritage",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Theme From S.W.A.T.' — Rhythm Heritage hit #1 in 1976."
+      },
+      {
+        "id": "hit70-165",
+        "front": "Love Machine",
+        "answer": "The Miracles",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Love Machine' — The Miracles hit #1 in 1976."
+      },
+      {
+        "id": "hit70-166",
+        "front": "December 1963 (Oh, What a Night)",
+        "answer": "The Four Seasons",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'December 1963 (Oh, What a Night)' — The Four Seasons hit #1 in 1976."
+      },
+      {
+        "id": "hit70-167",
+        "front": "Disco Lady",
+        "answer": "Johnnie Taylor",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Disco Lady' — Johnnie Taylor hit #1 in 1976."
+      },
+      {
+        "id": "hit70-168",
+        "front": "Let Your Love Flow",
+        "answer": "The Bellamy Brothers",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Let Your Love Flow' — The Bellamy Brothers hit #1 in 1976."
+      },
+      {
+        "id": "hit70-169",
+        "front": "Welcome Back",
+        "answer": "John Sebastian",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Welcome Back' — John Sebastian hit #1 in 1976."
+      },
+      {
+        "id": "hit70-170",
+        "front": "Boogie Fever",
+        "answer": "The Sylvers",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Boogie Fever' — The Sylvers hit #1 in 1976."
+      },
+      {
+        "id": "hit70-171",
+        "front": "Silly Love Songs",
+        "answer": "Wings",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Silly Love Songs' — Wings hit #1 in 1976."
+      },
+      {
+        "id": "hit70-172",
+        "front": "Love Hangover",
+        "answer": "Diana Ross",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Love Hangover' — Diana Ross hit #1 in 1976."
+      },
+      {
+        "id": "hit70-173",
+        "front": "Afternoon Delight",
+        "answer": "Starland Vocal Band",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Afternoon Delight' — Starland Vocal Band hit #1 in 1976."
+      },
+      {
+        "id": "hit70-174",
+        "front": "Kiss and Say Goodbye",
+        "answer": "The Manhattans",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Kiss and Say Goodbye' — The Manhattans hit #1 in 1976."
+      },
+      {
+        "id": "hit70-175",
+        "front": "Don't Go Breaking My Heart",
+        "answer": "Elton John and Kiki Dee",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Don't Go Breaking My Heart' — Elton John and Kiki Dee hit #1 in 1976."
+      },
+      {
+        "id": "hit70-176",
+        "front": "You Should Be Dancing",
+        "answer": "Bee Gees",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'You Should Be Dancing' — Bee Gees hit #1 in 1976."
+      },
+      {
+        "id": "hit70-177",
+        "front": "(Shake, Shake, Shake) Shake Your Booty",
+        "answer": "KC and the Sunshine Band",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'(Shake, Shake, Shake) Shake Your Booty' — KC and the Sunshine Band hit #1 in 1976."
+      },
+      {
+        "id": "hit70-178",
+        "front": "Play That Funky Music",
+        "answer": "Wild Cherry",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Play That Funky Music' — Wild Cherry hit #1 in 1976."
+      },
+      {
+        "id": "hit70-179",
+        "front": "A Fifth of Beethoven",
+        "answer": "Walter Murphy and the Big Apple Band",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'A Fifth of Beethoven' — Walter Murphy and the Big Apple Band hit #1 in 1976."
+      },
+      {
+        "id": "hit70-180",
+        "front": "Disco Duck",
+        "answer": "Rick Dees and His Cast of Idiots",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Disco Duck' — Rick Dees and His Cast of Idiots hit #1 in 1976."
+      },
+      {
+        "id": "hit70-181",
+        "front": "If You Leave Me Now",
+        "answer": "Chicago",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'If You Leave Me Now' — Chicago hit #1 in 1976."
+      },
+      {
+        "id": "hit70-182",
+        "front": "Rock'n Me",
+        "answer": "Steve Miller Band",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Rock'n Me' — Steve Miller Band hit #1 in 1976."
+      },
+      {
+        "id": "hit70-183",
+        "front": "Tonight's the Night (Gonna Be Alright)",
+        "answer": "Rod Stewart",
+        "date": "1976",
+        "meta": "Music",
+        "detail": "'Tonight's the Night (Gonna Be Alright)' — Rod Stewart hit #1 in 1976."
+      },
+      {
+        "id": "hit70-184",
+        "front": "You Don't Have to Be a Star (To Be in My Show)",
+        "answer": "Marilyn McCoo and Billy Davis, Jr.",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'You Don't Have to Be a Star (To Be in My Show)' — Marilyn McCoo and Billy Davis, Jr. hit #1 in 1977."
+      },
+      {
+        "id": "hit70-185",
+        "front": "You Make Me Feel Like Dancing",
+        "answer": "Leo Sayer",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'You Make Me Feel Like Dancing' — Leo Sayer hit #1 in 1977."
+      },
+      {
+        "id": "hit70-186",
+        "front": "I Wish",
+        "answer": "Stevie Wonder",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'I Wish' — Stevie Wonder hit #1 in 1977."
+      },
+      {
+        "id": "hit70-187",
+        "front": "Car Wash",
+        "answer": "Rose Royce",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Car Wash' — Rose Royce hit #1 in 1977."
+      },
+      {
+        "id": "hit70-188",
+        "front": "Torn Between Two Lovers",
+        "answer": "Mary MacGregor",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Torn Between Two Lovers' — Mary MacGregor hit #1 in 1977."
+      },
+      {
+        "id": "hit70-189",
+        "front": "Blinded by the Light",
+        "answer": "Manfred Mann's Earth Band",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Blinded by the Light' — Manfred Mann's Earth Band hit #1 in 1977."
+      },
+      {
+        "id": "hit70-190",
+        "front": "New Kid in Town",
+        "answer": "Eagles",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'New Kid in Town' — Eagles hit #1 in 1977."
+      },
+      {
+        "id": "hit70-191",
+        "front": "Love Theme From A Star Is Born (Evergreen)",
+        "answer": "Barbra Streisand",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Love Theme From A Star Is Born (Evergreen)' — Barbra Streisand hit #1 in 1977."
+      },
+      {
+        "id": "hit70-192",
+        "front": "Rich Girl",
+        "answer": "Daryl Hall and John Oates",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Rich Girl' — Daryl Hall and John Oates hit #1 in 1977."
+      },
+      {
+        "id": "hit70-193",
+        "front": "Dancing Queen",
+        "answer": "ABBA",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Dancing Queen' — ABBA hit #1 in 1977."
+      },
+      {
+        "id": "hit70-194",
+        "front": "Don't Give Up on Us",
+        "answer": "David Soul",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Don't Give Up on Us' — David Soul hit #1 in 1977."
+      },
+      {
+        "id": "hit70-195",
+        "front": "Don't Leave Me This Way",
+        "answer": "Thelma Houston",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Don't Leave Me This Way' — Thelma Houston hit #1 in 1977."
+      },
+      {
+        "id": "hit70-196",
+        "front": "Southern Nights",
+        "answer": "Glen Campbell",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Southern Nights' — Glen Campbell hit #1 in 1977."
+      },
+      {
+        "id": "hit70-197",
+        "front": "Hotel California",
+        "answer": "Eagles",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Hotel California' — Eagles hit #1 in 1977."
+      },
+      {
+        "id": "hit70-198",
+        "front": "When I Need You",
+        "answer": "Leo Sayer",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'When I Need You' — Leo Sayer hit #1 in 1977."
+      },
+      {
+        "id": "hit70-199",
+        "front": "Sir Duke",
+        "answer": "Stevie Wonder",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Sir Duke' — Stevie Wonder hit #1 in 1977."
+      },
+      {
+        "id": "hit70-200",
+        "front": "I'm Your Boogie Man",
+        "answer": "KC and the Sunshine Band",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'I'm Your Boogie Man' — KC and the Sunshine Band hit #1 in 1977."
+      },
+      {
+        "id": "hit70-201",
+        "front": "Dreams",
+        "answer": "Fleetwood Mac",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Dreams' — Fleetwood Mac hit #1 in 1977."
+      },
+      {
+        "id": "hit70-202",
+        "front": "Got to Give It Up (Part 1)",
+        "answer": "Marvin Gaye",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Got to Give It Up (Part 1)' — Marvin Gaye hit #1 in 1977."
+      },
+      {
+        "id": "hit70-203",
+        "front": "Gonna Fly Now (Theme From Rocky)",
+        "answer": "Bill Conti",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Gonna Fly Now (Theme From Rocky)' — Bill Conti hit #1 in 1977."
+      },
+      {
+        "id": "hit70-204",
+        "front": "Undercover Angel",
+        "answer": "Alan O'Day",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Undercover Angel' — Alan O'Day hit #1 in 1977."
+      },
+      {
+        "id": "hit70-205",
+        "front": "Da Doo Ron Ron",
+        "answer": "Shaun Cassidy",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Da Doo Ron Ron' — Shaun Cassidy hit #1 in 1977."
+      },
+      {
+        "id": "hit70-206",
+        "front": "Looks Like We Made It",
+        "answer": "Barry Manilow",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Looks Like We Made It' — Barry Manilow hit #1 in 1977."
+      },
+      {
+        "id": "hit70-207",
+        "front": "I Just Want to Be Your Everything",
+        "answer": "Andy Gibb",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'I Just Want to Be Your Everything' — Andy Gibb hit #1 in 1977."
+      },
+      {
+        "id": "hit70-208",
+        "front": "Best of My Love",
+        "answer": "The Emotions",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Best of My Love' — The Emotions hit #1 in 1977."
+      },
+      {
+        "id": "hit70-209",
+        "front": "Star Wars Theme/Cantina Band",
+        "answer": "Meco",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'Star Wars Theme/Cantina Band' — Meco hit #1 in 1977."
+      },
+      {
+        "id": "hit70-210",
+        "front": "You Light Up My Life",
+        "answer": "Debby Boone",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'You Light Up My Life' — Debby Boone hit #1 in 1977."
+      },
+      {
+        "id": "hit70-211",
+        "front": "How Deep Is Your Love",
+        "answer": "Bee Gees",
+        "date": "1977",
+        "meta": "Music",
+        "detail": "'How Deep Is Your Love' — Bee Gees hit #1 in 1977."
+      },
+      {
+        "id": "hit70-212",
+        "front": "Baby Come Back",
+        "answer": "Player",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Baby Come Back' — Player hit #1 in 1978."
+      },
+      {
+        "id": "hit70-213",
+        "front": "Stayin' Alive",
+        "answer": "Bee Gees",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Stayin' Alive' — Bee Gees hit #1 in 1978."
+      },
+      {
+        "id": "hit70-214",
+        "front": "(Love Is) Thicker Than Water",
+        "answer": "Andy Gibb",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'(Love Is) Thicker Than Water' — Andy Gibb hit #1 in 1978."
+      },
+      {
+        "id": "hit70-215",
+        "front": "Night Fever",
+        "answer": "Bee Gees",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Night Fever' — Bee Gees hit #1 in 1978."
+      },
+      {
+        "id": "hit70-216",
+        "front": "If I Can't Have You",
+        "answer": "Yvonne Elliman",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'If I Can't Have You' — Yvonne Elliman hit #1 in 1978."
+      },
+      {
+        "id": "hit70-217",
+        "front": "With a Little Luck",
+        "answer": "Wings",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'With a Little Luck' — Wings hit #1 in 1978."
+      },
+      {
+        "id": "hit70-218",
+        "front": "Too Much, Too Little, Too Late",
+        "answer": "Johnny Mathis and Deniece Williams",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Too Much, Too Little, Too Late' — Johnny Mathis and Deniece Williams hit #1 in 1978."
+      },
+      {
+        "id": "hit70-219",
+        "front": "You're the One That I Want",
+        "answer": "John Travolta and Olivia Newton-John",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'You're the One That I Want' — John Travolta and Olivia Newton-John hit #1 in 1978."
+      },
+      {
+        "id": "hit70-220",
+        "front": "Shadow Dancing",
+        "answer": "Andy Gibb",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Shadow Dancing' — Andy Gibb hit #1 in 1978."
+      },
+      {
+        "id": "hit70-221",
+        "front": "Miss You",
+        "answer": "The Rolling Stones",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Miss You' — The Rolling Stones hit #1 in 1978."
+      },
+      {
+        "id": "hit70-222",
+        "front": "Three Times a Lady",
+        "answer": "Commodores",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Three Times a Lady' — Commodores hit #1 in 1978."
+      },
+      {
+        "id": "hit70-223",
+        "front": "Grease",
+        "answer": "Frankie Valli",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Grease' — Frankie Valli hit #1 in 1978."
+      },
+      {
+        "id": "hit70-224",
+        "front": "Boogie Oogie Oogie",
+        "answer": "A Taste of Honey",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Boogie Oogie Oogie' — A Taste of Honey hit #1 in 1978."
+      },
+      {
+        "id": "hit70-225",
+        "front": "Kiss You All Over",
+        "answer": "Exile",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Kiss You All Over' — Exile hit #1 in 1978."
+      },
+      {
+        "id": "hit70-226",
+        "front": "Hot Child in the City",
+        "answer": "Nick Gilder",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Hot Child in the City' — Nick Gilder hit #1 in 1978."
+      },
+      {
+        "id": "hit70-227",
+        "front": "You Needed Me",
+        "answer": "Anne Murray",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'You Needed Me' — Anne Murray hit #1 in 1978."
+      },
+      {
+        "id": "hit70-228",
+        "front": "MacArthur Park",
+        "answer": "Donna Summer",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'MacArthur Park' — Donna Summer hit #1 in 1978."
+      },
+      {
+        "id": "hit70-229",
+        "front": "You Don't Bring Me Flowers",
+        "answer": "Barbra Streisand and Neil Diamond",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'You Don't Bring Me Flowers' — Barbra Streisand and Neil Diamond hit #1 in 1978."
+      },
+      {
+        "id": "hit70-230",
+        "front": "Le Freak",
+        "answer": "Chic",
+        "date": "1978",
+        "meta": "Music",
+        "detail": "'Le Freak' — Chic hit #1 in 1978."
+      },
+      {
+        "id": "hit70-231",
+        "front": "Too Much Heaven",
+        "answer": "Bee Gees",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Too Much Heaven' — Bee Gees hit #1 in 1979."
+      },
+      {
+        "id": "hit70-232",
+        "front": "Da Ya Think I'm Sexy?",
+        "answer": "Rod Stewart",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Da Ya Think I'm Sexy?' — Rod Stewart hit #1 in 1979."
+      },
+      {
+        "id": "hit70-233",
+        "front": "I Will Survive",
+        "answer": "Gloria Gaynor",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'I Will Survive' — Gloria Gaynor hit #1 in 1979."
+      },
+      {
+        "id": "hit70-234",
+        "front": "Tragedy",
+        "answer": "Bee Gees",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Tragedy' — Bee Gees hit #1 in 1979."
+      },
+      {
+        "id": "hit70-235",
+        "front": "What a Fool Believes",
+        "answer": "The Doobie Brothers",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'What a Fool Believes' — The Doobie Brothers hit #1 in 1979."
+      },
+      {
+        "id": "hit70-236",
+        "front": "Knock on Wood",
+        "answer": "Amii Stewart",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Knock on Wood' — Amii Stewart hit #1 in 1979."
+      },
+      {
+        "id": "hit70-237",
+        "front": "Heart of Glass",
+        "answer": "Blondie",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Heart of Glass' — Blondie hit #1 in 1979."
+      },
+      {
+        "id": "hit70-238",
+        "front": "Reunited",
+        "answer": "Peaches & Herb",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Reunited' — Peaches & Herb hit #1 in 1979."
+      },
+      {
+        "id": "hit70-239",
+        "front": "Hot Stuff",
+        "answer": "Donna Summer",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Hot Stuff' — Donna Summer hit #1 in 1979."
+      },
+      {
+        "id": "hit70-240",
+        "front": "Love You Inside Out",
+        "answer": "Bee Gees",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Love You Inside Out' — Bee Gees hit #1 in 1979."
+      },
+      {
+        "id": "hit70-241",
+        "front": "Ring My Bell",
+        "answer": "Anita Ward",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Ring My Bell' — Anita Ward hit #1 in 1979."
+      },
+      {
+        "id": "hit70-242",
+        "front": "Bad Girls",
+        "answer": "Donna Summer",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Bad Girls' — Donna Summer hit #1 in 1979."
+      },
+      {
+        "id": "hit70-243",
+        "front": "Good Times",
+        "answer": "Chic",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Good Times' — Chic hit #1 in 1979."
+      },
+      {
+        "id": "hit70-244",
+        "front": "My Sharona",
+        "answer": "The Knack",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'My Sharona' — The Knack hit #1 in 1979."
+      },
+      {
+        "id": "hit70-245",
+        "front": "Sad Eyes",
+        "answer": "Robert John",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Sad Eyes' — Robert John hit #1 in 1979."
+      },
+      {
+        "id": "hit70-246",
+        "front": "Don't Stop 'til You Get Enough",
+        "answer": "Michael Jackson",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Don't Stop 'til You Get Enough' — Michael Jackson hit #1 in 1979."
+      },
+      {
+        "id": "hit70-247",
+        "front": "Rise",
+        "answer": "Herb Alpert",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Rise' — Herb Alpert hit #1 in 1979."
+      },
+      {
+        "id": "hit70-248",
+        "front": "Pop Muzik",
+        "answer": "M",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Pop Muzik' — M hit #1 in 1979."
+      },
+      {
+        "id": "hit70-249",
+        "front": "Heartache Tonight",
+        "answer": "Eagles",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Heartache Tonight' — Eagles hit #1 in 1979."
+      },
+      {
+        "id": "hit70-250",
+        "front": "Still",
+        "answer": "Commodores",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Still' — Commodores hit #1 in 1979."
+      },
+      {
+        "id": "hit70-251",
+        "front": "No More Tears (Enough Is Enough)",
+        "answer": "Barbra Streisand and Donna Summer",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'No More Tears (Enough Is Enough)' — Barbra Streisand and Donna Summer hit #1 in 1979."
+      },
+      {
+        "id": "hit70-252",
+        "front": "Babe",
+        "answer": "Styx",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Babe' — Styx hit #1 in 1979."
+      },
+      {
+        "id": "hit70-253",
+        "front": "Escape (The Piña Colada Song)",
+        "answer": "Rupert Holmes",
+        "date": "1979",
+        "meta": "Music",
+        "detail": "'Escape (The Piña Colada Song)' — Rupert Holmes hit #1 in 1979."
+      }
+    ]
+  },
+  {
+    "id": "hits-80s",
+    "name": "#1 Hits of the '80s",
+    "subtitle": "Song → artist",
+    "category": 6,
+    "entries": [
+      {
+        "id": "hit80-1",
+        "front": "Please Don't Go",
+        "answer": "KC and the Sunshine Band",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Please Don't Go' — KC and the Sunshine Band hit #1 in 1980."
+      },
+      {
+        "id": "hit80-2",
+        "front": "Rock with You",
+        "answer": "Michael Jackson",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Rock with You' — Michael Jackson hit #1 in 1980."
+      },
+      {
+        "id": "hit80-3",
+        "front": "Do That to Me One More Time",
+        "answer": "Captain & Tennille",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Do That to Me One More Time' — Captain & Tennille hit #1 in 1980."
+      },
+      {
+        "id": "hit80-4",
+        "front": "Crazy Little Thing Called Love",
+        "answer": "Queen",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Crazy Little Thing Called Love' — Queen hit #1 in 1980."
+      },
+      {
+        "id": "hit80-5",
+        "front": "Another Brick in the Wall (Part 2)",
+        "answer": "Pink Floyd",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Another Brick in the Wall (Part 2)' — Pink Floyd hit #1 in 1980."
+      },
+      {
+        "id": "hit80-6",
+        "front": "Call Me",
+        "answer": "Blondie",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Call Me' — Blondie hit #1 in 1980."
+      },
+      {
+        "id": "hit80-7",
+        "front": "Funkytown",
+        "answer": "Lipps, Inc.",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Funkytown' — Lipps, Inc. hit #1 in 1980."
+      },
+      {
+        "id": "hit80-8",
+        "front": "Coming Up (Live at Glasgow)",
+        "answer": "Paul McCartney",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Coming Up (Live at Glasgow)' — Paul McCartney hit #1 in 1980."
+      },
+      {
+        "id": "hit80-9",
+        "front": "It's Still Rock and Roll to Me",
+        "answer": "Billy Joel",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'It's Still Rock and Roll to Me' — Billy Joel hit #1 in 1980."
+      },
+      {
+        "id": "hit80-10",
+        "front": "Magic",
+        "answer": "Olivia Newton-John",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Magic' — Olivia Newton-John hit #1 in 1980."
+      },
+      {
+        "id": "hit80-11",
+        "front": "Sailing",
+        "answer": "Christopher Cross",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Sailing' — Christopher Cross hit #1 in 1980."
+      },
+      {
+        "id": "hit80-12",
+        "front": "Upside Down",
+        "answer": "Diana Ross",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Upside Down' — Diana Ross hit #1 in 1980."
+      },
+      {
+        "id": "hit80-13",
+        "front": "Another One Bites the Dust",
+        "answer": "Queen",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Another One Bites the Dust' — Queen hit #1 in 1980."
+      },
+      {
+        "id": "hit80-14",
+        "front": "Woman in Love",
+        "answer": "Barbra Streisand",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Woman in Love' — Barbra Streisand hit #1 in 1980."
+      },
+      {
+        "id": "hit80-15",
+        "front": "Lady",
+        "answer": "Kenny Rogers",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'Lady' — Kenny Rogers hit #1 in 1980."
+      },
+      {
+        "id": "hit80-16",
+        "front": "(Just Like) Starting Over",
+        "answer": "John Lennon",
+        "date": "1980",
+        "meta": "Music",
+        "detail": "'(Just Like) Starting Over' — John Lennon hit #1 in 1980."
+      },
+      {
+        "id": "hit80-17",
+        "front": "The Tide Is High",
+        "answer": "Blondie",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'The Tide Is High' — Blondie hit #1 in 1981."
+      },
+      {
+        "id": "hit80-18",
+        "front": "Celebration",
+        "answer": "Kool & the Gang",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Celebration' — Kool & the Gang hit #1 in 1981."
+      },
+      {
+        "id": "hit80-19",
+        "front": "9 to 5",
+        "answer": "Dolly Parton",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'9 to 5' — Dolly Parton hit #1 in 1981."
+      },
+      {
+        "id": "hit80-20",
+        "front": "I Love a Rainy Night",
+        "answer": "Eddie Rabbitt",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'I Love a Rainy Night' — Eddie Rabbitt hit #1 in 1981."
+      },
+      {
+        "id": "hit80-21",
+        "front": "9 to 5",
+        "answer": "Dolly Parton",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'9 to 5' — Dolly Parton hit #1 in 1981."
+      },
+      {
+        "id": "hit80-22",
+        "front": "Keep On Loving You",
+        "answer": "REO Speedwagon",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Keep On Loving You' — REO Speedwagon hit #1 in 1981."
+      },
+      {
+        "id": "hit80-23",
+        "front": "Rapture",
+        "answer": "Blondie",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Rapture' — Blondie hit #1 in 1981."
+      },
+      {
+        "id": "hit80-24",
+        "front": "Kiss on My List",
+        "answer": "Daryl Hall and John Oates",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Kiss on My List' — Daryl Hall and John Oates hit #1 in 1981."
+      },
+      {
+        "id": "hit80-25",
+        "front": "Morning Train (Nine to Five)",
+        "answer": "Sheena Easton",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Morning Train (Nine to Five)' — Sheena Easton hit #1 in 1981."
+      },
+      {
+        "id": "hit80-26",
+        "front": "Bette Davis Eyes",
+        "answer": "Kim Carnes",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Bette Davis Eyes' — Kim Carnes hit #1 in 1981."
+      },
+      {
+        "id": "hit80-27",
+        "front": "Stars on 45",
+        "answer": "Stars on 45",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Stars on 45' — Stars on 45 hit #1 in 1981."
+      },
+      {
+        "id": "hit80-28",
+        "front": "Bette Davis Eyes",
+        "answer": "Kim Carnes",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Bette Davis Eyes' — Kim Carnes hit #1 in 1981."
+      },
+      {
+        "id": "hit80-29",
+        "front": "The One That You Love",
+        "answer": "Air Supply",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'The One That You Love' — Air Supply hit #1 in 1981."
+      },
+      {
+        "id": "hit80-30",
+        "front": "Jessie's Girl",
+        "answer": "Rick Springfield",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Jessie's Girl' — Rick Springfield hit #1 in 1981."
+      },
+      {
+        "id": "hit80-31",
+        "front": "Endless Love",
+        "answer": "Diana Ross and Lionel Richie",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Endless Love' — Diana Ross and Lionel Richie hit #1 in 1981."
+      },
+      {
+        "id": "hit80-32",
+        "front": "Arthur's Theme (Best That You Can Do)",
+        "answer": "Christopher Cross",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Arthur's Theme (Best That You Can Do)' — Christopher Cross hit #1 in 1981."
+      },
+      {
+        "id": "hit80-33",
+        "front": "Private Eyes",
+        "answer": "Daryl Hall and John Oates",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Private Eyes' — Daryl Hall and John Oates hit #1 in 1981."
+      },
+      {
+        "id": "hit80-34",
+        "front": "Physical",
+        "answer": "Olivia Newton-John",
+        "date": "1981",
+        "meta": "Music",
+        "detail": "'Physical' — Olivia Newton-John hit #1 in 1981."
+      },
+      {
+        "id": "hit80-35",
+        "front": "I Can't Go for That (No Can Do)",
+        "answer": "Daryl Hall and John Oates",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'I Can't Go for That (No Can Do)' — Daryl Hall and John Oates hit #1 in 1982."
+      },
+      {
+        "id": "hit80-36",
+        "front": "Centerfold",
+        "answer": "The J. Geils Band",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Centerfold' — The J. Geils Band hit #1 in 1982."
+      },
+      {
+        "id": "hit80-37",
+        "front": "I Love Rock 'n' Roll",
+        "answer": "Joan Jett and the Blackhearts",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'I Love Rock 'n' Roll' — Joan Jett and the Blackhearts hit #1 in 1982."
+      },
+      {
+        "id": "hit80-38",
+        "front": "Chariots of Fire",
+        "answer": "Vangelis",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Chariots of Fire' — Vangelis hit #1 in 1982."
+      },
+      {
+        "id": "hit80-39",
+        "front": "Ebony and Ivory",
+        "answer": "Paul McCartney with Stevie Wonder",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Ebony and Ivory' — Paul McCartney with Stevie Wonder hit #1 in 1982."
+      },
+      {
+        "id": "hit80-40",
+        "front": "Don't You Want Me",
+        "answer": "The Human League",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Don't You Want Me' — The Human League hit #1 in 1982."
+      },
+      {
+        "id": "hit80-41",
+        "front": "Eye of the Tiger",
+        "answer": "Survivor",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Eye of the Tiger' — Survivor hit #1 in 1982."
+      },
+      {
+        "id": "hit80-42",
+        "front": "Abracadabra",
+        "answer": "Steve Miller Band",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Abracadabra' — Steve Miller Band hit #1 in 1982."
+      },
+      {
+        "id": "hit80-43",
+        "front": "Hard to Say I'm Sorry",
+        "answer": "Chicago",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Hard to Say I'm Sorry' — Chicago hit #1 in 1982."
+      },
+      {
+        "id": "hit80-44",
+        "front": "Abracadabra",
+        "answer": "Steve Miller Band",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Abracadabra' — Steve Miller Band hit #1 in 1982."
+      },
+      {
+        "id": "hit80-45",
+        "front": "Jack & Diane",
+        "answer": "John Mellencamp",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Jack & Diane' — John Mellencamp hit #1 in 1982."
+      },
+      {
+        "id": "hit80-46",
+        "front": "Who Can It Be Now",
+        "answer": "Men at Work",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Who Can It Be Now' — Men at Work hit #1 in 1982."
+      },
+      {
+        "id": "hit80-47",
+        "front": "Up Where We Belong",
+        "answer": "Joe Cocker and Jennifer Warnes",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Up Where We Belong' — Joe Cocker and Jennifer Warnes hit #1 in 1982."
+      },
+      {
+        "id": "hit80-48",
+        "front": "Truly",
+        "answer": "Lionel Richie",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Truly' — Lionel Richie hit #1 in 1982."
+      },
+      {
+        "id": "hit80-49",
+        "front": "Mickey",
+        "answer": "Toni Basil",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Mickey' — Toni Basil hit #1 in 1982."
+      },
+      {
+        "id": "hit80-50",
+        "front": "Maneater",
+        "answer": "Daryl Hall and John Oates",
+        "date": "1982",
+        "meta": "Music",
+        "detail": "'Maneater' — Daryl Hall and John Oates hit #1 in 1982."
+      },
+      {
+        "id": "hit80-51",
+        "front": "Down Under",
+        "answer": "Men at Work",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Down Under' — Men at Work hit #1 in 1983."
+      },
+      {
+        "id": "hit80-52",
+        "front": "Africa",
+        "answer": "Toto",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Africa' — Toto hit #1 in 1983."
+      },
+      {
+        "id": "hit80-53",
+        "front": "Down Under",
+        "answer": "Men at Work",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Down Under' — Men at Work hit #1 in 1983."
+      },
+      {
+        "id": "hit80-54",
+        "front": "Baby, Come to Me",
+        "answer": "Patti Austin and James Ingram",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Baby, Come to Me' — Patti Austin and James Ingram hit #1 in 1983."
+      },
+      {
+        "id": "hit80-55",
+        "front": "Billie Jean",
+        "answer": "Michael Jackson",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Billie Jean' — Michael Jackson hit #1 in 1983."
+      },
+      {
+        "id": "hit80-56",
+        "front": "Come On Eileen",
+        "answer": "Dexys Midnight Runners",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Come On Eileen' — Dexys Midnight Runners hit #1 in 1983."
+      },
+      {
+        "id": "hit80-57",
+        "front": "Beat It",
+        "answer": "Michael Jackson",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Beat It' — Michael Jackson hit #1 in 1983."
+      },
+      {
+        "id": "hit80-58",
+        "front": "Let's Dance",
+        "answer": "David Bowie",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Let's Dance' — David Bowie hit #1 in 1983."
+      },
+      {
+        "id": "hit80-59",
+        "front": "Flashdance... What a Feeling",
+        "answer": "Irene Cara",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Flashdance... What a Feeling' — Irene Cara hit #1 in 1983."
+      },
+      {
+        "id": "hit80-60",
+        "front": "Every Breath You Take",
+        "answer": "The Police",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Every Breath You Take' — The Police hit #1 in 1983."
+      },
+      {
+        "id": "hit80-61",
+        "front": "Sweet Dreams (Are Made of This)",
+        "answer": "Eurythmics",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Sweet Dreams (Are Made of This)' — Eurythmics hit #1 in 1983."
+      },
+      {
+        "id": "hit80-62",
+        "front": "Maniac",
+        "answer": "Michael Sembello",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Maniac' — Michael Sembello hit #1 in 1983."
+      },
+      {
+        "id": "hit80-63",
+        "front": "Tell Her About It",
+        "answer": "Billy Joel",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Tell Her About It' — Billy Joel hit #1 in 1983."
+      },
+      {
+        "id": "hit80-64",
+        "front": "Total Eclipse of the Heart",
+        "answer": "Bonnie Tyler",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Total Eclipse of the Heart' — Bonnie Tyler hit #1 in 1983."
+      },
+      {
+        "id": "hit80-65",
+        "front": "Islands in the Stream",
+        "answer": "Kenny Rogers with Dolly Parton",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Islands in the Stream' — Kenny Rogers with Dolly Parton hit #1 in 1983."
+      },
+      {
+        "id": "hit80-66",
+        "front": "All Night Long (All Night)",
+        "answer": "Lionel Richie",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'All Night Long (All Night)' — Lionel Richie hit #1 in 1983."
+      },
+      {
+        "id": "hit80-67",
+        "front": "Say, Say, Say",
+        "answer": "Paul McCartney and Michael Jackson",
+        "date": "1983",
+        "meta": "Music",
+        "detail": "'Say, Say, Say' — Paul McCartney and Michael Jackson hit #1 in 1983."
+      },
+      {
+        "id": "hit80-68",
+        "front": "Owner of a Lonely Heart",
+        "answer": "Yes",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Owner of a Lonely Heart' — Yes hit #1 in 1984."
+      },
+      {
+        "id": "hit80-69",
+        "front": "Karma Chameleon",
+        "answer": "Culture Club",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Karma Chameleon' — Culture Club hit #1 in 1984."
+      },
+      {
+        "id": "hit80-70",
+        "front": "Jump",
+        "answer": "Van Halen",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Jump' — Van Halen hit #1 in 1984."
+      },
+      {
+        "id": "hit80-71",
+        "front": "Footloose",
+        "answer": "Kenny Loggins",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Footloose' — Kenny Loggins hit #1 in 1984."
+      },
+      {
+        "id": "hit80-72",
+        "front": "Against All Odds (Take a Look at Me Now)",
+        "answer": "Phil Collins",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Against All Odds (Take a Look at Me Now)' — Phil Collins hit #1 in 1984."
+      },
+      {
+        "id": "hit80-73",
+        "front": "Hello",
+        "answer": "Lionel Richie",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Hello' — Lionel Richie hit #1 in 1984."
+      },
+      {
+        "id": "hit80-74",
+        "front": "Let's Hear It for the Boy",
+        "answer": "Deniece Williams",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Let's Hear It for the Boy' — Deniece Williams hit #1 in 1984."
+      },
+      {
+        "id": "hit80-75",
+        "front": "Time After Time",
+        "answer": "Cyndi Lauper",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Time After Time' — Cyndi Lauper hit #1 in 1984."
+      },
+      {
+        "id": "hit80-76",
+        "front": "The Reflex",
+        "answer": "Duran Duran",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'The Reflex' — Duran Duran hit #1 in 1984."
+      },
+      {
+        "id": "hit80-77",
+        "front": "When Doves Cry",
+        "answer": "Prince",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'When Doves Cry' — Prince hit #1 in 1984."
+      },
+      {
+        "id": "hit80-78",
+        "front": "Ghostbusters",
+        "answer": "Ray Parker Jr.",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Ghostbusters' — Ray Parker Jr. hit #1 in 1984."
+      },
+      {
+        "id": "hit80-79",
+        "front": "What's Love Got to Do with It",
+        "answer": "Tina Turner",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'What's Love Got to Do with It' — Tina Turner hit #1 in 1984."
+      },
+      {
+        "id": "hit80-80",
+        "front": "Missing You",
+        "answer": "John Waite",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Missing You' — John Waite hit #1 in 1984."
+      },
+      {
+        "id": "hit80-81",
+        "front": "Let's Go Crazy",
+        "answer": "Prince and The Revolution",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Let's Go Crazy' — Prince and The Revolution hit #1 in 1984."
+      },
+      {
+        "id": "hit80-82",
+        "front": "I Just Called to Say I Love You",
+        "answer": "Stevie Wonder",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'I Just Called to Say I Love You' — Stevie Wonder hit #1 in 1984."
+      },
+      {
+        "id": "hit80-83",
+        "front": "Caribbean Queen (No More Love on the Run)",
+        "answer": "Billy Ocean",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Caribbean Queen (No More Love on the Run)' — Billy Ocean hit #1 in 1984."
+      },
+      {
+        "id": "hit80-84",
+        "front": "Wake Me Up Before You Go-Go",
+        "answer": "Wham!",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Wake Me Up Before You Go-Go' — Wham! hit #1 in 1984."
+      },
+      {
+        "id": "hit80-85",
+        "front": "Out of Touch",
+        "answer": "Daryl Hall and John Oates",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Out of Touch' — Daryl Hall and John Oates hit #1 in 1984."
+      },
+      {
+        "id": "hit80-86",
+        "front": "Like a Virgin",
+        "answer": "Madonna",
+        "date": "1984",
+        "meta": "Music",
+        "detail": "'Like a Virgin' — Madonna hit #1 in 1984."
+      },
+      {
+        "id": "hit80-87",
+        "front": "I Want to Know What Love Is",
+        "answer": "Foreigner",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'I Want to Know What Love Is' — Foreigner hit #1 in 1985."
+      },
+      {
+        "id": "hit80-88",
+        "front": "Careless Whisper",
+        "answer": "Wham! featuring George Michael",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Careless Whisper' — Wham! featuring George Michael hit #1 in 1985."
+      },
+      {
+        "id": "hit80-89",
+        "front": "Can't Fight This Feeling",
+        "answer": "REO Speedwagon",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Can't Fight This Feeling' — REO Speedwagon hit #1 in 1985."
+      },
+      {
+        "id": "hit80-90",
+        "front": "One More Night",
+        "answer": "Phil Collins",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'One More Night' — Phil Collins hit #1 in 1985."
+      },
+      {
+        "id": "hit80-91",
+        "front": "We Are the World",
+        "answer": "USA for Africa",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'We Are the World' — USA for Africa hit #1 in 1985."
+      },
+      {
+        "id": "hit80-92",
+        "front": "Crazy for You",
+        "answer": "Madonna",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Crazy for You' — Madonna hit #1 in 1985."
+      },
+      {
+        "id": "hit80-93",
+        "front": "Don't You (Forget About Me)",
+        "answer": "Simple Minds",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Don't You (Forget About Me)' — Simple Minds hit #1 in 1985."
+      },
+      {
+        "id": "hit80-94",
+        "front": "Everything She Wants",
+        "answer": "Wham!",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Everything She Wants' — Wham! hit #1 in 1985."
+      },
+      {
+        "id": "hit80-95",
+        "front": "Everybody Wants to Rule the World",
+        "answer": "Tears for Fears",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Everybody Wants to Rule the World' — Tears for Fears hit #1 in 1985."
+      },
+      {
+        "id": "hit80-96",
+        "front": "Heaven",
+        "answer": "Bryan Adams",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Heaven' — Bryan Adams hit #1 in 1985."
+      },
+      {
+        "id": "hit80-97",
+        "front": "Sussudio",
+        "answer": "Phil Collins",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Sussudio' — Phil Collins hit #1 in 1985."
+      },
+      {
+        "id": "hit80-98",
+        "front": "A View to a Kill",
+        "answer": "Duran Duran",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'A View to a Kill' — Duran Duran hit #1 in 1985."
+      },
+      {
+        "id": "hit80-99",
+        "front": "Everytime You Go Away",
+        "answer": "Paul Young",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Everytime You Go Away' — Paul Young hit #1 in 1985."
+      },
+      {
+        "id": "hit80-100",
+        "front": "Shout",
+        "answer": "Tears for Fears",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Shout' — Tears for Fears hit #1 in 1985."
+      },
+      {
+        "id": "hit80-101",
+        "front": "The Power of Love",
+        "answer": "Huey Lewis and the News",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'The Power of Love' — Huey Lewis and the News hit #1 in 1985."
+      },
+      {
+        "id": "hit80-102",
+        "front": "St. Elmo's Fire (Man in Motion)",
+        "answer": "John Parr",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'St. Elmo's Fire (Man in Motion)' — John Parr hit #1 in 1985."
+      },
+      {
+        "id": "hit80-103",
+        "front": "Money for Nothing",
+        "answer": "Dire Straits",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Money for Nothing' — Dire Straits hit #1 in 1985."
+      },
+      {
+        "id": "hit80-104",
+        "front": "Oh Sheila",
+        "answer": "Ready for the World",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Oh Sheila' — Ready for the World hit #1 in 1985."
+      },
+      {
+        "id": "hit80-105",
+        "front": "Take On Me",
+        "answer": "a-ha",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Take On Me' — a-ha hit #1 in 1985."
+      },
+      {
+        "id": "hit80-106",
+        "front": "Saving All My Love for You",
+        "answer": "Whitney Houston",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Saving All My Love for You' — Whitney Houston hit #1 in 1985."
+      },
+      {
+        "id": "hit80-107",
+        "front": "Part-Time Lover",
+        "answer": "Stevie Wonder",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Part-Time Lover' — Stevie Wonder hit #1 in 1985."
+      },
+      {
+        "id": "hit80-108",
+        "front": "Miami Vice Theme",
+        "answer": "Jan Hammer",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Miami Vice Theme' — Jan Hammer hit #1 in 1985."
+      },
+      {
+        "id": "hit80-109",
+        "front": "We Built This City",
+        "answer": "Starship",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'We Built This City' — Starship hit #1 in 1985."
+      },
+      {
+        "id": "hit80-110",
+        "front": "Separate Lives",
+        "answer": "Phil Collins and Marilyn Martin",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Separate Lives' — Phil Collins and Marilyn Martin hit #1 in 1985."
+      },
+      {
+        "id": "hit80-111",
+        "front": "Broken Wings",
+        "answer": "Mr. Mister",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Broken Wings' — Mr. Mister hit #1 in 1985."
+      },
+      {
+        "id": "hit80-112",
+        "front": "Say You, Say Me",
+        "answer": "Lionel Richie",
+        "date": "1985",
+        "meta": "Music",
+        "detail": "'Say You, Say Me' — Lionel Richie hit #1 in 1985."
+      },
+      {
+        "id": "hit80-113",
+        "front": "That's What Friends Are For",
+        "answer": "Dionne & Friends",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'That's What Friends Are For' — Dionne & Friends hit #1 in 1986."
+      },
+      {
+        "id": "hit80-114",
+        "front": "How Will I Know",
+        "answer": "Whitney Houston",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'How Will I Know' — Whitney Houston hit #1 in 1986."
+      },
+      {
+        "id": "hit80-115",
+        "front": "Kyrie",
+        "answer": "Mr. Mister",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Kyrie' — Mr. Mister hit #1 in 1986."
+      },
+      {
+        "id": "hit80-116",
+        "front": "Sara",
+        "answer": "Starship",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Sara' — Starship hit #1 in 1986."
+      },
+      {
+        "id": "hit80-117",
+        "front": "These Dreams",
+        "answer": "Heart",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'These Dreams' — Heart hit #1 in 1986."
+      },
+      {
+        "id": "hit80-118",
+        "front": "Rock Me Amadeus",
+        "answer": "Falco",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Rock Me Amadeus' — Falco hit #1 in 1986."
+      },
+      {
+        "id": "hit80-119",
+        "front": "Kiss",
+        "answer": "Prince and The Revolution",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Kiss' — Prince and The Revolution hit #1 in 1986."
+      },
+      {
+        "id": "hit80-120",
+        "front": "Addicted to Love",
+        "answer": "Robert Palmer",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Addicted to Love' — Robert Palmer hit #1 in 1986."
+      },
+      {
+        "id": "hit80-121",
+        "front": "West End Girls",
+        "answer": "Pet Shop Boys",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'West End Girls' — Pet Shop Boys hit #1 in 1986."
+      },
+      {
+        "id": "hit80-122",
+        "front": "Greatest Love of All",
+        "answer": "Whitney Houston",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Greatest Love of All' — Whitney Houston hit #1 in 1986."
+      },
+      {
+        "id": "hit80-123",
+        "front": "Live to Tell",
+        "answer": "Madonna",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Live to Tell' — Madonna hit #1 in 1986."
+      },
+      {
+        "id": "hit80-124",
+        "front": "On My Own",
+        "answer": "Patti LaBelle and Michael McDonald",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'On My Own' — Patti LaBelle and Michael McDonald hit #1 in 1986."
+      },
+      {
+        "id": "hit80-125",
+        "front": "There'll Be Sad Songs (To Make You Cry)",
+        "answer": "Billy Ocean",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'There'll Be Sad Songs (To Make You Cry)' — Billy Ocean hit #1 in 1986."
+      },
+      {
+        "id": "hit80-126",
+        "front": "Holding Back the Years",
+        "answer": "Simply Red",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Holding Back the Years' — Simply Red hit #1 in 1986."
+      },
+      {
+        "id": "hit80-127",
+        "front": "Invisible Touch",
+        "answer": "Genesis",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Invisible Touch' — Genesis hit #1 in 1986."
+      },
+      {
+        "id": "hit80-128",
+        "front": "Sledgehammer",
+        "answer": "Peter Gabriel",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Sledgehammer' — Peter Gabriel hit #1 in 1986."
+      },
+      {
+        "id": "hit80-129",
+        "front": "Glory of Love",
+        "answer": "Peter Cetera",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Glory of Love' — Peter Cetera hit #1 in 1986."
+      },
+      {
+        "id": "hit80-130",
+        "front": "Papa Don't Preach",
+        "answer": "Madonna",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Papa Don't Preach' — Madonna hit #1 in 1986."
+      },
+      {
+        "id": "hit80-131",
+        "front": "Higher Love",
+        "answer": "Steve Winwood",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Higher Love' — Steve Winwood hit #1 in 1986."
+      },
+      {
+        "id": "hit80-132",
+        "front": "Venus",
+        "answer": "Bananarama",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Venus' — Bananarama hit #1 in 1986."
+      },
+      {
+        "id": "hit80-133",
+        "front": "Take My Breath Away",
+        "answer": "Berlin",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Take My Breath Away' — Berlin hit #1 in 1986."
+      },
+      {
+        "id": "hit80-134",
+        "front": "Stuck with You",
+        "answer": "Huey Lewis and the News",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Stuck with You' — Huey Lewis and the News hit #1 in 1986."
+      },
+      {
+        "id": "hit80-135",
+        "front": "When I Think of You",
+        "answer": "Janet Jackson",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'When I Think of You' — Janet Jackson hit #1 in 1986."
+      },
+      {
+        "id": "hit80-136",
+        "front": "True Colors",
+        "answer": "Cyndi Lauper",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'True Colors' — Cyndi Lauper hit #1 in 1986."
+      },
+      {
+        "id": "hit80-137",
+        "front": "Amanda",
+        "answer": "Boston",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Amanda' — Boston hit #1 in 1986."
+      },
+      {
+        "id": "hit80-138",
+        "front": "Human",
+        "answer": "Human League",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Human' — Human League hit #1 in 1986."
+      },
+      {
+        "id": "hit80-139",
+        "front": "You Give Love a Bad Name",
+        "answer": "Bon Jovi",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'You Give Love a Bad Name' — Bon Jovi hit #1 in 1986."
+      },
+      {
+        "id": "hit80-140",
+        "front": "The Next Time I Fall",
+        "answer": "Peter Cetera and Amy Grant",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'The Next Time I Fall' — Peter Cetera and Amy Grant hit #1 in 1986."
+      },
+      {
+        "id": "hit80-141",
+        "front": "The Way It Is",
+        "answer": "Bruce Hornsby & the Range",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'The Way It Is' — Bruce Hornsby & the Range hit #1 in 1986."
+      },
+      {
+        "id": "hit80-142",
+        "front": "Walk Like an Egyptian",
+        "answer": "The Bangles",
+        "date": "1986",
+        "meta": "Music",
+        "detail": "'Walk Like an Egyptian' — The Bangles hit #1 in 1986."
+      },
+      {
+        "id": "hit80-143",
+        "front": "Shake You Down",
+        "answer": "Gregory Abbott",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Shake You Down' — Gregory Abbott hit #1 in 1987."
+      },
+      {
+        "id": "hit80-144",
+        "front": "At This Moment",
+        "answer": "Billy Vera and the Beaters",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'At This Moment' — Billy Vera and the Beaters hit #1 in 1987."
+      },
+      {
+        "id": "hit80-145",
+        "front": "Open Your Heart",
+        "answer": "Madonna",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Open Your Heart' — Madonna hit #1 in 1987."
+      },
+      {
+        "id": "hit80-146",
+        "front": "Livin' on a Prayer",
+        "answer": "Bon Jovi",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Livin' on a Prayer' — Bon Jovi hit #1 in 1987."
+      },
+      {
+        "id": "hit80-147",
+        "front": "Jacob's Ladder",
+        "answer": "Huey Lewis and the News",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Jacob's Ladder' — Huey Lewis and the News hit #1 in 1987."
+      },
+      {
+        "id": "hit80-148",
+        "front": "Lean on Me",
+        "answer": "Club Nouveau",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Lean on Me' — Club Nouveau hit #1 in 1987."
+      },
+      {
+        "id": "hit80-149",
+        "front": "Nothing's Gonna Stop Us Now",
+        "answer": "Starship",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Nothing's Gonna Stop Us Now' — Starship hit #1 in 1987."
+      },
+      {
+        "id": "hit80-150",
+        "front": "I Knew You Were Waiting (For Me)",
+        "answer": "Aretha Franklin and George Michael",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'I Knew You Were Waiting (For Me)' — Aretha Franklin and George Michael hit #1 in 1987."
+      },
+      {
+        "id": "hit80-151",
+        "front": "(I Just) Died in Your Arms",
+        "answer": "Cutting Crew",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'(I Just) Died in Your Arms' — Cutting Crew hit #1 in 1987."
+      },
+      {
+        "id": "hit80-152",
+        "front": "With or Without You",
+        "answer": "U2",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'With or Without You' — U2 hit #1 in 1987."
+      },
+      {
+        "id": "hit80-153",
+        "front": "You Keep Me Hangin' On",
+        "answer": "Kim Wilde",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'You Keep Me Hangin' On' — Kim Wilde hit #1 in 1987."
+      },
+      {
+        "id": "hit80-154",
+        "front": "Always",
+        "answer": "Atlantic Starr",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Always' — Atlantic Starr hit #1 in 1987."
+      },
+      {
+        "id": "hit80-155",
+        "front": "Head to Toe",
+        "answer": "Lisa Lisa and Cult Jam",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Head to Toe' — Lisa Lisa and Cult Jam hit #1 in 1987."
+      },
+      {
+        "id": "hit80-156",
+        "front": "I Wanna Dance with Somebody (Who Loves Me)",
+        "answer": "Whitney Houston",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'I Wanna Dance with Somebody (Who Loves Me)' — Whitney Houston hit #1 in 1987."
+      },
+      {
+        "id": "hit80-157",
+        "front": "Alone",
+        "answer": "Heart",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Alone' — Heart hit #1 in 1987."
+      },
+      {
+        "id": "hit80-158",
+        "front": "Shakedown",
+        "answer": "Bob Seger",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Shakedown' — Bob Seger hit #1 in 1987."
+      },
+      {
+        "id": "hit80-159",
+        "front": "I Still Haven't Found What I'm Looking For",
+        "answer": "U2",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'I Still Haven't Found What I'm Looking For' — U2 hit #1 in 1987."
+      },
+      {
+        "id": "hit80-160",
+        "front": "Who's That Girl",
+        "answer": "Madonna",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Who's That Girl' — Madonna hit #1 in 1987."
+      },
+      {
+        "id": "hit80-161",
+        "front": "La Bamba",
+        "answer": "Los Lobos",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'La Bamba' — Los Lobos hit #1 in 1987."
+      },
+      {
+        "id": "hit80-162",
+        "front": "I Just Can't Stop Loving You",
+        "answer": "Michael Jackson with Siedah Garrett",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'I Just Can't Stop Loving You' — Michael Jackson with Siedah Garrett hit #1 in 1987."
+      },
+      {
+        "id": "hit80-163",
+        "front": "Didn't We Almost Have It All",
+        "answer": "Whitney Houston",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Didn't We Almost Have It All' — Whitney Houston hit #1 in 1987."
+      },
+      {
+        "id": "hit80-164",
+        "front": "Here I Go Again",
+        "answer": "Whitesnake",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Here I Go Again' — Whitesnake hit #1 in 1987."
+      },
+      {
+        "id": "hit80-165",
+        "front": "Lost in Emotion",
+        "answer": "Lisa Lisa and Cult Jam",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Lost in Emotion' — Lisa Lisa and Cult Jam hit #1 in 1987."
+      },
+      {
+        "id": "hit80-166",
+        "front": "Bad",
+        "answer": "Michael Jackson",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Bad' — Michael Jackson hit #1 in 1987."
+      },
+      {
+        "id": "hit80-167",
+        "front": "I Think We're Alone Now",
+        "answer": "Tiffany",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'I Think We're Alone Now' — Tiffany hit #1 in 1987."
+      },
+      {
+        "id": "hit80-168",
+        "front": "Mony Mony",
+        "answer": "Billy Idol",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Mony Mony' — Billy Idol hit #1 in 1987."
+      },
+      {
+        "id": "hit80-169",
+        "front": "(I've Had) The Time of My Life",
+        "answer": "Bill Medley and Jennifer Warnes",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'(I've Had) The Time of My Life' — Bill Medley and Jennifer Warnes hit #1 in 1987."
+      },
+      {
+        "id": "hit80-170",
+        "front": "Heaven Is a Place on Earth",
+        "answer": "Belinda Carlisle",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Heaven Is a Place on Earth' — Belinda Carlisle hit #1 in 1987."
+      },
+      {
+        "id": "hit80-171",
+        "front": "Faith",
+        "answer": "George Michael",
+        "date": "1987",
+        "meta": "Music",
+        "detail": "'Faith' — George Michael hit #1 in 1987."
+      },
+      {
+        "id": "hit80-172",
+        "front": "So Emotional",
+        "answer": "Whitney Houston",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'So Emotional' — Whitney Houston hit #1 in 1988."
+      },
+      {
+        "id": "hit80-173",
+        "front": "Got My Mind Set on You",
+        "answer": "George Harrison",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Got My Mind Set on You' — George Harrison hit #1 in 1988."
+      },
+      {
+        "id": "hit80-174",
+        "front": "The Way You Make Me Feel",
+        "answer": "Michael Jackson",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'The Way You Make Me Feel' — Michael Jackson hit #1 in 1988."
+      },
+      {
+        "id": "hit80-175",
+        "front": "Need You Tonight",
+        "answer": "INXS",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Need You Tonight' — INXS hit #1 in 1988."
+      },
+      {
+        "id": "hit80-176",
+        "front": "Could've Been",
+        "answer": "Tiffany",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Could've Been' — Tiffany hit #1 in 1988."
+      },
+      {
+        "id": "hit80-177",
+        "front": "Seasons Change",
+        "answer": "Exposé",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Seasons Change' — Exposé hit #1 in 1988."
+      },
+      {
+        "id": "hit80-178",
+        "front": "Father Figure",
+        "answer": "George Michael",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Father Figure' — George Michael hit #1 in 1988."
+      },
+      {
+        "id": "hit80-179",
+        "front": "Never Gonna Give You Up",
+        "answer": "Rick Astley",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Never Gonna Give You Up' — Rick Astley hit #1 in 1988."
+      },
+      {
+        "id": "hit80-180",
+        "front": "Man in the Mirror",
+        "answer": "Michael Jackson",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Man in the Mirror' — Michael Jackson hit #1 in 1988."
+      },
+      {
+        "id": "hit80-181",
+        "front": "Get Outta My Dreams, Get into My Car",
+        "answer": "Billy Ocean",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Get Outta My Dreams, Get into My Car' — Billy Ocean hit #1 in 1988."
+      },
+      {
+        "id": "hit80-182",
+        "front": "Where Do Broken Hearts Go",
+        "answer": "Whitney Houston",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Where Do Broken Hearts Go' — Whitney Houston hit #1 in 1988."
+      },
+      {
+        "id": "hit80-183",
+        "front": "Wishing Well",
+        "answer": "Terence Trent D'Arby",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Wishing Well' — Terence Trent D'Arby hit #1 in 1988."
+      },
+      {
+        "id": "hit80-184",
+        "front": "Anything for You",
+        "answer": "Gloria Estefan and Miami Sound Machine",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Anything for You' — Gloria Estefan and Miami Sound Machine hit #1 in 1988."
+      },
+      {
+        "id": "hit80-185",
+        "front": "One More Try",
+        "answer": "George Michael",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'One More Try' — George Michael hit #1 in 1988."
+      },
+      {
+        "id": "hit80-186",
+        "front": "Together Forever",
+        "answer": "Rick Astley",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Together Forever' — Rick Astley hit #1 in 1988."
+      },
+      {
+        "id": "hit80-187",
+        "front": "Foolish Beat",
+        "answer": "Debbie Gibson",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Foolish Beat' — Debbie Gibson hit #1 in 1988."
+      },
+      {
+        "id": "hit80-188",
+        "front": "Dirty Diana",
+        "answer": "Michael Jackson",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Dirty Diana' — Michael Jackson hit #1 in 1988."
+      },
+      {
+        "id": "hit80-189",
+        "front": "The Flame",
+        "answer": "Cheap Trick",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'The Flame' — Cheap Trick hit #1 in 1988."
+      },
+      {
+        "id": "hit80-190",
+        "front": "Hold On to the Nights",
+        "answer": "Richard Marx",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Hold On to the Nights' — Richard Marx hit #1 in 1988."
+      },
+      {
+        "id": "hit80-191",
+        "front": "Roll with It",
+        "answer": "Steve Winwood",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Roll with It' — Steve Winwood hit #1 in 1988."
+      },
+      {
+        "id": "hit80-192",
+        "front": "Monkey",
+        "answer": "George Michael",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Monkey' — George Michael hit #1 in 1988."
+      },
+      {
+        "id": "hit80-193",
+        "front": "Sweet Child o' Mine",
+        "answer": "Guns N' Roses",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Sweet Child o' Mine' — Guns N' Roses hit #1 in 1988."
+      },
+      {
+        "id": "hit80-194",
+        "front": "Don't Worry, Be Happy",
+        "answer": "Bobby McFerrin",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Don't Worry, Be Happy' — Bobby McFerrin hit #1 in 1988."
+      },
+      {
+        "id": "hit80-195",
+        "front": "Love Bites",
+        "answer": "Def Leppard",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Love Bites' — Def Leppard hit #1 in 1988."
+      },
+      {
+        "id": "hit80-196",
+        "front": "Red Red Wine",
+        "answer": "UB40",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Red Red Wine' — UB40 hit #1 in 1988."
+      },
+      {
+        "id": "hit80-197",
+        "front": "A Groovy Kind of Love",
+        "answer": "Phil Collins",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'A Groovy Kind of Love' — Phil Collins hit #1 in 1988."
+      },
+      {
+        "id": "hit80-198",
+        "front": "Kokomo",
+        "answer": "The Beach Boys",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Kokomo' — The Beach Boys hit #1 in 1988."
+      },
+      {
+        "id": "hit80-199",
+        "front": "Wild, Wild West",
+        "answer": "The Escape Club",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Wild, Wild West' — The Escape Club hit #1 in 1988."
+      },
+      {
+        "id": "hit80-200",
+        "front": "Bad Medicine",
+        "answer": "Bon Jovi",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Bad Medicine' — Bon Jovi hit #1 in 1988."
+      },
+      {
+        "id": "hit80-201",
+        "front": "Baby, I Love Your Way / Freebird Medley (Free Baby)",
+        "answer": "Will to Power",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Baby, I Love Your Way / Freebird Medley (Free Baby)' — Will to Power hit #1 in 1988."
+      },
+      {
+        "id": "hit80-202",
+        "front": "Look Away",
+        "answer": "Chicago",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Look Away' — Chicago hit #1 in 1988."
+      },
+      {
+        "id": "hit80-203",
+        "front": "Every Rose Has Its Thorn",
+        "answer": "Poison",
+        "date": "1988",
+        "meta": "Music",
+        "detail": "'Every Rose Has Its Thorn' — Poison hit #1 in 1988."
+      },
+      {
+        "id": "hit80-204",
+        "front": "My Prerogative",
+        "answer": "Bobby Brown",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'My Prerogative' — Bobby Brown hit #1 in 1989."
+      },
+      {
+        "id": "hit80-205",
+        "front": "Two Hearts",
+        "answer": "Phil Collins",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Two Hearts' — Phil Collins hit #1 in 1989."
+      },
+      {
+        "id": "hit80-206",
+        "front": "When I'm with You",
+        "answer": "Sheriff",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'When I'm with You' — Sheriff hit #1 in 1989."
+      },
+      {
+        "id": "hit80-207",
+        "front": "Straight Up",
+        "answer": "Paula Abdul",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Straight Up' — Paula Abdul hit #1 in 1989."
+      },
+      {
+        "id": "hit80-208",
+        "front": "Lost in Your Eyes",
+        "answer": "Debbie Gibson",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Lost in Your Eyes' — Debbie Gibson hit #1 in 1989."
+      },
+      {
+        "id": "hit80-209",
+        "front": "The Living Years",
+        "answer": "Mike + The Mechanics",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'The Living Years' — Mike + The Mechanics hit #1 in 1989."
+      },
+      {
+        "id": "hit80-210",
+        "front": "Eternal Flame",
+        "answer": "The Bangles",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Eternal Flame' — The Bangles hit #1 in 1989."
+      },
+      {
+        "id": "hit80-211",
+        "front": "The Look",
+        "answer": "Roxette",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'The Look' — Roxette hit #1 in 1989."
+      },
+      {
+        "id": "hit80-212",
+        "front": "She Drives Me Crazy",
+        "answer": "Fine Young Cannibals",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'She Drives Me Crazy' — Fine Young Cannibals hit #1 in 1989."
+      },
+      {
+        "id": "hit80-213",
+        "front": "Like a Prayer",
+        "answer": "Madonna",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Like a Prayer' — Madonna hit #1 in 1989."
+      },
+      {
+        "id": "hit80-214",
+        "front": "I'll Be There for You",
+        "answer": "Bon Jovi",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'I'll Be There for You' — Bon Jovi hit #1 in 1989."
+      },
+      {
+        "id": "hit80-215",
+        "front": "Forever Your Girl",
+        "answer": "Paula Abdul",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Forever Your Girl' — Paula Abdul hit #1 in 1989."
+      },
+      {
+        "id": "hit80-216",
+        "front": "Rock On",
+        "answer": "Michael Damian",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Rock On' — Michael Damian hit #1 in 1989."
+      },
+      {
+        "id": "hit80-217",
+        "front": "Wind Beneath My Wings",
+        "answer": "Bette Midler",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Wind Beneath My Wings' — Bette Midler hit #1 in 1989."
+      },
+      {
+        "id": "hit80-218",
+        "front": "I'll Be Loving You (Forever)",
+        "answer": "New Kids on the Block",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'I'll Be Loving You (Forever)' — New Kids on the Block hit #1 in 1989."
+      },
+      {
+        "id": "hit80-219",
+        "front": "Satisfied",
+        "answer": "Richard Marx",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Satisfied' — Richard Marx hit #1 in 1989."
+      },
+      {
+        "id": "hit80-220",
+        "front": "Baby Don't Forget My Number",
+        "answer": "Milli Vanilli",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Baby Don't Forget My Number' — Milli Vanilli hit #1 in 1989."
+      },
+      {
+        "id": "hit80-221",
+        "front": "Good Thing",
+        "answer": "Fine Young Cannibals",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Good Thing' — Fine Young Cannibals hit #1 in 1989."
+      },
+      {
+        "id": "hit80-222",
+        "front": "If You Don't Know Me by Now",
+        "answer": "Simply Red",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'If You Don't Know Me by Now' — Simply Red hit #1 in 1989."
+      },
+      {
+        "id": "hit80-223",
+        "front": "Toy Soldiers",
+        "answer": "Martika",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Toy Soldiers' — Martika hit #1 in 1989."
+      },
+      {
+        "id": "hit80-224",
+        "front": "Batdance",
+        "answer": "Prince",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Batdance' — Prince hit #1 in 1989."
+      },
+      {
+        "id": "hit80-225",
+        "front": "Right Here Waiting",
+        "answer": "Richard Marx",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Right Here Waiting' — Richard Marx hit #1 in 1989."
+      },
+      {
+        "id": "hit80-226",
+        "front": "Cold Hearted",
+        "answer": "Paula Abdul",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Cold Hearted' — Paula Abdul hit #1 in 1989."
+      },
+      {
+        "id": "hit80-227",
+        "front": "Hangin' Tough",
+        "answer": "New Kids on the Block",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Hangin' Tough' — New Kids on the Block hit #1 in 1989."
+      },
+      {
+        "id": "hit80-228",
+        "front": "Don't Wanna Lose You",
+        "answer": "Gloria Estefan",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Don't Wanna Lose You' — Gloria Estefan hit #1 in 1989."
+      },
+      {
+        "id": "hit80-229",
+        "front": "Girl I'm Gonna Miss You",
+        "answer": "Milli Vanilli",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Girl I'm Gonna Miss You' — Milli Vanilli hit #1 in 1989."
+      },
+      {
+        "id": "hit80-230",
+        "front": "Miss You Much",
+        "answer": "Janet Jackson",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Miss You Much' — Janet Jackson hit #1 in 1989."
+      },
+      {
+        "id": "hit80-231",
+        "front": "Listen to Your Heart",
+        "answer": "Roxette",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Listen to Your Heart' — Roxette hit #1 in 1989."
+      },
+      {
+        "id": "hit80-232",
+        "front": "When I See You Smile",
+        "answer": "Bad English",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'When I See You Smile' — Bad English hit #1 in 1989."
+      },
+      {
+        "id": "hit80-233",
+        "front": "Blame It on the Rain",
+        "answer": "Milli Vanilli",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Blame It on the Rain' — Milli Vanilli hit #1 in 1989."
+      },
+      {
+        "id": "hit80-234",
+        "front": "We Didn't Start the Fire",
+        "answer": "Billy Joel",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'We Didn't Start the Fire' — Billy Joel hit #1 in 1989."
+      },
+      {
+        "id": "hit80-235",
+        "front": "Another Day in Paradise",
+        "answer": "Phil Collins",
+        "date": "1989",
+        "meta": "Music",
+        "detail": "'Another Day in Paradise' — Phil Collins hit #1 in 1989."
+      }
+    ]
+  },
+  {
+    "id": "composers",
+    "name": "Great Composers",
+    "subtitle": "Composer → famous works",
+    "category": 4,
+    "entries": [
+      {
+        "id": "composer-1",
+        "front": "Antonio Vivaldi",
+        "answer": "The Four Seasons, Gloria, L'estro armonico",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Antonio Vivaldi is known for The Four Seasons, Gloria, L'estro armonico."
+      },
+      {
+        "id": "composer-2",
+        "front": "George Frideric Handel",
+        "answer": "Messiah, Water Music, Music for the Royal Fireworks",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "George Frideric Handel is known for Messiah, Water Music, Music for the Royal Fireworks."
+      },
+      {
+        "id": "composer-3",
+        "front": "Johann Sebastian Bach",
+        "answer": "Brandenburg Concertos, Goldberg Variations, The Well-Tempered Clavier",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Johann Sebastian Bach is known for Brandenburg Concertos, Goldberg Variations, The Well-Tempered Clavier."
+      },
+      {
+        "id": "composer-4",
+        "front": "Joseph Haydn",
+        "answer": "Symphony No. 94 'Surprise', The Creation, Trumpet Concerto",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Joseph Haydn is known for Symphony No. 94 'Surprise', The Creation, Trumpet Concerto."
+      },
+      {
+        "id": "composer-5",
+        "front": "Wolfgang Amadeus Mozart",
+        "answer": "The Marriage of Figaro, Don Giovanni, The Magic Flute",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Wolfgang Amadeus Mozart is known for The Marriage of Figaro, Don Giovanni, The Magic Flute."
+      },
+      {
+        "id": "composer-6",
+        "front": "Ludwig van Beethoven",
+        "answer": "Symphony No. 5, Symphony No. 9, Moonlight Sonata",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Ludwig van Beethoven is known for Symphony No. 5, Symphony No. 9, Moonlight Sonata."
+      },
+      {
+        "id": "composer-7",
+        "front": "Gioachino Rossini",
+        "answer": "The Barber of Seville, William Tell, La Cenerentola",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Gioachino Rossini is known for The Barber of Seville, William Tell, La Cenerentola."
+      },
+      {
+        "id": "composer-8",
+        "front": "Franz Schubert",
+        "answer": "Unfinished Symphony, Trout Quintet, Erlkönig",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Franz Schubert is known for Unfinished Symphony, Trout Quintet, Erlkönig."
+      },
+      {
+        "id": "composer-9",
+        "front": "Felix Mendelssohn",
+        "answer": "A Midsummer Night's Dream, The Hebrides, Violin Concerto",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Felix Mendelssohn is known for A Midsummer Night's Dream, The Hebrides, Violin Concerto."
+      },
+      {
+        "id": "composer-10",
+        "front": "Frédéric Chopin",
+        "answer": "Nocturnes, Funeral March, Heroic Polonaise",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Frédéric Chopin is known for Nocturnes, Funeral March, Heroic Polonaise."
+      },
+      {
+        "id": "composer-11",
+        "front": "Robert Schumann",
+        "answer": "Carnaval, Scenes from Childhood, Piano Concerto in A minor",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Robert Schumann is known for Carnaval, Scenes from Childhood, Piano Concerto in A minor."
+      },
+      {
+        "id": "composer-12",
+        "front": "Franz Liszt",
+        "answer": "Hungarian Rhapsody No. 2, Liebestraum No. 3, Les préludes",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Franz Liszt is known for Hungarian Rhapsody No. 2, Liebestraum No. 3, Les préludes."
+      },
+      {
+        "id": "composer-13",
+        "front": "Richard Wagner",
+        "answer": "The Ring Cycle, Tristan und Isolde, Lohengrin",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Richard Wagner is known for The Ring Cycle, Tristan und Isolde, Lohengrin."
+      },
+      {
+        "id": "composer-14",
+        "front": "Giuseppe Verdi",
+        "answer": "Rigoletto, La traviata, Aida",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Giuseppe Verdi is known for Rigoletto, La traviata, Aida."
+      },
+      {
+        "id": "composer-15",
+        "front": "Johannes Brahms",
+        "answer": "A German Requiem, Hungarian Dances, Brahms's Lullaby",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Johannes Brahms is known for A German Requiem, Hungarian Dances, Brahms's Lullaby."
+      },
+      {
+        "id": "composer-16",
+        "front": "Camille Saint-Saëns",
+        "answer": "The Carnival of the Animals, Danse macabre, Samson and Delilah",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Camille Saint-Saëns is known for The Carnival of the Animals, Danse macabre, Samson and Delilah."
+      },
+      {
+        "id": "composer-17",
+        "front": "Georges Bizet",
+        "answer": "Carmen, L'Arlésienne, The Pearl Fishers",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Georges Bizet is known for Carmen, L'Arlésienne, The Pearl Fishers."
+      },
+      {
+        "id": "composer-18",
+        "front": "Modest Mussorgsky",
+        "answer": "Pictures at an Exhibition, Night on Bald Mountain, Boris Godunov",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Modest Mussorgsky is known for Pictures at an Exhibition, Night on Bald Mountain, Boris Godunov."
+      },
+      {
+        "id": "composer-19",
+        "front": "Pyotr Ilyich Tchaikovsky",
+        "answer": "Swan Lake, The Nutcracker, 1812 Overture",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Pyotr Ilyich Tchaikovsky is known for Swan Lake, The Nutcracker, 1812 Overture."
+      },
+      {
+        "id": "composer-20",
+        "front": "Antonín Dvořák",
+        "answer": "Symphony No. 9 'New World', Slavonic Dances, Cello Concerto",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Antonín Dvořák is known for Symphony No. 9 'New World', Slavonic Dances, Cello Concerto."
+      },
+      {
+        "id": "composer-21",
+        "front": "Edvard Grieg",
+        "answer": "Peer Gynt, Piano Concerto in A minor, Lyric Pieces",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Edvard Grieg is known for Peer Gynt, Piano Concerto in A minor, Lyric Pieces."
+      },
+      {
+        "id": "composer-22",
+        "front": "Nikolai Rimsky-Korsakov",
+        "answer": "Scheherazade, Capriccio espagnol, Russian Easter Festival Overture",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Nikolai Rimsky-Korsakov is known for Scheherazade, Capriccio espagnol, Russian Easter Festival Overture."
+      },
+      {
+        "id": "composer-23",
+        "front": "Edward Elgar",
+        "answer": "Enigma Variations, Pomp and Circumstance Marches, Cello Concerto",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Edward Elgar is known for Enigma Variations, Pomp and Circumstance Marches, Cello Concerto."
+      },
+      {
+        "id": "composer-24",
+        "front": "Giacomo Puccini",
+        "answer": "La bohème, Tosca, Madama Butterfly",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Giacomo Puccini is known for La bohème, Tosca, Madama Butterfly."
+      },
+      {
+        "id": "composer-25",
+        "front": "Gustav Mahler",
+        "answer": "Symphony No. 1 'Titan', Symphony No. 2 'Resurrection', Symphony No. 5",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Gustav Mahler is known for Symphony No. 1 'Titan', Symphony No. 2 'Resurrection', Symphony No. 5."
+      },
+      {
+        "id": "composer-26",
+        "front": "Claude Debussy",
+        "answer": "Clair de lune, Prelude to the Afternoon of a Faun, La mer",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Claude Debussy is known for Clair de lune, Prelude to the Afternoon of a Faun, La mer."
+      },
+      {
+        "id": "composer-27",
+        "front": "Jean Sibelius",
+        "answer": "Finlandia, Karelia Suite, Violin Concerto",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Jean Sibelius is known for Finlandia, Karelia Suite, Violin Concerto."
+      },
+      {
+        "id": "composer-28",
+        "front": "Sergei Rachmaninoff",
+        "answer": "Piano Concerto No. 2, Rhapsody on a Theme of Paganini, Prelude in C-sharp minor",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Sergei Rachmaninoff is known for Piano Concerto No. 2, Rhapsody on a Theme of Paganini, Prelude in C-sharp minor."
+      },
+      {
+        "id": "composer-29",
+        "front": "Gustav Holst",
+        "answer": "The Planets, St Paul's Suite, The Hymn of Jesus",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Gustav Holst is known for The Planets, St Paul's Suite, The Hymn of Jesus."
+      },
+      {
+        "id": "composer-30",
+        "front": "Maurice Ravel",
+        "answer": "Boléro, Daphnis et Chloé, Pavane for a Dead Princess",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Maurice Ravel is known for Boléro, Daphnis et Chloé, Pavane for a Dead Princess."
+      },
+      {
+        "id": "composer-31",
+        "front": "Béla Bartók",
+        "answer": "Concerto for Orchestra, Music for Strings, Percussion and Celesta, Bluebeard's Castle",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Béla Bartók is known for Concerto for Orchestra, Music for Strings, Percussion and Celesta, Bluebeard's Castle."
+      },
+      {
+        "id": "composer-32",
+        "front": "Igor Stravinsky",
+        "answer": "The Rite of Spring, The Firebird, Petrushka",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Igor Stravinsky is known for The Rite of Spring, The Firebird, Petrushka."
+      },
+      {
+        "id": "composer-33",
+        "front": "Sergei Prokofiev",
+        "answer": "Peter and the Wolf, Romeo and Juliet, Lieutenant Kijé",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Sergei Prokofiev is known for Peter and the Wolf, Romeo and Juliet, Lieutenant Kijé."
+      },
+      {
+        "id": "composer-34",
+        "front": "George Gershwin",
+        "answer": "Rhapsody in Blue, An American in Paris, Porgy and Bess",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "George Gershwin is known for Rhapsody in Blue, An American in Paris, Porgy and Bess."
+      },
+      {
+        "id": "composer-35",
+        "front": "Aaron Copland",
+        "answer": "Appalachian Spring, Rodeo, Fanfare for the Common Man",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Aaron Copland is known for Appalachian Spring, Rodeo, Fanfare for the Common Man."
+      },
+      {
+        "id": "composer-36",
+        "front": "Dmitri Shostakovich",
+        "answer": "Symphony No. 5, Symphony No. 7 'Leningrad', String Quartet No. 8",
+        "date": "Composer",
+        "meta": "Music",
+        "detail": "Dmitri Shostakovich is known for Symphony No. 5, Symphony No. 7 'Leningrad', String Quartet No. 8."
+      }
+    ]
+  },
+  {
+    "id": "grammy",
+    "name": "Grammy Album of the Year",
+    "subtitle": "Ceremony year → Album of the Year winner",
+    "category": 6,
+    "entries": [
+      {
+        "id": "grammy-1",
+        "front": "1959",
+        "answer": "The Music from Peter Gunn — Henry Mancini",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "The Music from Peter Gunn by Henry Mancini won Album of the Year in 1959."
+      },
+      {
+        "id": "grammy-2",
+        "front": "1960",
+        "answer": "Come Dance with Me! — Frank Sinatra",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Come Dance with Me! by Frank Sinatra won Album of the Year in 1960."
+      },
+      {
+        "id": "grammy-3",
+        "front": "1961",
+        "answer": "The Button-Down Mind of Bob Newhart — Bob Newhart",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "The Button-Down Mind of Bob Newhart by Bob Newhart won Album of the Year in 1961."
+      },
+      {
+        "id": "grammy-4",
+        "front": "1962",
+        "answer": "Judy at Carnegie Hall — Judy Garland",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Judy at Carnegie Hall by Judy Garland won Album of the Year in 1962."
+      },
+      {
+        "id": "grammy-5",
+        "front": "1963",
+        "answer": "The First Family — Vaughn Meader",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "The First Family by Vaughn Meader won Album of the Year in 1963."
+      },
+      {
+        "id": "grammy-6",
+        "front": "1964",
+        "answer": "The Barbra Streisand Album — Barbra Streisand",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "The Barbra Streisand Album by Barbra Streisand won Album of the Year in 1964."
+      },
+      {
+        "id": "grammy-7",
+        "front": "1965",
+        "answer": "Getz/Gilberto — Stan Getz & João Gilberto",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Getz/Gilberto by Stan Getz & João Gilberto won Album of the Year in 1965."
+      },
+      {
+        "id": "grammy-8",
+        "front": "1966",
+        "answer": "September of My Years — Frank Sinatra",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "September of My Years by Frank Sinatra won Album of the Year in 1966."
+      },
+      {
+        "id": "grammy-9",
+        "front": "1967",
+        "answer": "A Man and His Music — Frank Sinatra",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "A Man and His Music by Frank Sinatra won Album of the Year in 1967."
+      },
+      {
+        "id": "grammy-10",
+        "front": "1968",
+        "answer": "Sgt. Pepper's Lonely Hearts Club Band — The Beatles",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Sgt. Pepper's Lonely Hearts Club Band by The Beatles won Album of the Year in 1968."
+      },
+      {
+        "id": "grammy-11",
+        "front": "1969",
+        "answer": "By the Time I Get to Phoenix — Glen Campbell",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "By the Time I Get to Phoenix by Glen Campbell won Album of the Year in 1969."
+      },
+      {
+        "id": "grammy-12",
+        "front": "1970",
+        "answer": "Blood, Sweat & Tears — Blood, Sweat & Tears",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Blood, Sweat & Tears by Blood, Sweat & Tears won Album of the Year in 1970."
+      },
+      {
+        "id": "grammy-13",
+        "front": "1971",
+        "answer": "Bridge over Troubled Water — Simon & Garfunkel",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Bridge over Troubled Water by Simon & Garfunkel won Album of the Year in 1971."
+      },
+      {
+        "id": "grammy-14",
+        "front": "1972",
+        "answer": "Tapestry — Carole King",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Tapestry by Carole King won Album of the Year in 1972."
+      },
+      {
+        "id": "grammy-15",
+        "front": "1973",
+        "answer": "The Concert for Bangladesh — George Harrison & Friends",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "The Concert for Bangladesh by George Harrison & Friends won Album of the Year in 1973."
+      },
+      {
+        "id": "grammy-16",
+        "front": "1974",
+        "answer": "Innervisions — Stevie Wonder",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Innervisions by Stevie Wonder won Album of the Year in 1974."
+      },
+      {
+        "id": "grammy-17",
+        "front": "1975",
+        "answer": "Fulfillingness' First Finale — Stevie Wonder",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Fulfillingness' First Finale by Stevie Wonder won Album of the Year in 1975."
+      },
+      {
+        "id": "grammy-18",
+        "front": "1976",
+        "answer": "Still Crazy After All These Years — Paul Simon",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Still Crazy After All These Years by Paul Simon won Album of the Year in 1976."
+      },
+      {
+        "id": "grammy-19",
+        "front": "1977",
+        "answer": "Songs in the Key of Life — Stevie Wonder",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Songs in the Key of Life by Stevie Wonder won Album of the Year in 1977."
+      },
+      {
+        "id": "grammy-20",
+        "front": "1978",
+        "answer": "Rumours — Fleetwood Mac",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Rumours by Fleetwood Mac won Album of the Year in 1978."
+      },
+      {
+        "id": "grammy-21",
+        "front": "1979",
+        "answer": "Saturday Night Fever – Soundtrack — Various Artists",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Saturday Night Fever – Soundtrack by Various Artists won Album of the Year in 1979."
+      },
+      {
+        "id": "grammy-22",
+        "front": "1980",
+        "answer": "52nd Street — Billy Joel",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "52nd Street by Billy Joel won Album of the Year in 1980."
+      },
+      {
+        "id": "grammy-23",
+        "front": "1981",
+        "answer": "Christopher Cross — Christopher Cross",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Christopher Cross by Christopher Cross won Album of the Year in 1981."
+      },
+      {
+        "id": "grammy-24",
+        "front": "1982",
+        "answer": "Double Fantasy — John Lennon & Yoko Ono",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Double Fantasy by John Lennon & Yoko Ono won Album of the Year in 1982."
+      },
+      {
+        "id": "grammy-25",
+        "front": "1983",
+        "answer": "Toto IV — Toto",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Toto IV by Toto won Album of the Year in 1983."
+      },
+      {
+        "id": "grammy-26",
+        "front": "1984",
+        "answer": "Thriller — Michael Jackson",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Thriller by Michael Jackson won Album of the Year in 1984."
+      },
+      {
+        "id": "grammy-27",
+        "front": "1985",
+        "answer": "Can't Slow Down — Lionel Richie",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Can't Slow Down by Lionel Richie won Album of the Year in 1985."
+      },
+      {
+        "id": "grammy-28",
+        "front": "1986",
+        "answer": "No Jacket Required — Phil Collins",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "No Jacket Required by Phil Collins won Album of the Year in 1986."
+      },
+      {
+        "id": "grammy-29",
+        "front": "1987",
+        "answer": "Graceland — Paul Simon",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Graceland by Paul Simon won Album of the Year in 1987."
+      },
+      {
+        "id": "grammy-30",
+        "front": "1988",
+        "answer": "The Joshua Tree — U2",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "The Joshua Tree by U2 won Album of the Year in 1988."
+      },
+      {
+        "id": "grammy-31",
+        "front": "1989",
+        "answer": "Faith — George Michael",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Faith by George Michael won Album of the Year in 1989."
+      },
+      {
+        "id": "grammy-32",
+        "front": "1990",
+        "answer": "Nick of Time — Bonnie Raitt",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Nick of Time by Bonnie Raitt won Album of the Year in 1990."
+      },
+      {
+        "id": "grammy-33",
+        "front": "1991",
+        "answer": "Back on the Block — Quincy Jones",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Back on the Block by Quincy Jones won Album of the Year in 1991."
+      },
+      {
+        "id": "grammy-34",
+        "front": "1992",
+        "answer": "Unforgettable... with Love — Natalie Cole",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Unforgettable... with Love by Natalie Cole won Album of the Year in 1992."
+      },
+      {
+        "id": "grammy-35",
+        "front": "1993",
+        "answer": "Unplugged — Eric Clapton",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Unplugged by Eric Clapton won Album of the Year in 1993."
+      },
+      {
+        "id": "grammy-36",
+        "front": "1994",
+        "answer": "The Bodyguard – Original Soundtrack Album — Whitney Houston",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "The Bodyguard – Original Soundtrack Album by Whitney Houston won Album of the Year in 1994."
+      },
+      {
+        "id": "grammy-37",
+        "front": "1995",
+        "answer": "MTV Unplugged — Tony Bennett",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "MTV Unplugged by Tony Bennett won Album of the Year in 1995."
+      },
+      {
+        "id": "grammy-38",
+        "front": "1996",
+        "answer": "Jagged Little Pill — Alanis Morissette",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Jagged Little Pill by Alanis Morissette won Album of the Year in 1996."
+      },
+      {
+        "id": "grammy-39",
+        "front": "1997",
+        "answer": "Falling into You — Celine Dion",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Falling into You by Celine Dion won Album of the Year in 1997."
+      },
+      {
+        "id": "grammy-40",
+        "front": "1998",
+        "answer": "Time Out of Mind — Bob Dylan",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Time Out of Mind by Bob Dylan won Album of the Year in 1998."
+      },
+      {
+        "id": "grammy-41",
+        "front": "1999",
+        "answer": "The Miseducation of Lauryn Hill — Lauryn Hill",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "The Miseducation of Lauryn Hill by Lauryn Hill won Album of the Year in 1999."
+      },
+      {
+        "id": "grammy-42",
+        "front": "2000",
+        "answer": "Supernatural — Santana",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Supernatural by Santana won Album of the Year in 2000."
+      },
+      {
+        "id": "grammy-43",
+        "front": "2001",
+        "answer": "Two Against Nature — Steely Dan",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Two Against Nature by Steely Dan won Album of the Year in 2001."
+      },
+      {
+        "id": "grammy-44",
+        "front": "2002",
+        "answer": "O Brother, Where Art Thou? – Soundtrack — Various Artists",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "O Brother, Where Art Thou? – Soundtrack by Various Artists won Album of the Year in 2002."
+      },
+      {
+        "id": "grammy-45",
+        "front": "2003",
+        "answer": "Come Away with Me — Norah Jones",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Come Away with Me by Norah Jones won Album of the Year in 2003."
+      },
+      {
+        "id": "grammy-46",
+        "front": "2004",
+        "answer": "Speakerboxxx/The Love Below — OutKast",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Speakerboxxx/The Love Below by OutKast won Album of the Year in 2004."
+      },
+      {
+        "id": "grammy-47",
+        "front": "2005",
+        "answer": "Genius Loves Company — Ray Charles & Various Artists",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Genius Loves Company by Ray Charles & Various Artists won Album of the Year in 2005."
+      },
+      {
+        "id": "grammy-48",
+        "front": "2006",
+        "answer": "How to Dismantle an Atomic Bomb — U2",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "How to Dismantle an Atomic Bomb by U2 won Album of the Year in 2006."
+      },
+      {
+        "id": "grammy-49",
+        "front": "2007",
+        "answer": "Taking the Long Way — Dixie Chicks",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Taking the Long Way by Dixie Chicks won Album of the Year in 2007."
+      },
+      {
+        "id": "grammy-50",
+        "front": "2008",
+        "answer": "River: The Joni Letters — Herbie Hancock",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "River: The Joni Letters by Herbie Hancock won Album of the Year in 2008."
+      },
+      {
+        "id": "grammy-51",
+        "front": "2009",
+        "answer": "Raising Sand — Robert Plant & Alison Krauss",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Raising Sand by Robert Plant & Alison Krauss won Album of the Year in 2009."
+      },
+      {
+        "id": "grammy-52",
+        "front": "2010",
+        "answer": "Fearless — Taylor Swift",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Fearless by Taylor Swift won Album of the Year in 2010."
+      },
+      {
+        "id": "grammy-53",
+        "front": "2011",
+        "answer": "The Suburbs — Arcade Fire",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "The Suburbs by Arcade Fire won Album of the Year in 2011."
+      },
+      {
+        "id": "grammy-54",
+        "front": "2012",
+        "answer": "21 — Adele",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "21 by Adele won Album of the Year in 2012."
+      },
+      {
+        "id": "grammy-55",
+        "front": "2013",
+        "answer": "Babel — Mumford & Sons",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Babel by Mumford & Sons won Album of the Year in 2013."
+      },
+      {
+        "id": "grammy-56",
+        "front": "2014",
+        "answer": "Random Access Memories — Daft Punk",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Random Access Memories by Daft Punk won Album of the Year in 2014."
+      },
+      {
+        "id": "grammy-57",
+        "front": "2015",
+        "answer": "Morning Phase — Beck",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Morning Phase by Beck won Album of the Year in 2015."
+      },
+      {
+        "id": "grammy-58",
+        "front": "2016",
+        "answer": "1989 — Taylor Swift",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "1989 by Taylor Swift won Album of the Year in 2016."
+      },
+      {
+        "id": "grammy-59",
+        "front": "2017",
+        "answer": "25 — Adele",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "25 by Adele won Album of the Year in 2017."
+      },
+      {
+        "id": "grammy-60",
+        "front": "2018",
+        "answer": "24K Magic — Bruno Mars",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "24K Magic by Bruno Mars won Album of the Year in 2018."
+      },
+      {
+        "id": "grammy-61",
+        "front": "2019",
+        "answer": "Golden Hour — Kacey Musgraves",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Golden Hour by Kacey Musgraves won Album of the Year in 2019."
+      },
+      {
+        "id": "grammy-62",
+        "front": "2020",
+        "answer": "When We All Fall Asleep, Where Do We Go? — Billie Eilish",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "When We All Fall Asleep, Where Do We Go? by Billie Eilish won Album of the Year in 2020."
+      },
+      {
+        "id": "grammy-63",
+        "front": "2021",
+        "answer": "Folklore — Taylor Swift",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Folklore by Taylor Swift won Album of the Year in 2021."
+      },
+      {
+        "id": "grammy-64",
+        "front": "2022",
+        "answer": "We Are — Jon Batiste",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "We Are by Jon Batiste won Album of the Year in 2022."
+      },
+      {
+        "id": "grammy-65",
+        "front": "2023",
+        "answer": "Harry's House — Harry Styles",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Harry's House by Harry Styles won Album of the Year in 2023."
+      },
+      {
+        "id": "grammy-66",
+        "front": "2024",
+        "answer": "Midnights — Taylor Swift",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Midnights by Taylor Swift won Album of the Year in 2024."
+      },
+      {
+        "id": "grammy-67",
+        "front": "2025",
+        "answer": "Cowboy Carter — Beyoncé",
+        "date": "Album of the Year",
+        "meta": "Music",
+        "detail": "Cowboy Carter by Beyoncé won Album of the Year in 2025."
       }
     ]
   },

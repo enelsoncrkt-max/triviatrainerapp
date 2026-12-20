@@ -567,8 +567,15 @@ function canonCourses() {
     operas: 'The great operas and who composed them.',
     mythology: 'Gods and heroes from Greek and Norse stories.',
     religions: 'Founders, holy books, and holidays of the major religions.',
+    'state-capitals': 'Every state and its capital, coast to coast.',
+    'word-origins': 'Where everyday words really come from.',
+    'hits-60s': 'Every Billboard #1 of the sixties, song to singer.',
+    'hits-70s': 'Every Billboard #1 of the seventies, song to singer.',
+    'hits-80s': 'Every Billboard #1 of the eighties, song to singer.',
+    composers: 'The great composers and the works you know them by.',
+    grammy: 'Every Album of the Year winner, year by year.',
   };
-  const courseIcons = { presidents: 'book', capitals: 'globe', shakespeare: 'literature', elements: 'flask', flags: 'globe', oscars: 'arts', novels: 'literature', operas: 'arts', mythology: 'history', religions: 'book' };
+  const courseIcons = { presidents: 'book', capitals: 'globe', shakespeare: 'literature', elements: 'flask', flags: 'globe', oscars: 'arts', novels: 'literature', operas: 'arts', mythology: 'history', religions: 'book', 'state-capitals': 'globe', 'word-origins': 'literature', 'hits-60s': 'spark', 'hits-70s': 'spark', 'hits-80s': 'spark', composers: 'arts', grammy: 'spark' };
   const cards = CANON_COURSES.map((course) => {
     const mastered = new Set(store.canonMastery[course.id] || []);
     const progress = Math.round(mastered.size / course.entries.length * 100);
