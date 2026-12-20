@@ -442,6 +442,7 @@ function home() {
   show(`<header class="home-top"><div class="brand-title"><img class="home-badge" src="assets/sampson-badge.png" alt="Sampson, the Trivia Trainer badge"><span class="brand-title-text">Trivia <span>Trainer</span></span></div>
       <div class="home-tools"><div class="streak-chip"><span class="flame">♨</span>${store.streak.count ? `${store.streak.count}-day streak` : 'Start a streak'}</div>
       <label class="level-chip"><span>Level:</span><select id="levelSelect" aria-label="Difficulty">${LEVELS.map((level, i) => `<option value="${i}" ${store.level === i ? 'selected' : ''}>${level}</option>`).join('')}</select><span>▾</span></label></div>
+      <p class="home-headline">Know everything about everything. Train like the <b>champions</b> train.</p>
       <p class="home-tagline">Train like the <b>best players</b> train.</p>
       <div class="bank-picker"><div class="level-chips bank-chips"><button class="level-chip-option ${store.banks.length === BANK_RANGES.length ? 'selected' : ''}" id="bankAll">All</button>${bankChips}</div><p class="bank-note">Pick a bank and master it — or add banks together.</p></div>
     </header>

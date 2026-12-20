@@ -38,6 +38,8 @@ button { color:inherit; -webkit-tap-highlight-color:transparent; }
 .level-chip { padding-right:9px; background:var(--orange); border-color:var(--orange); }
 .level-chip select { width:auto; max-width:98px; border:0; appearance:none; outline:none; background:transparent; color:#172541; font-size:13px; font-weight:800; cursor:pointer; }
 .level-chip span { margin-left:-3px; }
+.home-headline { grid-column:1/-1; margin:2px 0 0; font-size:20px; font-weight:800; letter-spacing:-.3px; line-height:1.25; color:var(--ink); }
+.home-headline b { color:var(--orange); }
 .home-tagline { grid-column:1/-1; margin:0; color:var(--muted); font-size:16px; }
 .bank-picker { grid-column:1/-1; }
 .bank-chips { gap:6px; }
