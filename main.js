@@ -599,12 +599,12 @@ function canonDetail(id) {
   const courseSubtitle = id === 'presidents' ? "most players stall around the forgettable middle. You won't." : id === 'flags' ? 'Look at the flag and name its country.' : course.subtitle;
   const line = course.entries.map((item, i) => {
     const status = mastered.has(item.id) ? `<span class="line-badge mastered">${icon('check', 14)}</span>` : i === current ? '<span class="line-badge studying">STUDYING</span>' : i === current + 1 ? '<span class="line-badge upcoming">UP NEXT</span>' : '';
-    const lineName = id === 'flags' ? `Flag card ${String(i + 1).padStart(2, '0')}` : item.answer;
+    const lineName = id === 'flags' ? `Flag card ${String(i + 1).padStart(2, '0')}` : item.front;
     return `<div class="canon-line ${i === current ? 'current' : ''} ${i > current + 2 ? 'further' : ''}"><span class="line-number">${String(i + 1).padStart(2, '0')}</span><span class="line-name">${escapeHTML(lineName)}</span><span class="line-date">${escapeHTML(item.date)}</span>${status}</div>`;
   }).join('');
   const studyPreview = id === 'flags'
     ? `${canonFlagMarkup(entry.answer, 'canon-flag-preview')}<div class="study-meta">National flag · Country hidden until the card opens</div><p>Study the image, then reveal the country on the card.</p>`
-    : `<h2>${escapeHTML(entry.answer)}</h2><div class="study-meta">${escapeHTML(entry.date)}${entry.meta ? ` · ${escapeHTML(entry.meta)}` : ''}</div><p>${escapeHTML(entry.detail)}</p>`;
+    : `<h2>${escapeHTML(entry.front)}</h2><div class="study-meta">${escapeHTML(entry.date)}${entry.meta ? ` · ${escapeHTML(entry.meta)}` : ''} · Answer hidden until the card opens</div><p>Study the prompt, then open the card to reveal the answer.</p>`;
   show(`${screenHeader(courseTitle, courseSubtitle, 'canon')}
     <section class="canon-overview"><div class="progress-ring" style="--progress:${progress}%"><div><b>${mastered.size}/${course.entries.length}</b><span>mastered</span></div></div><div class="canon-message"><h2>${remaining ? `${remaining} to learn.` : 'List mastered.'}</h2><p>${remaining ? 'Keep moving through the line. Short reviews add up.' : 'Every card in this course is locked in.'}</p></div></section>
     <section class="study-preview"><div class="study-kicker">NOW STUDYING · NO. ${String(current + 1).padStart(2, '0')}</div>${studyPreview}</section>
