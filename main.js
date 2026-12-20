@@ -1,13 +1,60 @@
-import { BANK, CATS, LEVELS, TRIGGERS, CANON_COURSES, BUZZER_CLUES } from './questions.js';
+import { BANK as CORE_BANK, CATS, LEVELS, TRIGGERS, CANON_COURSES, BUZZER_CLUES } from './questions.js';
+import { FUN_FACT_QUESTIONS } from './fun-facts.js';
+import { loadMapData } from './world-data.js';
+import './world-outlines.js';
+import './us-outlines.js';
+import { mountWorldGlobe } from './world-globe.js';
 
 const BANK_RANGES = [[0, 257], [258, 521], [522, 785], [786, 1049], [1050, 1313], [1314, 1576]];
+const APP_CATS = [...CATS, 'Fun Facts'];
+const BANK = [...CORE_BANK, ...FUN_FACT_QUESTIONS.map((question, index) => ({ ...question, id: CORE_BANK.length + index, c: CATS.length, f: 'Q' }))];
 
 const app = document.getElementById('app');
 const todayKey = () => { const now = new Date(); return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`; };
 const escapeHTML = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+const normalizeFlagName = (value = '') => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+let countryFlagCodes = null;
+let countryFlagCodesPromise = null;
+function ensureCountryFlagCodes() {
+  if (countryFlagCodes) return Promise.resolve(countryFlagCodes);
+  if (!countryFlagCodesPromise) {
+    countryFlagCodesPromise = loadMapData('world').then((places) => {
+      const codes = new Map(places.map((place) => [normalizeFlagName(place.name), String(place.cca2).toLowerCase()]));
+      for (const [code, outline] of Object.entries(window.WORLD_OUTLINES || {})) {
+        if (outline?.name && !codes.has(normalizeFlagName(outline.name))) codes.set(normalizeFlagName(outline.name), code.toLowerCase());
+      }
+      codes.set(normalizeFlagName('Turkey'), 'tr');
+      countryFlagCodes = codes;
+      return codes;
+    }).catch(() => {
+      countryFlagCodes = new Map(Object.entries(window.WORLD_OUTLINES || {}).filter(([, outline]) => outline?.name).map(([code, outline]) => [normalizeFlagName(outline.name), code.toLowerCase()]));
+      countryFlagCodes.set(normalizeFlagName('Turkey'), 'tr');
+      return countryFlagCodes;
+    });
+  }
+  return countryFlagCodesPromise;
+}
+function countryFlagURL(name, width = 320) {
+  const code = countryFlagCodes?.get(normalizeFlagName(name));
+  return code ? `assets/flags/w${width}/${code}.png` : '';
+}
+function canonFlagMarkup(name, extraClass = '') {
+  const src = countryFlagURL(name);
+  return `<span class="canon-flag-art ${extraClass}"><img class="canon-flag-image" ${src ? `src="${escapeHTML(src)}"` : 'hidden'} alt="National flag to identify"><span class="canon-flag-fallback" ${src ? 'hidden' : ''}>Flag image unavailable</span></span>`;
+}
+function bindCanonFlagImages(root = app) {
+  root.querySelectorAll('.canon-flag-image').forEach((image) => {
+    image.onerror = () => {
+      image.hidden = true;
+      const fallback = image.parentElement?.querySelector('.canon-flag-fallback');
+      if (fallback) fallback.hidden = false;
+    };
+  });
+}
+
 let store = {};
 try { store = JSON.parse(localStorage.getItem('tt-save') || '{}'); } catch { store = {}; }
-store.stats = CATS.map((_, i) => store.stats?.[i] || { r: 0, n: 0 });
+store.stats = APP_CATS.map((_, i) => store.stats?.[i] || { r: 0, n: 0 });
 store.misses = Array.isArray(store.misses) ? store.misses : [];
 store.customMisses = Array.isArray(store.customMisses) ? store.customMisses : [];
 store.reviewMeta = store.reviewMeta || {};
@@ -34,6 +81,8 @@ store.pavlovStats = store.pavlovStats || { bestStreak: 0, bestAverage: null };
 store.streak = store.streak || { count: 0, lastDate: '' };
 
 let timerId = 0;
+let worldGlobeInstance = null;
+let mapRound = null;
 const pendingTimeouts = new Set();
 const sfx = { ok: new Audio('assets/audio/correct.mp3'), bad: new Audio('assets/audio/wrong.mp3') };
 const MUSIC_TRACKS = {
@@ -179,6 +228,7 @@ function icon(name, size = 22) {
     alert: '<path d="M10.3 3.9 2.8 17a2 2 0 0 0 1.7 3h15a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4m0 4h.01"/>',
     copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>',
     plus: '<path d="M12 5v14M5 12h14"/>',
+    spark: '<path d="M12 2l1.6 6.4L20 10l-6.4 1.6L12 18l-1.6-6.4L4 10l6.4-1.6L12 2z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/>',
   };
   return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.book}</svg>`;
 }
@@ -192,6 +242,7 @@ function navHTML(active) {
 
 function show(content, active = 'home', musicMode = null) {
   if (musicMode) setMusicMode(musicMode);
+  if (worldGlobeInstance) { worldGlobeInstance.dispose(); worldGlobeInstance = null; }
   if (timerId) clearInterval(timerId);
   timerId = 0;
   pendingTimeouts.forEach((id) => clearTimeout(id));
@@ -260,7 +311,7 @@ function record(q, correct, source = 'Practice') {
     } else {
       const missId = customMissKey(q);
       if (!store.customMisses.some((item) => item.missId === missId)) {
-        store.customMisses.push({ missId, q: q.q, a: q.a, c: q.c, l: q.l, f: q.f, source });
+        store.customMisses.push({ missId, q: q.q, a: q.a, c: q.c, l: q.l, f: q.f, flagCountry: q.flagCountry, source });
       }
       const key = `custom:${missId}`;
       const previous = store.reviewMeta[key] || { createdAt: now, interval: 0, repeats: 0 };
@@ -304,9 +355,9 @@ function resultScreen(title, body, again, active = 'drills') {
 }
 
 function questionMarkup(q, options, time, untimed = false) {
-  const tag = q.c !== undefined ? CATS[q.c] : 'Recall practice';
+  const tag = q.c !== undefined ? APP_CATS[q.c] : 'Recall practice';
   return `<div class="question-context">${escapeHTML(tag)}${q.l !== undefined ? ` <span>· ${LEVELS[q.l]}</span>` : ''}</div>
-    <section class="question-card"><div class="question-text">${escapeHTML(q.q)}</div>${untimed ? '<div class="timer-track untimed"><span>No clock — take as long as you need</span></div>' : `<div class="timer-track"><i id="questionTimer"></i><span id="questionTime">${time.toFixed(1)}s</span></div>`}</section>
+    <section class="question-card"><div class="question-text">${escapeHTML(q.q)}${q.flagCountry ? canonFlagMarkup(q.flagCountry, 'canon-flag-question') : ''}</div>${untimed ? '<div class="timer-track untimed"><span>No clock — take as long as you need</span></div>' : `<div class="timer-track"><i id="questionTimer"></i><span id="questionTime">${time.toFixed(1)}s</span></div>`}</section>
     <div class="answer-grid">${options.map((option) => `<button class="answer-option" data-answer="${escapeHTML(option)}">${escapeHTML(option)}</button>`).join('')}</div>`;
 }
 
@@ -314,6 +365,7 @@ function ask(q, { title, time = 15, extra = '', description = '', done, source =
   const options = shuffle([q.a, ...(q.w || [])]).slice(0, 4);
   show(`${screenHeader(title || 'Practice', description || extra, 'home')}${description && extra ? `<div class="question-context session-context">${escapeHTML(extra)}</div>` : ''}${questionMarkup(q, options, time, untimed)}`, active, musicMode);
   bind({});
+  if (q.flagCountry) bindCanonFlagImages();
   const start = performance.now();
   let finished = false;
   const finish = (choice) => {
@@ -354,10 +406,10 @@ function home() {
   const firstTodo = steps.find((step) => !daily.steps[step.key]);
   const totalAttempts = store.stats.reduce((sum, row) => sum + row.n, 0);
   const completionIds = new Set(store.courseCompleted);
-  const categories = CATS.map((name, ci) => {
+  const categories = APP_CATS.map((name, ci) => {
     const qs = BANK.filter((q) => q.c === ci);
     const completed = qs.filter((q) => completionIds.has(q.id)).length;
-    const icons = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match'];
+    const icons = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'];
     return `<button class="course-row" data-go="category" data-arg="${ci}"><span class="course-row-icon">${icon(icons[ci], 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${qs.length} Qs</span></button>`;
   }).join('');
   const bankChips = BANK_RANGES.map(([start, end], i) => {
@@ -366,7 +418,7 @@ function home() {
     for (let id = start; id <= end; id++) if (completionIds.has(id)) done++;
     return `<button class="level-chip-option bank-chip ${store.banks.includes(i) ? 'selected' : ''}" data-bank="${i}">Bank ${i + 1} <small>${Math.round(done / total * 100)}%</small></button>`;
   }).join('');
-  show(`<header class="home-top"><div class="brand-title">Trivia <span>Trainer</span></div>
+  show(`<header class="home-top"><div class="brand-title"><img class="home-badge" src="assets/sampson-badge.png" alt="Sampson, the Trivia Trainer badge"><span class="brand-title-text">Trivia <span>Trainer</span></span></div>
       <div class="home-tools"><div class="streak-chip"><span class="flame">♨</span>${store.streak.count ? `${store.streak.count}-day streak` : 'Start a streak'}</div>
       <label class="level-chip"><span>Level:</span><select id="levelSelect" aria-label="Difficulty">${LEVELS.map((level, i) => `<option value="${i}" ${store.level === i ? 'selected' : ''}>${level}</option>`).join('')}</select><span>▾</span></label></div>
       <p class="home-tagline">Train like the <b>best players</b> train.</p>
@@ -409,10 +461,10 @@ function home() {
 
 function allCourses() {
   const completionIds = new Set(store.courseCompleted);
-  const rows = CATS.map((name, ci) => {
+  const rows = APP_CATS.map((name, ci) => {
     const questions = BANK.filter((q) => q.c === ci);
     const completed = questions.filter((q) => completionIds.has(q.id)).length;
-    const glyph = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match'][ci];
+    const glyph = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'][ci];
     return `<button class="course-row" data-go="category" data-arg="${ci}"><span class="course-row-icon">${icon(glyph, 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${questions.length ? completed / questions.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${questions.length} Qs</span></button>`;
   }).join('');
   show(`${screenHeader('Category courses', 'Completion tracks answered questions.')}
@@ -422,12 +474,17 @@ function allCourses() {
 
 function category(arg) {
   const ci = Number(arg);
-  if (!Number.isInteger(ci) || ci < 0 || ci >= CATS.length) return drills();
+  if (!Number.isInteger(ci) || ci < 0 || ci >= APP_CATS.length) return drills();
   const qs = BANK.filter((q) => q.c === ci);
   const levels = LEVELS.map((level, li) => `<button class="level-row" data-go="solo" data-arg="${ci},${li}"><span class="level-index">0${li + 1}</span><span><b>${level}</b><small>${(li + 1) * 200} practice points per correct answer</small></span>${icon('arrow', 19)}</button>`).join('');
   const completed = qs.filter((q) => store.courseCompleted.includes(q.id)).length;
-  show(`${screenHeader(CATS[ci], 'Category course')}
-    <section class="category-intro"><div class="category-symbol">${icon(['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match'][ci], 29)}</div><div><b>${completed}/${qs.length} completed</b><span>Course progress · completion only</span></div><div class="mini-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></div></section>
+  const mapGames = APP_CATS[ci].toLowerCase() === 'geography' ? `<section class="map-game-entries"><div class="content-eyebrow">MAP GAMES</div>
+      <button class="world-entry-card" data-go="worldMap"><span class="world-entry-orb" aria-hidden="true">◎</span><span class="world-entry-copy"><b>World Map</b><small>Find the blank country on the globe</small></span><span class="world-entry-link">Start ›</span></button>
+      <button class="world-entry-card state-entry-card" data-go="stateMap"><span class="world-entry-orb" aria-hidden="true">US</span><span class="world-entry-copy"><b>US States</b><small>Find the blank state on the globe</small></span><span class="world-entry-link">Start ›</span></button>
+    </section>` : '';
+  show(`${screenHeader(APP_CATS[ci], 'Category course')}
+    <section class="category-intro"><div class="category-symbol">${icon(['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'][ci], 29)}</div><div><b>${completed}/${qs.length} completed</b><span>Course progress · completion only</span></div><div class="mini-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></div></section>
+    ${mapGames}
     <div class="content-eyebrow">CHOOSE A LEVEL</div><div class="level-list">${levels}</div>
     <button class="button button-navy full-button" data-go="solo" data-arg="${ci},">Mixed-level practice</button>`, 'drills', 'hub');
   bind({});
@@ -476,14 +533,14 @@ function mixedRun() {
 }
 
 function runMixed(untimed = false) {
-  const questions = shuffle(CATS.flatMap((_, ci) => shuffle(bankPool((q) => q.c === ci)).slice(0, 2)));
-  const runStats = CATS.map(() => ({ r: 0, n: 0 }));
+  const questions = shuffle(APP_CATS.flatMap((_, ci) => shuffle(bankPool((q) => q.c === ci)).slice(0, 2)));
+  const runStats = APP_CATS.map(() => ({ r: 0, n: 0 }));
   let index = 0, score = 0, streak = 0, bestStreak = 0;
   const next = () => {
     if (index >= questions.length) {
-      const rowFor = (ci) => `<div><span>${escapeHTML(CATS[ci])}</span><b>${runStats[ci].r} of ${runStats[ci].n} right</b></div>`;
-      const weak = CATS.map((_, ci) => ci).filter((ci) => runStats[ci].n && runStats[ci].r / runStats[ci].n < 0.7);
-      const strong = CATS.map((_, ci) => ci).filter((ci) => runStats[ci].n && runStats[ci].r / runStats[ci].n >= 0.7);
+      const rowFor = (ci) => `<div><span>${escapeHTML(APP_CATS[ci])}</span><b>${runStats[ci].r} of ${runStats[ci].n} right</b></div>`;
+      const weak = APP_CATS.map((_, ci) => ci).filter((ci) => runStats[ci].n && runStats[ci].r / runStats[ci].n < 0.7);
+      const strong = APP_CATS.map((_, ci) => ci).filter((ci) => runStats[ci].n && runStats[ci].r / runStats[ci].n >= 0.7);
       const listBlock = (title, list, emptyText) => `<div class="scoreboard mixed-list ${title === 'Study up on' ? 'study-up' : 'you-know'}"><h3>${title}</h3>${list.length ? list.map(rowFor).join('') : `<div><span>${emptyText}</span><b></b></div>`}</div>`;
       return resultScreen('Mixed Run', `<div class="result-number">${score}</div><p>points earned · best streak ${bestStreak}</p>${listBlock('Study up on', weak, 'Nothing here — strong run.')}${listBlock('You know these', strong, 'Not yet — keep at it.')}<small>Misses from this run are saved in your Miss Deck.</small>`, () => runMixed(untimed), 'drills');
     }
@@ -504,7 +561,7 @@ function canonCourses() {
     capitals: 'Country to capital, one city at a time.',
     shakespeare: 'Characters, plays, and the details that stick.',
     elements: 'A chemistry list for building fast recall.',
-    flags: 'Colors, crosses, and stars — name the country from its flag.',
+    flags: 'Country flag images — identify each one from memory.',
     oscars: 'Every Best Picture winner, year by year.',
     novels: 'The classic books and who wrote them.',
     operas: 'The great operas and who composed them.',
@@ -527,20 +584,30 @@ function canonCourses() {
 function canonDetail(id) {
   const course = CANON_COURSES.find((item) => item.id === id);
   if (!course) return canonCourses();
+  if (id === 'flags' && !countryFlagCodes) {
+    show(`${screenHeader('Country Flags', 'Getting the flag images ready…', 'canon')}`, 'canon', 'study');
+    bind({});
+    ensureCountryFlagCodes().then(() => canonDetail(id));
+    return;
+  }
   const mastered = new Set(store.canonMastery[id] || []);
   const current = Math.min(course.entries.length - 1, Math.max(0, Number(store.canonCurrent[id] ?? course.entries.findIndex((entry) => !mastered.has(entry.id)) ?? 0)));
   const entry = course.entries[current];
   const progress = Math.round(mastered.size / course.entries.length * 100);
   const remaining = course.entries.length - mastered.size;
   const courseTitle = id === 'presidents' ? 'Two-thirds of the line is yours.' : course.name;
-  const courseSubtitle = id === 'presidents' ? "most players stall around the forgettable middle. You won't." : course.subtitle;
+  const courseSubtitle = id === 'presidents' ? "most players stall around the forgettable middle. You won't." : id === 'flags' ? 'Look at the flag and name its country.' : course.subtitle;
   const line = course.entries.map((item, i) => {
     const status = mastered.has(item.id) ? `<span class="line-badge mastered">${icon('check', 14)}</span>` : i === current ? '<span class="line-badge studying">STUDYING</span>' : i === current + 1 ? '<span class="line-badge upcoming">UP NEXT</span>' : '';
-    return `<div class="canon-line ${i === current ? 'current' : ''} ${i > current + 2 ? 'further' : ''}"><span class="line-number">${String(i + 1).padStart(2, '0')}</span><span class="line-name">${escapeHTML(item.answer)}</span><span class="line-date">${escapeHTML(item.date)}</span>${status}</div>`;
+    const lineName = id === 'flags' ? `Flag card ${String(i + 1).padStart(2, '0')}` : item.answer;
+    return `<div class="canon-line ${i === current ? 'current' : ''} ${i > current + 2 ? 'further' : ''}"><span class="line-number">${String(i + 1).padStart(2, '0')}</span><span class="line-name">${escapeHTML(lineName)}</span><span class="line-date">${escapeHTML(item.date)}</span>${status}</div>`;
   }).join('');
+  const studyPreview = id === 'flags'
+    ? `${canonFlagMarkup(entry.answer, 'canon-flag-preview')}<div class="study-meta">National flag · Country hidden until the card opens</div><p>Study the image, then reveal the country on the card.</p>`
+    : `<h2>${escapeHTML(entry.answer)}</h2><div class="study-meta">${escapeHTML(entry.date)}${entry.meta ? ` · ${escapeHTML(entry.meta)}` : ''}</div><p>${escapeHTML(entry.detail)}</p>`;
   show(`${screenHeader(courseTitle, courseSubtitle, 'canon')}
     <section class="canon-overview"><div class="progress-ring" style="--progress:${progress}%"><div><b>${mastered.size}/${course.entries.length}</b><span>mastered</span></div></div><div class="canon-message"><h2>${remaining ? `${remaining} to learn.` : 'List mastered.'}</h2><p>${remaining ? 'Keep moving through the line. Short reviews add up.' : 'Every card in this course is locked in.'}</p></div></section>
-    <section class="study-preview"><div class="study-kicker">NOW STUDYING · NO. ${String(current + 1).padStart(2, '0')}</div><h2>${escapeHTML(entry.answer)}</h2><div class="study-meta">${escapeHTML(entry.date)}${entry.meta ? ` · ${escapeHTML(entry.meta)}` : ''}</div><p>${escapeHTML(entry.detail)}</p></section>
+    <section class="study-preview"><div class="study-kicker">NOW STUDYING · NO. ${String(current + 1).padStart(2, '0')}</div>${studyPreview}</section>
     <div class="canon-actions"><button class="button button-primary" data-go="study" data-arg="${id},0,${course.entries.length}"><b>Study cards</b><small>${id === 'presidents' ? 'Flip all 47 in order' : `Flip all ${course.entries.length} in order`}</small></button><button class="button button-navy" data-go="mastery" data-arg="${id}"><b>Mastery drill</b><small>Quiz to mark mastered</small></button></div>
     <p class="quiet-note">Misses from the drill go to your Miss Deck.</p>
     <section class="line-section"><div class="line-heading"><h3>${id === 'presidents' ? `THE LINE, SO FAR — ${mastered.size} OF 47 MASTERED` : `${escapeHTML(course.name.toUpperCase())} — ${mastered.size} OF ${course.entries.length} MASTERED`} </h3><button data-go="allLine">All ${course.entries.length} ›</button></div><div class="canon-line-list">${line}</div></section>`, 'canon', 'study');
@@ -549,11 +616,18 @@ function canonDetail(id) {
     mastery: (arg) => masteryDrill(arg),
     allLine: () => document.querySelector('.canon-line-list')?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
   });
+  if (id === 'flags') bindCanonFlagImages();
 }
 
 function studySession(id, start = 0, limit = 10, isDaily = false) {
   const course = CANON_COURSES.find((item) => item.id === id);
   if (!course) return canonCourses();
+  if (id === 'flags' && !countryFlagCodes) {
+    show(`${screenHeader('Study cards', 'Getting the flag images ready…', 'canonDetail', id)}`, 'canon', 'study');
+    bind({});
+    ensureCountryFlagCodes().then(() => studySession(id, start, limit, isDaily));
+    return;
+  }
   const entries = course.entries;
   const max = Math.max(1, Math.min(Number(limit) || 10, entries.length - Number(start)));
   let step = 0, revealed = false;
@@ -564,16 +638,19 @@ function studySession(id, start = 0, limit = 10, isDaily = false) {
     }
     const index = (Number(start) + step) % entries.length;
     const entry = entries[index];
+    const studyQuestion = { q: id === 'flags' ? 'Name the country shown on this flag.' : entry.front, a: entry.answer, c: course.category, missId: `canon-study:${course.id}:${entry.id}`, source: `The Canon · ${course.name}`, ...(id === 'flags' ? { flagCountry: entry.answer } : {}) };
+    const cardFront = id === 'flags' ? canonFlagMarkup(entry.answer, 'canon-flag-card-front') : `<b>${escapeHTML(entry.front)}</b>`;
     show(`${screenHeader('Study cards', `${course.name} · ${step + 1} of ${max}`, 'canonDetail', id)}
       <div class="study-session-progress"><span>Card ${step + 1} of ${max}</span><span>${Math.round(step / max * 100)}% through</span></div><div class="wide-progress"><i style="width:${step / max * 100}%"></i></div>
-      <button class="flashcard ${revealed ? 'flipped' : ''}" id="flashcard"><span class="study-kicker">${revealed ? 'ANSWER' : 'PROMPT'}</span><b>${escapeHTML(revealed ? entry.answer : entry.front)}</b>${revealed ? `<small>${escapeHTML(entry.date)} · ${escapeHTML(entry.meta || course.name)}</small><p>${escapeHTML(entry.detail)}</p>` : `<small>Tap reveal when you have a recall.</small>`}</button>
+      <button class="flashcard ${revealed ? 'flipped' : ''}" id="flashcard"><span class="study-kicker">${revealed ? 'ANSWER' : 'PROMPT'}</span>${revealed ? `<b>${escapeHTML(entry.answer)}</b><small>${escapeHTML(entry.date)} · ${escapeHTML(entry.meta || course.name)}</small><p>${escapeHTML(entry.detail)}</p>` : `${cardFront}<small>Tap reveal when you have a recall.</small>`}</button>
       ${revealed ? `<div class="recall-actions"><button class="button button-again" data-go="studyAgain">Again<small>Add it to the Miss Deck</small></button><button class="button button-navy" data-go="studyGood">Got it<small>Next card</small></button></div>` : '<button class="button button-navy full-button" data-go="reveal">Reveal answer</button>'}
       <button class="text-button" data-go="canonDetail" data-arg="${id}">Return to course</button>`, 'canon', 'study');
     bind({
       reveal: () => { revealed = true; render(); },
-      studyAgain: () => { const q = { q: entry.front, a: entry.answer, c: course.category, missId: `canon-study:${course.id}:${entry.id}`, source: `The Canon · ${course.name}` }; record(q, false, `The Canon · ${course.name}`); step++; revealed = false; render(); },
-      studyGood: () => { const q = { q: entry.front, a: entry.answer, c: course.category, missId: `canon-study:${course.id}:${entry.id}`, source: `The Canon · ${course.name}` }; record(q, true, `The Canon · ${course.name}`); if (!store.canonStudied[id]) store.canonStudied[id] = []; if (!store.canonStudied[id].includes(entry.id)) store.canonStudied[id].push(entry.id); store.canonCurrent[id] = (index + 1) % entries.length; save(); step++; revealed = false; render(); },
+      studyAgain: () => { record(studyQuestion, false, `The Canon · ${course.name}`); step++; revealed = false; render(); },
+      studyGood: () => { record(studyQuestion, true, `The Canon · ${course.name}`); if (!store.canonStudied[id]) store.canonStudied[id] = []; if (!store.canonStudied[id].includes(entry.id)) store.canonStudied[id].push(entry.id); store.canonCurrent[id] = (index + 1) % entries.length; save(); step++; revealed = false; render(); },
     });
+    if (id === 'flags') bindCanonFlagImages();
     const card = document.getElementById('flashcard');
     if (card && !revealed) card.onclick = () => { revealed = true; render(); };
   };
@@ -583,6 +660,12 @@ function studySession(id, start = 0, limit = 10, isDaily = false) {
 function masteryDrill(id) {
   const course = CANON_COURSES.find((item) => item.id === id);
   if (!course) return canonCourses();
+  if (id === 'flags' && !countryFlagCodes) {
+    show(`${screenHeader('Mastery drill', 'Getting the flag images ready…', 'canonDetail', id)}`, 'canon', 'study');
+    bind({});
+    ensureCountryFlagCodes().then(() => masteryDrill(id));
+    return;
+  }
   let mastered = new Set(store.canonMastery[id] || []);
   let pool = shuffle(course.entries.filter((entry) => !mastered.has(entry.id))).slice(0, 6);
   if (!pool.length) return resultScreen('Mastery drill', '<div class="result-number">✓</div><p>This course is mastered.</p>', () => canonDetail(id), 'canon');
@@ -594,7 +677,7 @@ function masteryDrill(id) {
     }
     const entry = pool[index++];
     const answerChoices = [...new Set(course.entries.map((item) => item.answer).filter((answer) => answer !== entry.answer))];
-    const q = { q: entry.front, a: entry.answer, w: shuffle(answerChoices).slice(0, 3), c: course.category, missId: `canon-drill:${course.id}:${entry.id}`, source: `The Canon · ${course.name}` };
+    const q = { q: id === 'flags' ? 'Which country does this flag belong to?' : entry.front, a: entry.answer, w: shuffle(answerChoices).slice(0, 3), c: course.category, missId: `canon-drill:${course.id}:${entry.id}`, source: `The Canon · ${course.name}`, ...(id === 'flags' ? { flagCountry: entry.answer } : {}) };
     ask(q, { title: 'Mastery drill', time: 12, extra: `${course.name} · ${index} of ${pool.length}`, source: `The Canon · ${course.name}`, active: 'canon', musicMode: 'study', done: (ok) => {
       if (ok) { mastered.add(entry.id); store.canonMastery[id] = [...mastered]; store.canonCurrent[id] = course.entries.findIndex((item) => !mastered.has(item.id)); correctCount++; save(); }
       next();
@@ -605,7 +688,16 @@ function masteryDrill(id) {
 
 function misses(categoryIndex = null) {
   const allItems = allMisses();
-  const items = categoryIndex === null ? allItems : allItems.filter((entry) => entry.c === categoryIndex);
+  const items = (categoryIndex === null ? allItems : allItems.filter((entry) => entry.c === categoryIndex)).map((entry) => {
+    const isFlagCourse = entry.source?.includes('Country Flags');
+    return entry.flagCountry || !isFlagCourse ? entry : { ...entry, q: 'Which country does this flag belong to?', flagCountry: entry.a };
+  });
+  if (items.some((entry) => entry.flagCountry) && !countryFlagCodes) {
+    show(`${screenHeader('Miss Deck', 'Getting the flag images ready…')}`, 'drills', 'study');
+    bind({});
+    ensureCountryFlagCodes().then(() => misses(categoryIndex));
+    return;
+  }
   const now = Date.now();
   const todayDue = items.filter((item) => item.nextAt <= dayEnd()).length;
   const session = store.reviewSession;
@@ -637,10 +729,11 @@ function misses(categoryIndex = null) {
     <p class="mode-description">Every question you miss becomes a flashcard until you own it.</p>
     <section class="miss-count-panel"><div class="due-count"><b>${todayDue}</b><span>due today</span><i>·</i><b>${items.length}</b><span>in deck</span></div></section>
     <div class="miss-progress-row"><b>Card ${cardNumber} of ${todayDue}</b><div class="review-dots">${Array.from({ length: todayDue }, (_, i) => `<i class="${i < cardNumber ? 'filled' : ''}"></i>`).join('')}</div><span>${reviewedCount} reviewed</span></div>
-    <section class="miss-card"><div class="miss-card-meta">Missed in ${escapeHTML(item.source)} · ${sourceDate}</div><div class="miss-question">${escapeHTML(item.q)}</div><div class="miss-answer"><span>ANSWER</span><b>${escapeHTML(item.a)}</b></div></section>
+    <section class="miss-card"><div class="miss-card-meta">Missed in ${escapeHTML(item.source)} · ${sourceDate}</div><div class="miss-question">${item.flagCountry ? canonFlagMarkup(item.flagCountry, 'canon-flag-miss') : escapeHTML(item.q)}</div><div class="miss-answer"><span>ANSWER</span><b>${escapeHTML(item.a)}</b></div></section>
     <div class="rating-title">How well did you know it?</div>
     <div class="rating-actions"><button class="rating-button again" data-rate="again"><b>Again</b><small>10 min</small></button><button class="rating-button good" data-rate="good"><b>Good</b><small>1 day</small></button><button class="rating-button easy" data-rate="easy"><b>Easy</b><small>3 days</small></button></div>`, 'drills', 'study');
   bind({});
+  if (item.flagCountry) bindCanonFlagImages();
   app.querySelectorAll('[data-rate]').forEach((button) => {
     button.onclick = () => { saveReviewRating(item, button.dataset.rate); if (button.dataset.rate !== 'again') play('ok'); else play('bad'); misses(categoryIndex); };
   });
@@ -681,7 +774,7 @@ function pavlov(categoryIndex = null, startNow = false) {
     show(`${screenHeader('Pavlov Sprint', 'One hint, four seconds. No thinking.')}
       <div class="telemetry-row"><span class="telemetry-badge">Round <b>${index + 1}/${questions.length}</b></span><span class="telemetry-badge"><span class="flame">♨</span> Streak <b>${streak}</b></span><span class="telemetry-badge">Avg time <b>${averageTimes.length ? (averageTimes.reduce((a, b) => a + b.seconds, 0) / averageTimes.length).toFixed(1) : '—'} s</b></span></div>
       <div class="sprint-timer"><div class="sprint-track"><i id="sprintFill"></i><b id="sprintTime">4.0 s left</b></div><span>4-second clock</span></div>
-      <section class="sprint-prompt"><span class="category-tag">${CATS[q.c]}</span><p>${escapeHTML(q.prompt)}</p></section>
+      <section class="sprint-prompt"><span class="category-tag">${APP_CATS[q.c]}</span><p>${escapeHTML(q.prompt)}</p></section>
       <div class="answer-grid sprint-options">${options.map((option) => `<button class="answer-option" data-sprint-answer="${escapeHTML(option)}">${escapeHTML(option)}</button>`).join('')}</div>
       <p class="miss-reminder">Misses or timeouts go straight to your Miss Deck.</p>`, 'drills', 'speed');
     bind({});
@@ -734,7 +827,7 @@ function buzzer() {
     const clueWords = () => `${clue.clues.slice(0, revealed).map((text) => `<span class="read-text">${escapeHTML(text)}</span>`).join(' ')}<i class="reading-caret"></i>${clue.clues.slice(revealed).map((text) => `<span class="incoming-text">${escapeHTML(text)}</span>`).join(' ')}`;
     const renderWords = () => { const node = document.getElementById('clueReading'); if (node) node.innerHTML = clueWords(); };
     const averageBuzz = store.buzzerStats.buzzCount ? Math.round(store.buzzerStats.buzzTotalMs / store.buzzerStats.buzzCount) : null;
-    show(`${screenHeader('Buzzer Trainer', `Speed round · ${CATS[clue.c]}`)}
+    show(`${screenHeader('Buzzer Trainer', `Speed round · ${APP_CATS[clue.c]}`)}
       <p class="mode-description buzzer-description">Buzz as soon as you know it — a wrong buzz loses the clue.</p>
       <div class="buzzer-round-meta"><b>Clue ${index + 1} of ${rounds.length}</b><span>Avg buzz <strong>${averageBuzz === null ? '—' : averageBuzz + ' ms'}</strong></span></div>
       <section class="buzzer-clue-card"><span class="clue-label">CLUE · READ FAST</span><div id="clueReading" class="clue-reading">${clueWords()}</div></section>
@@ -810,6 +903,392 @@ function buzzer() {
   renderRound();
 }
 
+const MAP_GAMES = {
+  world: {
+    title: 'World Map', singular: 'country', plural: 'countries', dataType: 'world', idKey: 'cca2',
+    runKey: 'worldRun', sizeKey: 'worldSetSize', difficultyKey: 'worldDifficulty', clockKey: 'worldClockMode',
+    defaultSize: 15, sizes: [[5, 'Small'], [15, 'Medium'], [27, 'Extra Medium'], [60, 'Large'], [110, 'Extra Large'], [195, 'ULTIMATE']],
+  },
+  states: {
+    title: 'US States', singular: 'state', plural: 'states', dataType: 'states', idKey: 'code',
+    runKey: 'stateRun', sizeKey: 'stateSetSize', difficultyKey: 'stateDifficulty', clockKey: 'stateClockMode',
+    defaultSize: 15, sizes: [[5, 'Small'], [15, 'Medium'], [30, 'Large'], [50, 'ULTIMATE']],
+  },
+};
+
+function mapGame(type) {
+  return MAP_GAMES[type] || MAP_GAMES.world;
+}
+
+function mapId(game, place) {
+  const value = place?.[game.idKey];
+  return game.dataType === 'world' ? String(value || '').toLowerCase() : String(value || '').toUpperCase();
+}
+
+function mapSizeLabel(game, size) {
+  return game.sizes.find(([value]) => value === size)?.[1] || `${size}`;
+}
+
+function setupMap(type) {
+  const game = mapGame(type);
+  const run = store[game.runKey];
+  const selectedSize = game.sizes.some(([size]) => size === Number(store[game.sizeKey])) ? Number(store[game.sizeKey]) : game.defaultSize;
+  const selectedDifficulty = store[game.difficultyKey] === 'highest' ? 'highest' : 'standard';
+  const selectedClock = store[game.clockKey] === 'think' ? 'think' : 'timed';
+  const canResume = Boolean(run?.active && Array.isArray(run.placeIds) && run.placeIds.length);
+  const resumeLabel = canResume ? `Resume · ${Math.min(Number(run.index || 0) + 1, run.placeIds.length)} of ${run.placeIds.length}` : '';
+  const sizeChoices = game.sizes.map(([size, label]) => `<button class="world-set-choice ${selectedSize === size ? 'selected' : ''}" data-map-size="${size}" aria-pressed="${selectedSize === size}"><b>${label}</b><small>${size === 195 ? 'all countries' : size === 50 && type === 'states' ? 'all states' : `${size} ${game.plural}`}</small></button>`).join('');
+  show(`${screenHeader(game.title, type === 'world' ? 'Find a blank country on the globe.' : 'Find a blank state on the globe.', 'play')}
+    <section class="world-setup-card map-setup-card">
+      <h2>Read the map. Name the ${game.singular}.</h2>
+      <div class="content-eyebrow">CHOOSE A SET</div><div class="world-set-grid">${sizeChoices}</div>
+      <div class="content-eyebrow">DIFFICULTY</div>
+      <div class="map-difficulty-options" role="group" aria-label="Choose difficulty">
+        <button class="map-difficulty-choice ${selectedDifficulty === 'standard' ? 'selected' : ''}" data-map-difficulty="standard" aria-pressed="${selectedDifficulty === 'standard'}"><b>Standard</b><small>Neighbor names show. One place is blank.</small></button>
+        <button class="map-difficulty-choice ${selectedDifficulty === 'highest' ? 'selected' : ''}" data-map-difficulty="highest" aria-pressed="${selectedDifficulty === 'highest'}"><b>Highest</b><small>No map labels. Questions also use capitals, largest cities, and flags.</small></button>
+      </div>
+      <div class="content-eyebrow">CLOCK</div>
+      <div class="world-clock-options" role="group" aria-label="Choose a clock">
+        <button class="world-clock-choice ${selectedClock === 'timed' ? 'selected' : ''}" data-map-clock="timed" aria-pressed="${selectedClock === 'timed'}"><span class="world-choice-icon">15</span><span><b>Timed</b><small>15 seconds per question</small></span></button>
+        <button class="world-clock-choice ${selectedClock === 'think' ? 'selected' : ''}" data-map-clock="think" aria-pressed="${selectedClock === 'think'}"><span class="world-choice-icon">∞</span><span><b>Time to Think</b><small>No clock</small></span></button>
+      </div>
+      <button class="button button-primary full-button" data-go="startMap">Start ${mapSizeLabel(game, selectedSize)} round · ${selectedSize}</button>
+      ${canResume ? `<button class="button button-quiet full-button world-resume-button" data-go="resumeMap">${resumeLabel} ${game.plural}</button>` : ''}
+    </section>
+    <p class="world-setup-note">After each answer, learn the capital, largest city, and flag.</p>`, 'play', 'speed');
+  bind({ startMap: () => startMapRound(type), resumeMap: () => startMapRound(type, true) });
+  app.querySelectorAll('[data-map-size]').forEach((button) => (button.onclick = () => {
+    store[game.sizeKey] = Number(button.dataset.mapSize);
+    save();
+    setupMap(type);
+  }));
+  app.querySelectorAll('[data-map-difficulty]').forEach((button) => (button.onclick = () => {
+    store[game.difficultyKey] = button.dataset.mapDifficulty;
+    save();
+    setupMap(type);
+  }));
+  app.querySelectorAll('[data-map-clock]').forEach((button) => (button.onclick = () => {
+    store[game.clockKey] = button.dataset.mapClock;
+    save();
+    setupMap(type);
+  }));
+}
+
+function worldSetup() { setupMap('world'); }
+function stateSetup() { setupMap('states'); }
+
+function saveMapRun() {
+  if (!mapRound) return;
+  const game = mapGame(mapRound.type);
+  store[game.runKey] = {
+    active: true,
+    placeIds: mapRound.questions.map((place) => mapId(game, place)),
+    questionType: mapRound.currentQuestion?.type || null,
+    answerOptions: mapRound.currentQuestion?.options.map((option) => ({ value: option.value, placeId: mapId(game, option.place) })) || null,
+    setSize: mapRound.questions.length,
+    difficulty: mapRound.difficulty,
+    clockMode: mapRound.clockMode,
+    index: mapRound.index,
+    results: mapRound.results,
+    answered: mapRound.answered,
+    currentChoice: mapRound.currentChoice,
+  };
+  save();
+}
+
+async function startMapRound(type, resume = false) {
+  const game = mapGame(type);
+  const saved = store[game.runKey];
+  const selectedDifficulty = store[game.difficultyKey] === 'highest' ? 'highest' : 'standard';
+  const selectedClock = store[game.clockKey] === 'think' ? 'think' : 'timed';
+  show(`${screenHeader(game.title, 'Getting the map ready…', 'play')}<section class="map-loading"><span class="map-loading-orb">◎</span><b>Preparing the ${game.plural}</b></section>`, 'play', 'speed');
+
+  let places;
+  try {
+    places = await loadMapData(game.dataType);
+  } catch (error) {
+    show(`${screenHeader(game.title, 'Map data could not be loaded.', 'play')}<section class="map-loading"><b>${escapeHTML(error.message || 'Please try again.')}</b><button class="button button-navy full-button" data-go="mapSetup">Back to setup</button></section>`, 'play', 'speed');
+    bind({ mapSetup: () => setupMap(type) });
+    return;
+  }
+
+  const byId = new Map(places.map((place) => [mapId(game, place), place]));
+  const savedPlaces = resume && saved?.active && Array.isArray(saved.placeIds) ? saved.placeIds.map((id) => byId.get(id)).filter(Boolean) : [];
+  const restoring = savedPlaces.length === saved?.placeIds?.length && savedPlaces.length > 0;
+  const setSize = restoring ? savedPlaces.length : (game.sizes.some(([size]) => size === Number(store[game.sizeKey])) ? Number(store[game.sizeKey]) : game.defaultSize);
+  const questions = restoring ? savedPlaces : shuffle(places).slice(0, Math.min(setSize, places.length));
+  mapRound = {
+    type,
+    questions,
+    allPlaces: places,
+    savedAnswerOptions: restoring && Array.isArray(saved.answerOptions) ? saved.answerOptions : null,
+    savedQuestionType: restoring ? saved.questionType : null,
+    difficulty: restoring ? (saved.difficulty === 'highest' ? 'highest' : 'standard') : selectedDifficulty,
+    clockMode: restoring ? (saved.clockMode === 'think' ? 'think' : 'timed') : selectedClock,
+    index: restoring ? Math.min(Math.max(0, Number(saved.index) || 0), questions.length - 1) : 0,
+    results: restoring && Array.isArray(saved.results) ? saved.results : [],
+    answered: restoring && Boolean(saved.answered),
+    currentChoice: restoring ? saved.currentChoice ?? null : null,
+    options: [],
+    currentQuestion: null,
+  };
+  store[game.clockKey] = mapRound.clockMode;
+  saveMapRun();
+
+  const roundSubtitle = `${mapSizeLabel(game, questions.length)} · ${mapRound.difficulty === 'highest' ? 'Highest' : 'Standard'} · ${questions.length} ${game.plural}`;
+  show(`${screenHeader(game.title, roundSubtitle, type === 'world' ? 'worldSetup' : 'stateSetup')}
+    <section class="world-game-shell">
+      <div class="world-round-top"><div class="world-round-copy"><b id="worldRoundCount"></b><span>${questions.length} ${game.plural}</span></div><span class="world-pace-pill" id="worldPacePill"></span></div>
+      <div class="world-run-track"><i id="worldRunProgress"></i></div>
+      <section class="world-stage" aria-label="Globe showing outlined places">
+        <div class="world-globe-canvas" id="worldGlobe"></div>
+        <div class="world-stage-heading" id="worldStageHeading"><span id="worldRegion"></span><small>${type === 'world' ? 'WORLD MAP' : 'US STATES'}</small></div>
+        <section class="world-teach-card" id="worldTeachCard" aria-live="polite" hidden></section>
+      </section>
+      <section class="world-question-block">
+        <div class="world-question-prompt" id="worldQuestionPrompt">______?</div>
+        <div class="world-question-instruction" id="worldQuestionInstruction"></div>
+        <div class="world-timer" id="worldTimer"><i id="worldTimerFill"></i><b id="worldTimerText">15.0</b></div>
+        <div class="world-answer-grid" id="worldAnswerGrid"></div>
+      </section>
+    </section>`, 'play', 'speed');
+  bind({ worldSetup, stateSetup });
+  worldGlobeInstance = mountWorldGlobe(document.getElementById('worldGlobe'), game.dataType);
+  renderMapQuestion();
+}
+
+function mapQuestionType() {
+  if (mapRound.difficulty !== 'highest') return 'map';
+  return ['map', 'capital', 'largestCity', 'flag'][mapRound.index % 4];
+}
+
+function makeMapQuestion(place, type, game, places) {
+  let correctValue;
+  let prompt;
+  if (type === 'capital') {
+    correctValue = place.capital;
+    prompt = `What is the capital of ${place.name}?`;
+  } else if (type === 'largestCity') {
+    correctValue = place.largestCity;
+    prompt = `What is the largest city in ${place.name}?`;
+  } else if (type === 'flag') {
+    correctValue = place.name;
+    prompt = `Which flag belongs to ${place.name}?`;
+  } else {
+    correctValue = place.name;
+    prompt = mapRound.difficulty === 'highest' ? `Which ${game.singular} is shown?` : '______?';
+  }
+
+  const field = type === 'capital' ? 'capital' : type === 'largestCity' ? 'largestCity' : null;
+  let options;
+  if (type === 'flag') {
+    options = [place, ...shuffle(places.filter((item) => item.id !== place.id)).slice(0, 3)];
+    options = shuffle(options).map((item) => ({ value: item.name, label: item.name, place: item }));
+  } else if (field) {
+    const candidates = shuffle(places.filter((item) => item[field] && item[field] !== correctValue));
+    const values = new Set([correctValue]);
+    options = [{ value: correctValue, label: correctValue, place }];
+    for (const item of candidates) {
+      const value = String(item[field]);
+      if (!value || values.has(value)) continue;
+      values.add(value);
+      options.push({ value, label: value, place: item });
+      if (options.length === 4) break;
+    }
+    options = shuffle(options);
+  } else {
+    options = [place, ...shuffle(places.filter((item) => item.id !== place.id)).slice(0, 3)]
+      .map((item) => ({ value: item.name, label: item.name, place: item }));
+    options = shuffle(options);
+  }
+
+  return {
+    type,
+    prompt,
+    correctValue: String(correctValue ?? place.name),
+    options,
+    missId: `map-${mapRound.type}-${mapId(game, place)}-${type}`,
+  };
+}
+
+function flagImageUrl(game, place, width = 160) {
+  if (game.dataType === 'world') return `assets/flags/w${width}/${mapId(game, place)}.png`;
+  return `assets/flags/states/us-${mapId(game, place).toLowerCase()}.svg`;
+}
+
+function setFlagFallbacks(root) {
+  root.querySelectorAll('.world-flag-image').forEach((image) => {
+    image.onerror = () => {
+      image.hidden = true;
+      const fallback = image.parentElement?.querySelector('.world-flag-fallback');
+      if (fallback) fallback.hidden = false;
+    };
+  });
+}
+
+function renderMapQuestion() {
+  if (!mapRound) return;
+  if (timerId) clearInterval(timerId);
+  timerId = 0;
+  const game = mapGame(mapRound.type);
+  const place = mapRound.questions[mapRound.index];
+  const roundCount = document.getElementById('worldRoundCount');
+  const progress = document.getElementById('worldRunProgress');
+  const region = document.getElementById('worldRegion');
+  const stageHeading = document.getElementById('worldStageHeading');
+  const pacePill = document.getElementById('worldPacePill');
+  const prompt = document.getElementById('worldQuestionPrompt');
+  const instruction = document.getElementById('worldQuestionInstruction');
+  const timer = document.getElementById('worldTimer');
+  const answerGrid = document.getElementById('worldAnswerGrid');
+  const teachCard = document.getElementById('worldTeachCard');
+  const stage = document.querySelector('.world-stage');
+  if (!place || !roundCount || !progress || !region || !stageHeading || !pacePill || !prompt || !instruction || !timer || !answerGrid || !teachCard || !stage) return;
+
+  const type = mapRound.savedQuestionType || mapQuestionType();
+  const choicesPool = mapRound.allPlaces || mapRound.questions;
+  mapRound.currentQuestion = makeMapQuestion(place, type, game, choicesPool);
+  if (Array.isArray(mapRound.savedAnswerOptions) && mapRound.savedAnswerOptions.length) {
+    const byId = new Map(choicesPool.map((item) => [mapId(game, item), item]));
+    mapRound.currentQuestion.options = mapRound.savedAnswerOptions.map((savedOption) => {
+      const optionPlace = byId.get(savedOption.placeId) || place;
+      return { value: savedOption.value, label: type === 'flag' ? optionPlace.name : savedOption.value, place: optionPlace };
+    });
+  }
+  mapRound.savedQuestionType = null;
+  mapRound.savedAnswerOptions = null;
+  mapRound.options = mapRound.currentQuestion.options;
+  const questionNumber = mapRound.index + 1;
+  roundCount.textContent = `${game.singular[0].toUpperCase()}${game.singular.slice(1)} ${questionNumber} of ${mapRound.questions.length}`;
+  progress.style.width = `${mapRound.index / mapRound.questions.length * 100}%`;
+  region.textContent = mapRound.type === 'world' ? (place.region || '').toUpperCase() : 'UNITED STATES';
+  stageHeading.hidden = mapRound.difficulty === 'highest';
+  pacePill.textContent = mapRound.clockMode === 'think' ? 'TIME TO THINK' : '15-SECOND CLOCK';
+  prompt.textContent = mapRound.currentQuestion.prompt;
+  instruction.textContent = mapRound.difficulty === 'highest' ? 'Choose the right answer.' : `Which ${game.singular} is blank?`;
+  const neighborLookup = new Map(choicesPool.map((item) => [item.name, item]));
+  const neighbors = mapRound.difficulty === 'standard' ? (place.neighbors || []).map((name) => neighborLookup.get(name)).filter((item) => item?.outline) : [];
+  worldGlobeInstance?.focus(mapRound.index, place.outline, neighbors.map((item) => ({ name: item.name, outline: item.outline })), mapRound.difficulty === 'standard');
+
+  answerGrid.innerHTML = mapRound.options.map((option, index) => {
+    if (type === 'flag') {
+      const placeCode = mapId(game, option.place);
+      const fallback = game.dataType === 'world' ? placeCode.toUpperCase() : placeCode;
+      return `<button class="world-answer-option world-flag-option" data-world-answer="${index}" aria-label="Flag choice ${index + 1}"><span class="world-flag-choice"><img class="world-flag-image" src="${flagImageUrl(game, option.place)}" alt=""><span class="world-flag-fallback" hidden>${escapeHTML(fallback)}</span></span></button>`;
+    }
+    return `<button class="world-answer-option" data-world-answer="${index}">${escapeHTML(option.label)}</button>`;
+  }).join('');
+  setFlagFallbacks(answerGrid);
+  answerGrid.querySelectorAll('[data-world-answer]').forEach((button) => (button.onclick = () => answerMap(mapRound.options[Number(button.dataset.worldAnswer)]?.value ?? null)));
+  teachCard.hidden = true;
+  teachCard.innerHTML = '';
+  stage.classList.remove('revealed');
+  timer.hidden = mapRound.clockMode === 'think' || mapRound.answered;
+  saveMapRun();
+
+  if (mapRound.answered) {
+    showMapAnswer(mapRound.currentChoice, false);
+    return;
+  }
+  if (mapRound.clockMode === 'timed') {
+    const started = performance.now();
+    timerId = setInterval(() => {
+      const remaining = Math.max(0, 15 - (performance.now() - started) / 1000);
+      const fill = document.getElementById('worldTimerFill');
+      const label = document.getElementById('worldTimerText');
+      if (fill) fill.style.width = `${remaining / 15 * 100}%`;
+      if (label) label.textContent = `${remaining.toFixed(1)}s`;
+      if (remaining <= 0) answerMap(null);
+    }, 40);
+  }
+}
+
+function answerMap(choice) {
+  if (!mapRound || mapRound.answered) return;
+  if (timerId) clearInterval(timerId);
+  timerId = 0;
+  const game = mapGame(mapRound.type);
+  const place = mapRound.questions[mapRound.index];
+  const question = mapRound.currentQuestion;
+  mapRound.answered = true;
+  mapRound.currentChoice = choice;
+  const correct = choice === question.correctValue;
+  const missQuestion = {
+    q: question.prompt === '______?' ? `Which ${game.singular} is blank on the map?` : question.prompt,
+    a: question.type === 'flag' ? place.name : question.correctValue,
+    w: question.options.map((option) => option.value).filter((value) => value !== question.correctValue),
+    c: 0,
+    missId: question.missId,
+  };
+  record(missQuestion, correct, game.title);
+  play(correct ? 'ok' : 'bad');
+  const id = mapId(game, place);
+  mapRound.results = mapRound.results.filter((result) => result.id !== id);
+  mapRound.results.push({ id, correct });
+  saveMapRun();
+  showMapAnswer(choice, true);
+}
+
+function showMapAnswer(choice, wasJustAnswered) {
+  if (!mapRound) return;
+  const game = mapGame(mapRound.type);
+  const place = mapRound.questions[mapRound.index];
+  const question = mapRound.currentQuestion;
+  const correct = choice === question.correctValue;
+  const answerGrid = document.getElementById('worldAnswerGrid');
+  const card = document.getElementById('worldTeachCard');
+  const stage = document.querySelector('.world-stage');
+  const timer = document.getElementById('worldTimer');
+  if (!answerGrid || !card || !stage) return;
+  if (timer) timer.hidden = true;
+  answerGrid.querySelectorAll('[data-world-answer]').forEach((button) => {
+    const answer = mapRound.options[Number(button.dataset.worldAnswer)]?.value;
+    button.disabled = true;
+    if (answer === question.correctValue) button.classList.add('correct-answer');
+    else if (answer === choice) button.classList.add('wrong-answer');
+  });
+  const nextLabel = mapRound.index === mapRound.questions.length - 1 ? 'See results' : `Next ${game.singular}`;
+  const placeCode = mapId(game, place);
+  const flagFallback = game.dataType === 'world' ? placeCode.toUpperCase() : `${game.singular === 'state' ? 'State flag' : 'Flag'} · ${placeCode}`;
+  card.innerHTML = `<div class="world-answer-card-top"><div class="world-answer-flag ${game.dataType === 'states' ? 'state-flag-slot' : ''}"><img class="world-flag-image" src="${flagImageUrl(game, place, 160)}" alt="Flag of ${escapeHTML(place.name)}"><span class="world-flag-fallback" hidden>${escapeHTML(flagFallback)}</span></div><div><span class="world-answer-kicker">${correct ? 'CORRECT' : 'THE ANSWER'}</span><h2>${escapeHTML(place.name)}</h2><p>${wasJustAnswered ? (correct ? 'Nice work.' : 'Keep this one in mind.') : 'Your place in the round.'}</p></div></div>
+    <div class="world-facts"><div><small>CAPITAL</small><b>${escapeHTML(place.capital)}</b></div><div><small>LARGEST CITY</small><b>${escapeHTML(place.largestCity)}</b></div></div>
+    <button class="button button-primary full-button" id="worldNext">${nextLabel} ›</button>`;
+  card.hidden = false;
+  card.classList.toggle('is-correct', correct);
+  card.classList.toggle('is-wrong', !correct);
+  stage.classList.add('revealed');
+  setFlagFallbacks(card);
+  document.getElementById('worldNext').onclick = () => nextMapQuestion();
+}
+
+function nextMapQuestion() {
+  if (!mapRound?.answered) return;
+  mapRound.index++;
+  if (mapRound.index >= mapRound.questions.length) return finishMapRound();
+  mapRound.answered = false;
+  mapRound.currentChoice = null;
+  mapRound.currentQuestion = null;
+  saveMapRun();
+  renderMapQuestion();
+}
+
+function finishMapRound() {
+  if (!mapRound) return;
+  if (timerId) clearInterval(timerId);
+  timerId = 0;
+  const completed = mapRound;
+  const game = mapGame(completed.type);
+  const byId = new Map(completed.questions.map((place) => [mapId(game, place), place]));
+  const missed = completed.results.filter((result) => !result.correct).map((result) => byId.get(result.id)).filter(Boolean);
+  const known = completed.results.filter((result) => result.correct).map((result) => byId.get(result.id)).filter(Boolean);
+  const listBlock = (title, places, emptyText, type) => `<div class="scoreboard mixed-list ${type}"><h3>${title}</h3>${places.length ? places.map((place) => `<div><span>${escapeHTML(place.name)}</span><b>${type === 'study-up' ? 'Review card' : 'Got it'}</b></div>`).join('') : `<div><span>${emptyText}</span><b></b></div>`}</div>`;
+  const resultBody = `<div class="result-number">${known.length}/${completed.questions.length}</div><p>answers right · ${completed.questions.length} ${game.plural} · ${completed.clockMode === 'think' ? 'Time to Think' : 'Timed'}</p>${listBlock('Study up on', missed, 'Nothing to review yet.', 'study-up')}${listBlock('You know these', known, `Keep building your ${game.singular} memory.`, 'you-know')}<small>Missed answers are saved in your Miss Deck.</small>`;
+  store[game.runKey] = { ...store[game.runKey], active: false, index: completed.questions.length, results: completed.results };
+  save();
+  mapRound = null;
+  resultScreen(game.title, resultBody, () => startMapRound(completed.type), 'play');
+}
+
 function lobby() {
   if (!store.roomCode) store.roomCode = Array.from({ length: 4 }, () => pick('ABCDEFGHJKLMNPQRSTUVWXYZ')).join('');
   if (store.matchCategory === undefined) store.matchCategory = -1;
@@ -817,11 +1296,11 @@ function lobby() {
   if (!Number.isInteger(store.botCount)) store.botCount = 2;
   const selected = store.matchCategory;
   const selectedLevel = store.matchLevel;
-  const chips = [{ name: 'All categories', value: -1 }, ...CATS.map((name, i) => ({ name, value: i }))].map(({ name, value }) =>
+  const chips = [{ name: 'All categories', value: -1 }, ...APP_CATS.map((name, i) => ({ name, value: i }))].map(({ name, value }) =>
     `<button class="category-chip ${selected === value ? 'selected' : ''}" data-category="${value}">${escapeHTML(name)}</button>`).join('');
   const humans = [{ name: store.name, initials: store.name.slice(0, 2).toUpperCase(), host: true }, { name: 'Kayla', initials: 'KA' }, { name: 'August', initials: 'AU' }];
   const bots = ['Ada', 'Niels'].slice(0, store.botCount);
-  const categoryLabel = selected < 0 ? 'All categories' : CATS[selected];
+  const categoryLabel = selected < 0 ? 'All categories' : APP_CATS[selected];
   show(`${screenHeader('Play Together', 'Lobby · buzzer match')}
     <p class="mode-description">One phone, your whole crew — take turns and buzz in.</p>
     <section class="room-code-hero"><div class="room-code-label">ROOM CODE</div><div class="room-code-line"><div class="room-code-value">${escapeHTML(store.roomCode.slice(0, 2))}<span>${escapeHTML(store.roomCode.slice(2))}</span></div><button class="copy-button" id="copyRoom">${icon('copy', 19)} <b>Copy</b></button></div><small id="copyStatus">No accounts. Share the code.</small></section>
@@ -833,7 +1312,7 @@ function lobby() {
     <button class="button button-primary full-button start-match" data-go="startMatch">Start match</button>
     <section class="join-room"><b>Have a room code?</b><div class="join-row"><input id="joinCode" maxlength="4" placeholder="4-letter code" aria-label="Room code"><button class="button button-quiet" id="joinRoomButton">Join</button></div></section>
     <button class="text-button" id="newRoom">Create a new room</button>`, 'play', 'social');
-  bind({ startMatch: () => startMatch() });
+  bind({ startMatch: () => startMatch(), worldMap: () => worldSetup(), stateMap: () => stateSetup() });
   document.getElementById('moreCategories').onclick = () => document.getElementById('categoryChips').scrollBy({ left: 230, behavior: 'smooth' });
   document.getElementById('editBots').onclick = () => { store.botCount = store.botCount >= 2 ? 0 : store.botCount + 1; save(); lobby(); };
   app.querySelectorAll('[data-category]').forEach((button) => (button.onclick = () => { store.matchCategory = Number(button.dataset.category); save(); lobby(); }));
@@ -880,7 +1359,7 @@ function startMatch() {
     show(`${screenHeader('Play Together', 'One phone, your whole crew — take turns and buzz in.')}
       <div class="match-round-count">Question ${index} of ${questions.length}</div>
       <div class="match-scores">${Object.entries(scores).map(([name, score]) => `<div><b>${escapeHTML(name)}</b><span>${score}</span></div>`).join('')}</div>
-      ${message ? `<div class="match-message">${escapeHTML(message)}</div>` : ''}<div class="question-context">${CATS[q.c]} · ${LEVELS[q.l]} · ${points} points</div><section class="question-card"><div class="question-text">${escapeHTML(q.q)}</div><div class="timer-track"><i id="matchTimer"></i><b id="matchTime">5.0 s</b></div></section>
+      ${message ? `<div class="match-message">${escapeHTML(message)}</div>` : ''}<div class="question-context">${APP_CATS[q.c]} · ${LEVELS[q.l]} · ${points} points</div><section class="question-card"><div class="question-text">${escapeHTML(q.q)}</div><div class="timer-track"><i id="matchTimer"></i><b id="matchTime">5.0 s</b></div></section>
       <button class="buzzer-dome match-dome" id="matchBuzz">BUZZ</button><p class="miss-reminder">Buzz in, then answer within five seconds.</p>`, 'play', 'social');
     bind({});
     const start = performance.now();
@@ -928,7 +1407,7 @@ function group() {
     const q = questions[index % questions.length];
     const points = (q.l + 1) * 200;
     show(`${screenHeader('Group Trivia', 'Host the round. Reveal when ready.')}
-      <div class="group-round-label">ROUND ${String(index + 1).padStart(2, '0')} <span>${CATS[q.c]} · ${LEVELS[q.l]}</span></div>
+      <div class="group-round-label">ROUND ${String(index + 1).padStart(2, '0')} <span>${APP_CATS[q.c]} · ${LEVELS[q.l]}</span></div>
       <section class="group-question-card"><div class="group-points">${points} points</div><div class="question-text">${escapeHTML(q.q)}</div>${revealed ? `<div class="group-answer"><span>ANSWER</span><b>${escapeHTML(q.a)}</b></div>` : '<div class="host-cover">Answer stays hidden until you reveal it.</div>'}</section>
       <button class="button button-navy full-button" data-go="revealGroup">${revealed ? 'Next question' : 'Reveal answer'}</button>
       <section class="team-score-list">${teams.map((score, team) => `<div class="team-score"><span class="team-dot">${team + 1}</span><b>Team ${team + 1}</b><strong>${score}</strong><button class="score-minus" data-team="${team}" data-score="-" ${revealed ? '' : 'disabled'} aria-label="Remove points">−</button><button class="score-plus" data-team="${team}" data-score="+" ${revealed ? '' : 'disabled'} aria-label="Add points">+</button></div>`).join('')}</section>`, 'play', 'social');
@@ -947,19 +1426,19 @@ function group() {
 function boardRun() {
   let position = 0, turns = 0, wedges = new Set();
   const render = (message = 'Roll to move. Answer to earn a category badge.') => {
-    const spaces = Array.from({ length: 12 }, (_, i) => `<span class="board-space ${position === i ? 'current' : ''}">${position === i ? '●' : CATS[i % CATS.length].slice(0, 3)}</span>`).join('');
-    show(`${screenHeader('Board Run', 'Collect all seven category badges.', 'drills')}
-      <section class="run-board">${spaces}</section><section class="run-status"><b>${wedges.size}/${CATS.length} badges</b><span>Turn ${turns}</span><div class="badge-row">${CATS.map((name, i) => `<i class="${wedges.has(i) ? 'earned' : ''}" title="${name}">${wedges.has(i) ? icon('check', 14) : '·'}</i>`).join('')}</div><p>${escapeHTML(message)}</p></section>
+    const spaces = Array.from({ length: 12 }, (_, i) => `<span class="board-space ${position === i ? 'current' : ''}">${position === i ? '●' : APP_CATS[i % APP_CATS.length].slice(0, 3)}</span>`).join('');
+    show(`${screenHeader('Board Run', `Collect all ${APP_CATS.length} category badges.`, 'drills')}
+      <section class="run-board">${spaces}</section><section class="run-status"><b>${wedges.size}/${APP_CATS.length} badges</b><span>Turn ${turns}</span><div class="badge-row">${APP_CATS.map((name, i) => `<i class="${wedges.has(i) ? 'earned' : ''}" title="${name}">${wedges.has(i) ? icon('check', 14) : '·'}</i>`).join('')}</div><p>${escapeHTML(message)}</p></section>
       <button class="button button-navy full-button" data-go="roll">Roll to move</button>`, 'drills', 'speed');
     bind({ roll: () => {
       const roll = 1 + Math.floor(Math.random() * 6);
       position = (position + roll) % 12; turns++;
-      const c = position % CATS.length;
-      render(`You rolled ${roll}. Landed on ${CATS[c]}.`);
+      const c = position % APP_CATS.length;
+      render(`You rolled ${roll}. Landed on ${APP_CATS[c]}.`);
       later(() => ask(pick(bankPool((q) => q.c === c)), { title: 'Board Run', time: 15, source: 'Board Run', active: 'drills', done: (correct) => {
         if (correct) wedges.add(c);
-        if (wedges.size === CATS.length) return resultScreen('Board Run complete', `<div class="result-number">${CATS.length}/${CATS.length}</div><p>category badges · ${turns} turns</p>`, boardRun, 'drills');
-        render(correct ? `${CATS[c]} badge earned.` : 'Not this time. Roll again.');
+        if (wedges.size === APP_CATS.length) return resultScreen('Board Run complete', `<div class="result-number">${APP_CATS.length}/${APP_CATS.length}</div><p>category badges · ${turns} turns</p>`, boardRun, 'drills');
+        render(correct ? `${APP_CATS[c]} badge earned.` : 'Not this time. Roll again.');
       } }), 450);
     } });
   };
@@ -1003,7 +1482,7 @@ function diagnoseLeak(categoryIndex, misses) {
     ...rule,
     count: categoryMisses.filter((item) => rule.pattern.test(`${item.q || ''} ${item.a || ''} ${item.source || ''}`)).length,
   })).sort((a, b) => b.count - a.count);
-  if (!ranked.length || ranked[0].count === 0) return `Your misses span several ${CATS[categoryIndex]} topics. Review the cards to find the recurring detail.`;
+  if (!ranked.length || ranked[0].count === 0) return `Your misses span several ${APP_CATS[categoryIndex]} topics. Review the cards to find the recurring detail.`;
   return `Your misses cluster on ${ranked[0].label} — ${ranked[0].detail}.`;
 }
 
@@ -1018,9 +1497,9 @@ function accuracy() {
   const reviewedToday = store.reviewSession?.date === todayKey() ? store.reviewSession.reviewed : [];
   const dueNow = savedMisses.filter((item) => item.nextAt <= Date.now() && !reviewedToday.includes(item.key)).length;
   const leakMisses = leak ? savedMisses.filter((item) => item.c === leak.categoryIndex).length : 0;
-  const leakName = leak ? CATS[leak.categoryIndex] : 'your weak spots';
+  const leakName = leak ? APP_CATS[leak.categoryIndex] : 'your weak spots';
   const leakDiagnosis = leak ? diagnoseLeak(leak.categoryIndex, savedMisses) : 'Finish a few questions to see where your recall needs work.';
-  const categoryBars = rows.map((row) => `<button class="accuracy-row" data-go="category" data-arg="${row.categoryIndex}"><span class="accuracy-row-main"><span class="accuracy-heading"><b class="${leak?.categoryIndex === row.categoryIndex ? 'leak-label' : ''}">${escapeHTML(CATS[row.categoryIndex])}</b><span>${row.known ? `${row.accuracy}%` : '—'}</span></span><span class="accuracy-track"><i class="${leak?.categoryIndex === row.categoryIndex ? 'leak-fill' : ''}" style="width:${row.accuracy}%"></i></span></span><span class="accuracy-chevron">›</span></button>`).join('');
+  const categoryBars = rows.map((row) => `<button class="accuracy-row" data-go="category" data-arg="${row.categoryIndex}"><span class="accuracy-row-main"><span class="accuracy-heading"><b class="${leak?.categoryIndex === row.categoryIndex ? 'leak-label' : ''}">${escapeHTML(APP_CATS[row.categoryIndex])}</b><span>${row.known ? `${row.accuracy}%` : '—'}</span></span><span class="accuracy-track"><i class="${leak?.categoryIndex === row.categoryIndex ? 'leak-fill' : ''}" style="width:${row.accuracy}%"></i></span></span><span class="accuracy-chevron">›</span></button>`).join('');
   const reviewText = leak?.categoryIndex === 3 ? `Review ${leakMisses} Literature misses (flashcards) ›` : leakMisses ? `Review ${leakMisses} ${leakName} misses (flashcards) ›` : 'Open Miss Deck ›';
   const sprintText = leak?.categoryIndex === 3 ? 'Pavlov Sprint: Literature — 4-second clues' : `Pavlov Sprint: ${leakName} — 4-second clues`;
   show(`${screenHeader('Accuracy', `Your weakest subjects · last ${attempts} answers`, 'profile')}
@@ -1041,17 +1520,17 @@ function drills() {
     ['Miss Deck', '14 due today', 'Every question you miss becomes a flashcard until you own it.', 'book', misses],
   ];
   const completionIds = new Set(store.courseCompleted);
-  const categories = CATS.map((name, ci) => {
+  const categories = APP_CATS.map((name, ci) => {
     const questions = BANK.filter((q) => q.c === ci);
     const completed = questions.filter((q) => completionIds.has(q.id)).length;
-    const glyph = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match'][ci];
+    const glyph = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'][ci];
     return `<button class="course-row" data-go="category" data-arg="${ci}"><span class="course-row-icon">${icon(glyph, 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${questions.length ? completed / questions.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${questions.length} Qs</span></button>`;
   }).join('');
   show(`${screenHeader('Drills', 'Pick a practice round')}
     <p class="mode-description">Short rounds that make the facts stick. Every one says what it does — tap one and go.</p>
     <div class="drill-list">${items.map(([name, metadata, description, glyph], i) => `<button class="drill-row" data-drill="${i}"><span class="drill-icon">${icon(glyph, 22)}</span><span class="drill-copy"><span class="drill-row-top"><b>${name}</b><small>${metadata}</small></span><span class="drill-description">${description}</span></span>${icon('arrow', 18)}</button>`).join('')}</div>
     <section class="courses-section drill-courses"><div class="section-label-row"><h2>SOLO QUIZ — BY CATEGORY</h2></div><p class="category-subtext">Practice one subject at a time, at your own pace.</p><div class="course-list">${categories}</div></section>
-    <details class="more-modes"><summary>More ways to play</summary><div><button class="more-mode-link" data-more-mode="board">Board Run <span>Collect all seven category badges ›</span></button><button class="more-mode-link" data-more-mode="group">Group Trivia <span>Host a team round ›</span></button></div></details>`, 'drills', 'hub');
+    <details class="more-modes"><summary>More ways to play</summary><div><button class="more-mode-link" data-more-mode="board">Board Run <span>Collect all eight category badges ›</span></button><button class="more-mode-link" data-more-mode="group">Group Trivia <span>Host a team round ›</span></button></div></details>`, 'drills', 'hub');
   bind({ category });
   app.querySelectorAll('[data-drill]').forEach((button) => (button.onclick = () => items[Number(button.dataset.drill)][4]()));
   app.querySelectorAll('[data-more-mode]').forEach((button) => (button.onclick = () => button.dataset.moreMode === 'board' ? boardRun() : group()));
@@ -1112,6 +1591,10 @@ const routes = {
   category,
   solo,
   mixedRun,
+  worldMap: worldSetup,
+  worldSetup,
+  stateMap: stateSetup,
+  stateSetup,
 };
 
 home();

@@ -1,0 +1,668 @@
+[
+ {
+  "name": "Alabama",
+  "code": "AL",
+  "capital": "Montgomery",
+  "largestCity": "Huntsville",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Florida",
+   "Georgia",
+   "Mississippi",
+   "Tennessee"
+  ]
+ },
+ {
+  "name": "Alaska",
+  "code": "AK",
+  "capital": "Juneau",
+  "largestCity": "Anchorage",
+  "capitalIsLargest": false,
+  "neighbors": []
+ },
+ {
+  "name": "Arizona",
+  "code": "AZ",
+  "capital": "Phoenix",
+  "largestCity": "Phoenix",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "California",
+   "Colorado",
+   "Nevada",
+   "New Mexico",
+   "Utah"
+  ]
+ },
+ {
+  "name": "Arkansas",
+  "code": "AR",
+  "capital": "Little Rock",
+  "largestCity": "Little Rock",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Louisiana",
+   "Mississippi",
+   "Missouri",
+   "Oklahoma",
+   "Tennessee",
+   "Texas"
+  ]
+ },
+ {
+  "name": "California",
+  "code": "CA",
+  "capital": "Sacramento",
+  "largestCity": "Los Angeles",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Arizona",
+   "Nevada",
+   "Oregon"
+  ]
+ },
+ {
+  "name": "Colorado",
+  "code": "CO",
+  "capital": "Denver",
+  "largestCity": "Denver",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Arizona",
+   "Kansas",
+   "Nebraska",
+   "New Mexico",
+   "Oklahoma",
+   "Utah",
+   "Wyoming"
+  ]
+ },
+ {
+  "name": "Connecticut",
+  "code": "CT",
+  "capital": "Hartford",
+  "largestCity": "Bridgeport",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Massachusetts",
+   "New York",
+   "Rhode Island"
+  ]
+ },
+ {
+  "name": "Delaware",
+  "code": "DE",
+  "capital": "Dover",
+  "largestCity": "Wilmington",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Maryland",
+   "New Jersey",
+   "Pennsylvania"
+  ]
+ },
+ {
+  "name": "Florida",
+  "code": "FL",
+  "capital": "Tallahassee",
+  "largestCity": "Jacksonville",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Alabama",
+   "Georgia"
+  ]
+ },
+ {
+  "name": "Georgia",
+  "code": "GA",
+  "capital": "Atlanta",
+  "largestCity": "Atlanta",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Alabama",
+   "Florida",
+   "North Carolina",
+   "South Carolina",
+   "Tennessee"
+  ]
+ },
+ {
+  "name": "Hawaii",
+  "code": "HI",
+  "capital": "Honolulu",
+  "largestCity": "Honolulu",
+  "capitalIsLargest": true,
+  "neighbors": []
+ },
+ {
+  "name": "Idaho",
+  "code": "ID",
+  "capital": "Boise",
+  "largestCity": "Boise",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Montana",
+   "Nevada",
+   "Oregon",
+   "Utah",
+   "Washington",
+   "Wyoming"
+  ]
+ },
+ {
+  "name": "Illinois",
+  "code": "IL",
+  "capital": "Springfield",
+  "largestCity": "Chicago",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Indiana",
+   "Iowa",
+   "Kentucky",
+   "Michigan",
+   "Missouri",
+   "Wisconsin"
+  ]
+ },
+ {
+  "name": "Indiana",
+  "code": "IN",
+  "capital": "Indianapolis",
+  "largestCity": "Indianapolis",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Illinois",
+   "Kentucky",
+   "Michigan",
+   "Ohio"
+  ]
+ },
+ {
+  "name": "Iowa",
+  "code": "IA",
+  "capital": "Des Moines",
+  "largestCity": "Des Moines",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Illinois",
+   "Minnesota",
+   "Missouri",
+   "Nebraska",
+   "South Dakota",
+   "Wisconsin"
+  ]
+ },
+ {
+  "name": "Kansas",
+  "code": "KS",
+  "capital": "Topeka",
+  "largestCity": "Wichita",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Colorado",
+   "Missouri",
+   "Nebraska",
+   "Oklahoma"
+  ]
+ },
+ {
+  "name": "Kentucky",
+  "code": "KY",
+  "capital": "Frankfort",
+  "largestCity": "Louisville",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Illinois",
+   "Indiana",
+   "Missouri",
+   "Ohio",
+   "Tennessee",
+   "Virginia",
+   "West Virginia"
+  ]
+ },
+ {
+  "name": "Louisiana",
+  "code": "LA",
+  "capital": "Baton Rouge",
+  "largestCity": "New Orleans",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Arkansas",
+   "Mississippi",
+   "Texas"
+  ]
+ },
+ {
+  "name": "Maine",
+  "code": "ME",
+  "capital": "Augusta",
+  "largestCity": "Portland",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "New Hampshire"
+  ]
+ },
+ {
+  "name": "Maryland",
+  "code": "MD",
+  "capital": "Annapolis",
+  "largestCity": "Baltimore",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Delaware",
+   "Pennsylvania",
+   "Virginia",
+   "West Virginia"
+  ]
+ },
+ {
+  "name": "Massachusetts",
+  "code": "MA",
+  "capital": "Boston",
+  "largestCity": "Boston",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Connecticut",
+   "New Hampshire",
+   "New York",
+   "Rhode Island",
+   "Vermont"
+  ]
+ },
+ {
+  "name": "Michigan",
+  "code": "MI",
+  "capital": "Lansing",
+  "largestCity": "Detroit",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Illinois",
+   "Indiana",
+   "Minnesota",
+   "Ohio",
+   "Wisconsin"
+  ]
+ },
+ {
+  "name": "Minnesota",
+  "code": "MN",
+  "capital": "Saint Paul",
+  "largestCity": "Minneapolis",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Iowa",
+   "Michigan",
+   "North Dakota",
+   "South Dakota",
+   "Wisconsin"
+  ]
+ },
+ {
+  "name": "Mississippi",
+  "code": "MS",
+  "capital": "Jackson",
+  "largestCity": "Jackson",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Alabama",
+   "Arkansas",
+   "Louisiana",
+   "Tennessee"
+  ]
+ },
+ {
+  "name": "Missouri",
+  "code": "MO",
+  "capital": "Jefferson City",
+  "largestCity": "Kansas City",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Arkansas",
+   "Illinois",
+   "Iowa",
+   "Kansas",
+   "Kentucky",
+   "Nebraska",
+   "Oklahoma",
+   "Tennessee"
+  ]
+ },
+ {
+  "name": "Montana",
+  "code": "MT",
+  "capital": "Helena",
+  "largestCity": "Billings",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Idaho",
+   "North Dakota",
+   "South Dakota",
+   "Wyoming"
+  ]
+ },
+ {
+  "name": "Nebraska",
+  "code": "NE",
+  "capital": "Lincoln",
+  "largestCity": "Omaha",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Colorado",
+   "Iowa",
+   "Kansas",
+   "Missouri",
+   "South Dakota",
+   "Wyoming"
+  ]
+ },
+ {
+  "name": "Nevada",
+  "code": "NV",
+  "capital": "Carson City",
+  "largestCity": "Las Vegas",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Arizona",
+   "California",
+   "Idaho",
+   "Oregon",
+   "Utah"
+  ]
+ },
+ {
+  "name": "New Hampshire",
+  "code": "NH",
+  "capital": "Concord",
+  "largestCity": "Manchester",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Maine",
+   "Massachusetts",
+   "Vermont"
+  ]
+ },
+ {
+  "name": "New Jersey",
+  "code": "NJ",
+  "capital": "Trenton",
+  "largestCity": "Newark",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Delaware",
+   "New York",
+   "Pennsylvania"
+  ]
+ },
+ {
+  "name": "New Mexico",
+  "code": "NM",
+  "capital": "Santa Fe",
+  "largestCity": "Albuquerque",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Arizona",
+   "Colorado",
+   "Oklahoma",
+   "Texas",
+   "Utah"
+  ]
+ },
+ {
+  "name": "New York",
+  "code": "NY",
+  "capital": "Albany",
+  "largestCity": "New York City",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Connecticut",
+   "Massachusetts",
+   "New Jersey",
+   "Pennsylvania",
+   "Vermont"
+  ]
+ },
+ {
+  "name": "North Carolina",
+  "code": "NC",
+  "capital": "Raleigh",
+  "largestCity": "Charlotte",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Georgia",
+   "South Carolina",
+   "Tennessee",
+   "Virginia"
+  ]
+ },
+ {
+  "name": "North Dakota",
+  "code": "ND",
+  "capital": "Bismarck",
+  "largestCity": "Fargo",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Minnesota",
+   "Montana",
+   "South Dakota"
+  ]
+ },
+ {
+  "name": "Ohio",
+  "code": "OH",
+  "capital": "Columbus",
+  "largestCity": "Columbus",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Indiana",
+   "Kentucky",
+   "Michigan",
+   "Pennsylvania",
+   "West Virginia"
+  ]
+ },
+ {
+  "name": "Oklahoma",
+  "code": "OK",
+  "capital": "Oklahoma City",
+  "largestCity": "Oklahoma City",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Arkansas",
+   "Colorado",
+   "Kansas",
+   "Missouri",
+   "New Mexico",
+   "Texas"
+  ]
+ },
+ {
+  "name": "Oregon",
+  "code": "OR",
+  "capital": "Salem",
+  "largestCity": "Portland",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "California",
+   "Idaho",
+   "Nevada",
+   "Washington"
+  ]
+ },
+ {
+  "name": "Pennsylvania",
+  "code": "PA",
+  "capital": "Harrisburg",
+  "largestCity": "Philadelphia",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Delaware",
+   "Maryland",
+   "New Jersey",
+   "New York",
+   "Ohio",
+   "West Virginia"
+  ]
+ },
+ {
+  "name": "Rhode Island",
+  "code": "RI",
+  "capital": "Providence",
+  "largestCity": "Providence",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Connecticut",
+   "Massachusetts"
+  ]
+ },
+ {
+  "name": "South Carolina",
+  "code": "SC",
+  "capital": "Columbia",
+  "largestCity": "Charleston",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Georgia",
+   "North Carolina"
+  ]
+ },
+ {
+  "name": "South Dakota",
+  "code": "SD",
+  "capital": "Pierre",
+  "largestCity": "Sioux Falls",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Iowa",
+   "Minnesota",
+   "Montana",
+   "Nebraska",
+   "North Dakota",
+   "Wyoming"
+  ]
+ },
+ {
+  "name": "Tennessee",
+  "code": "TN",
+  "capital": "Nashville",
+  "largestCity": "Nashville",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Alabama",
+   "Arkansas",
+   "Georgia",
+   "Kentucky",
+   "Mississippi",
+   "Missouri",
+   "North Carolina",
+   "Virginia"
+  ]
+ },
+ {
+  "name": "Texas",
+  "code": "TX",
+  "capital": "Austin",
+  "largestCity": "Houston",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Arkansas",
+   "Louisiana",
+   "New Mexico",
+   "Oklahoma"
+  ]
+ },
+ {
+  "name": "Utah",
+  "code": "UT",
+  "capital": "Salt Lake City",
+  "largestCity": "Salt Lake City",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Arizona",
+   "Colorado",
+   "Idaho",
+   "Nevada",
+   "New Mexico",
+   "Wyoming"
+  ]
+ },
+ {
+  "name": "Vermont",
+  "code": "VT",
+  "capital": "Montpelier",
+  "largestCity": "Burlington",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Massachusetts",
+   "New Hampshire",
+   "New York"
+  ]
+ },
+ {
+  "name": "Virginia",
+  "code": "VA",
+  "capital": "Richmond",
+  "largestCity": "Virginia Beach",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Kentucky",
+   "Maryland",
+   "North Carolina",
+   "Tennessee",
+   "West Virginia"
+  ]
+ },
+ {
+  "name": "Washington",
+  "code": "WA",
+  "capital": "Olympia",
+  "largestCity": "Seattle",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Idaho",
+   "Oregon"
+  ]
+ },
+ {
+  "name": "West Virginia",
+  "code": "WV",
+  "capital": "Charleston",
+  "largestCity": "Charleston",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Kentucky",
+   "Maryland",
+   "Ohio",
+   "Pennsylvania",
+   "Virginia"
+  ]
+ },
+ {
+  "name": "Wisconsin",
+  "code": "WI",
+  "capital": "Madison",
+  "largestCity": "Milwaukee",
+  "capitalIsLargest": false,
+  "neighbors": [
+   "Illinois",
+   "Iowa",
+   "Michigan",
+   "Minnesota"
+  ]
+ },
+ {
+  "name": "Wyoming",
+  "code": "WY",
+  "capital": "Cheyenne",
+  "largestCity": "Cheyenne",
+  "capitalIsLargest": true,
+  "neighbors": [
+   "Colorado",
+   "Idaho",
+   "Montana",
+   "Nebraska",
+   "South Dakota",
+   "Utah"
+  ]
+ }
+]

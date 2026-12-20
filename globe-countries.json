@@ -1,0 +1,2935 @@
+[
+ {
+  "name": "Algeria",
+  "capital": "Algiers",
+  "largestCity": "Algiers",
+  "capitalIsLargest": true,
+  "cca2": "dz",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "neighbors": [
+   "Tunisia",
+   "Libya",
+   "Niger",
+   "Mali",
+   "Mauritania",
+   "Morocco"
+  ]
+ },
+ {
+  "name": "Angola",
+  "capital": "Luanda",
+  "largestCity": "Luanda",
+  "capitalIsLargest": true,
+  "cca2": "ao",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "neighbors": [
+   "DR Congo",
+   "Republic of the Congo",
+   "Zambia",
+   "Namibia"
+  ]
+ },
+ {
+  "name": "Benin",
+  "capital": "Porto-Novo",
+  "largestCity": "Cotonou",
+  "capitalIsLargest": false,
+  "cca2": "bj",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Togo",
+   "Burkina Faso",
+   "Niger",
+   "Nigeria"
+  ],
+  "note": "Porto-Novo is the official capital; Cotonou is the seat of government and largest city."
+ },
+ {
+  "name": "Botswana",
+  "capital": "Gaborone",
+  "largestCity": "Gaborone",
+  "capitalIsLargest": true,
+  "cca2": "bw",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "neighbors": [
+   "Namibia",
+   "Zimbabwe",
+   "Zambia",
+   "South Africa"
+  ]
+ },
+ {
+  "name": "Burkina Faso",
+  "capital": "Ouagadougou",
+  "largestCity": "Ouagadougou",
+  "capitalIsLargest": true,
+  "cca2": "bf",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Mali",
+   "Niger",
+   "Benin",
+   "Togo",
+   "Ghana",
+   "Côte d'Ivoire"
+  ]
+ },
+ {
+  "name": "Burundi",
+  "capital": "Gitega",
+  "largestCity": "Bujumbura",
+  "capitalIsLargest": false,
+  "cca2": "bi",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Rwanda",
+   "Tanzania",
+   "DR Congo"
+  ],
+  "note": "Gitega is the political capital since 2019; Bujumbura is the economic capital and largest city."
+ },
+ {
+  "name": "Cabo Verde",
+  "capital": "Praia",
+  "largestCity": "Praia",
+  "capitalIsLargest": true,
+  "cca2": "cv",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Senegal",
+   "Mauritania",
+   "Gambia"
+  ]
+ },
+ {
+  "name": "Cameroon",
+  "capital": "Yaoundé",
+  "largestCity": "Douala",
+  "capitalIsLargest": false,
+  "cca2": "cm",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "neighbors": [
+   "Nigeria",
+   "Chad",
+   "Central African Republic",
+   "Republic of the Congo",
+   "Gabon",
+   "Equatorial Guinea"
+  ]
+ },
+ {
+  "name": "Central African Republic",
+  "capital": "Bangui",
+  "largestCity": "Bangui",
+  "capitalIsLargest": true,
+  "cca2": "cf",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "neighbors": [
+   "Chad",
+   "Sudan",
+   "South Sudan",
+   "DR Congo",
+   "Republic of the Congo",
+   "Cameroon"
+  ]
+ },
+ {
+  "name": "Chad",
+  "capital": "N'Djamena",
+  "largestCity": "N'Djamena",
+  "capitalIsLargest": true,
+  "cca2": "td",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "neighbors": [
+   "Libya",
+   "Sudan",
+   "Central African Republic",
+   "Cameroon",
+   "Nigeria",
+   "Niger"
+  ]
+ },
+ {
+  "name": "Comoros",
+  "capital": "Moroni",
+  "largestCity": "Moroni",
+  "capitalIsLargest": true,
+  "cca2": "km",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Madagascar",
+   "Mozambique",
+   "Tanzania"
+  ]
+ },
+ {
+  "name": "Republic of the Congo",
+  "capital": "Brazzaville",
+  "largestCity": "Brazzaville",
+  "capitalIsLargest": true,
+  "cca2": "cg",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "neighbors": [
+   "Gabon",
+   "Cameroon",
+   "Central African Republic",
+   "DR Congo",
+   "Angola"
+  ]
+ },
+ {
+  "name": "DR Congo",
+  "capital": "Kinshasa",
+  "largestCity": "Kinshasa",
+  "capitalIsLargest": true,
+  "cca2": "cd",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "neighbors": [
+   "Uganda",
+   "Rwanda",
+   "Tanzania",
+   "Zambia",
+   "Angola",
+   "Republic of the Congo"
+  ]
+ },
+ {
+  "name": "Côte d'Ivoire",
+  "capital": "Yamoussoukro",
+  "largestCity": "Abidjan",
+  "capitalIsLargest": false,
+  "cca2": "ci",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Liberia",
+   "Guinea",
+   "Mali",
+   "Burkina Faso",
+   "Ghana"
+  ],
+  "note": "Yamoussoukro is the de jure political capital; Abidjan is the economic capital, former capital, seat of many government offices, and largest city."
+ },
+ {
+  "name": "Djibouti",
+  "capital": "Djibouti City",
+  "largestCity": "Djibouti City",
+  "capitalIsLargest": true,
+  "cca2": "dj",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Eritrea",
+   "Ethiopia",
+   "Somalia"
+  ]
+ },
+ {
+  "name": "Egypt",
+  "capital": "Cairo",
+  "largestCity": "Cairo",
+  "capitalIsLargest": true,
+  "cca2": "eg",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "neighbors": [
+   "Libya",
+   "Sudan",
+   "Israel",
+   "Palestine"
+  ]
+ },
+ {
+  "name": "Equatorial Guinea",
+  "capital": "Ciudad de la Paz",
+  "largestCity": "Bata",
+  "capitalIsLargest": false,
+  "cca2": "gq",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "neighbors": [
+   "Cameroon",
+   "Gabon"
+  ],
+  "note": "Ciudad de la Paz (Djibloho/Oyala) was declared the capital by presidential decree on 2 January 2026, replacing Malabo; government transfer from Malabo was ordered within one year and was still in progress. Bata is the largest city."
+ },
+ {
+  "name": "Eritrea",
+  "capital": "Asmara",
+  "largestCity": "Asmara",
+  "capitalIsLargest": true,
+  "cca2": "er",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Sudan",
+   "Ethiopia",
+   "Djibouti"
+  ]
+ },
+ {
+  "name": "Eswatini",
+  "capital": "Mbabane",
+  "largestCity": "Manzini",
+  "capitalIsLargest": false,
+  "cca2": "sz",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "neighbors": [
+   "South Africa",
+   "Mozambique"
+  ],
+  "note": "Mbabane is the executive/administrative capital; Lobamba is the royal and legislative capital."
+ },
+ {
+  "name": "Ethiopia",
+  "capital": "Addis Ababa",
+  "largestCity": "Addis Ababa",
+  "capitalIsLargest": true,
+  "cca2": "et",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Eritrea",
+   "Djibouti",
+   "Somalia",
+   "Kenya",
+   "South Sudan",
+   "Sudan"
+  ]
+ },
+ {
+  "name": "Gabon",
+  "capital": "Libreville",
+  "largestCity": "Libreville",
+  "capitalIsLargest": true,
+  "cca2": "ga",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "neighbors": [
+   "Equatorial Guinea",
+   "Cameroon",
+   "Republic of the Congo"
+  ]
+ },
+ {
+  "name": "Gambia",
+  "capital": "Banjul",
+  "largestCity": "Serekunda",
+  "capitalIsLargest": false,
+  "cca2": "gm",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Senegal"
+  ],
+  "note": "Banjul proper is small; the largest city/urban area is Serekunda (Kanifing), per the Wikivoyage/Wikipedia largest-city listing."
+ },
+ {
+  "name": "Ghana",
+  "capital": "Accra",
+  "largestCity": "Accra",
+  "capitalIsLargest": true,
+  "cca2": "gh",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Côte d'Ivoire",
+   "Burkina Faso",
+   "Togo"
+  ]
+ },
+ {
+  "name": "Guinea",
+  "capital": "Conakry",
+  "largestCity": "Conakry",
+  "capitalIsLargest": true,
+  "cca2": "gn",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Guinea-Bissau",
+   "Senegal",
+   "Mali",
+   "Côte d'Ivoire",
+   "Liberia",
+   "Sierra Leone"
+  ]
+ },
+ {
+  "name": "Guinea-Bissau",
+  "capital": "Bissau",
+  "largestCity": "Bissau",
+  "capitalIsLargest": true,
+  "cca2": "gw",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Senegal",
+   "Guinea"
+  ]
+ },
+ {
+  "name": "Kenya",
+  "capital": "Nairobi",
+  "largestCity": "Nairobi",
+  "capitalIsLargest": true,
+  "cca2": "ke",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Ethiopia",
+   "Somalia",
+   "Tanzania",
+   "Uganda",
+   "South Sudan"
+  ]
+ },
+ {
+  "name": "Lesotho",
+  "capital": "Maseru",
+  "largestCity": "Maseru",
+  "capitalIsLargest": true,
+  "cca2": "ls",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "neighbors": [
+   "South Africa"
+  ]
+ },
+ {
+  "name": "Liberia",
+  "capital": "Monrovia",
+  "largestCity": "Monrovia",
+  "capitalIsLargest": true,
+  "cca2": "lr",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Sierra Leone",
+   "Guinea",
+   "Côte d'Ivoire"
+  ]
+ },
+ {
+  "name": "Libya",
+  "capital": "Tripoli",
+  "largestCity": "Tripoli",
+  "capitalIsLargest": true,
+  "cca2": "ly",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "neighbors": [
+   "Egypt",
+   "Sudan",
+   "Chad",
+   "Niger",
+   "Algeria",
+   "Tunisia"
+  ]
+ },
+ {
+  "name": "Madagascar",
+  "capital": "Antananarivo",
+  "largestCity": "Antananarivo",
+  "capitalIsLargest": true,
+  "cca2": "mg",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Mozambique",
+   "Comoros",
+   "Mauritius"
+  ]
+ },
+ {
+  "name": "Malawi",
+  "capital": "Lilongwe",
+  "largestCity": "Lilongwe",
+  "capitalIsLargest": true,
+  "cca2": "mw",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Tanzania",
+   "Mozambique",
+   "Zambia"
+  ]
+ },
+ {
+  "name": "Mali",
+  "capital": "Bamako",
+  "largestCity": "Bamako",
+  "capitalIsLargest": true,
+  "cca2": "ml",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Algeria",
+   "Niger",
+   "Burkina Faso",
+   "Guinea",
+   "Senegal",
+   "Mauritania"
+  ]
+ },
+ {
+  "name": "Mauritania",
+  "capital": "Nouakchott",
+  "largestCity": "Nouakchott",
+  "capitalIsLargest": true,
+  "cca2": "mr",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Morocco",
+   "Algeria",
+   "Mali",
+   "Senegal"
+  ]
+ },
+ {
+  "name": "Mauritius",
+  "capital": "Port Louis",
+  "largestCity": "Port Louis",
+  "capitalIsLargest": true,
+  "cca2": "mu",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Madagascar",
+   "Seychelles",
+   "Comoros"
+  ]
+ },
+ {
+  "name": "Morocco",
+  "capital": "Rabat",
+  "largestCity": "Casablanca",
+  "capitalIsLargest": false,
+  "cca2": "ma",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "neighbors": [
+   "Algeria",
+   "Mauritania"
+  ]
+ },
+ {
+  "name": "Mozambique",
+  "capital": "Maputo",
+  "largestCity": "Maputo",
+  "capitalIsLargest": true,
+  "cca2": "mz",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Tanzania",
+   "Malawi",
+   "Zambia",
+   "Zimbabwe",
+   "South Africa",
+   "Eswatini"
+  ]
+ },
+ {
+  "name": "Namibia",
+  "capital": "Windhoek",
+  "largestCity": "Windhoek",
+  "capitalIsLargest": true,
+  "cca2": "na",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "neighbors": [
+   "Angola",
+   "Zambia",
+   "Botswana",
+   "South Africa"
+  ]
+ },
+ {
+  "name": "Niger",
+  "capital": "Niamey",
+  "largestCity": "Niamey",
+  "capitalIsLargest": true,
+  "cca2": "ne",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Chad",
+   "Nigeria",
+   "Benin",
+   "Mali",
+   "Algeria",
+   "Libya"
+  ]
+ },
+ {
+  "name": "Nigeria",
+  "capital": "Abuja",
+  "largestCity": "Lagos",
+  "capitalIsLargest": false,
+  "cca2": "ng",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Niger",
+   "Chad",
+   "Cameroon",
+   "Benin"
+  ]
+ },
+ {
+  "name": "Rwanda",
+  "capital": "Kigali",
+  "largestCity": "Kigali",
+  "capitalIsLargest": true,
+  "cca2": "rw",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Uganda",
+   "Tanzania",
+   "Burundi",
+   "DR Congo"
+  ]
+ },
+ {
+  "name": "São Tomé and Príncipe",
+  "capital": "São Tomé",
+  "largestCity": "São Tomé",
+  "capitalIsLargest": true,
+  "cca2": "st",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "neighbors": [
+   "Gabon",
+   "Equatorial Guinea",
+   "Nigeria"
+  ]
+ },
+ {
+  "name": "Senegal",
+  "capital": "Dakar",
+  "largestCity": "Dakar",
+  "capitalIsLargest": true,
+  "cca2": "sn",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Mauritania",
+   "Mali",
+   "Guinea",
+   "Guinea-Bissau",
+   "Gambia"
+  ]
+ },
+ {
+  "name": "Seychelles",
+  "capital": "Victoria",
+  "largestCity": "Victoria",
+  "capitalIsLargest": true,
+  "cca2": "sc",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Madagascar",
+   "Mauritius",
+   "Comoros"
+  ]
+ },
+ {
+  "name": "Sierra Leone",
+  "capital": "Freetown",
+  "largestCity": "Freetown",
+  "capitalIsLargest": true,
+  "cca2": "sl",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Guinea",
+   "Liberia"
+  ]
+ },
+ {
+  "name": "Somalia",
+  "capital": "Mogadishu",
+  "largestCity": "Mogadishu",
+  "capitalIsLargest": true,
+  "cca2": "so",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Djibouti",
+   "Ethiopia",
+   "Kenya"
+  ]
+ },
+ {
+  "name": "South Africa",
+  "capital": "Pretoria",
+  "largestCity": "Johannesburg",
+  "capitalIsLargest": false,
+  "cca2": "za",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "neighbors": [
+   "Namibia",
+   "Botswana",
+   "Zimbabwe",
+   "Mozambique",
+   "Eswatini",
+   "Lesotho"
+  ],
+  "note": "South Africa has three capitals: Pretoria (executive/administrative), Cape Town (legislative), Bloemfontein (judicial). Pretoria is used as the primary capital; Johannesburg is the largest city."
+ },
+ {
+  "name": "South Sudan",
+  "capital": "Juba",
+  "largestCity": "Juba",
+  "capitalIsLargest": true,
+  "cca2": "ss",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Sudan",
+   "Ethiopia",
+   "Kenya",
+   "Uganda",
+   "DR Congo",
+   "Central African Republic"
+  ]
+ },
+ {
+  "name": "Sudan",
+  "capital": "Khartoum",
+  "largestCity": "Khartoum",
+  "capitalIsLargest": true,
+  "cca2": "sd",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "neighbors": [
+   "Egypt",
+   "Libya",
+   "Chad",
+   "South Sudan",
+   "Ethiopia",
+   "Eritrea"
+  ]
+ },
+ {
+  "name": "Tanzania",
+  "capital": "Dodoma",
+  "largestCity": "Dar es Salaam",
+  "capitalIsLargest": false,
+  "cca2": "tz",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "Kenya",
+   "Uganda",
+   "DR Congo",
+   "Zambia",
+   "Malawi",
+   "Mozambique"
+  ],
+  "note": "Dodoma is the official capital; Dar es Salaam is the former capital, largest city, and still hosts many government offices and embassies."
+ },
+ {
+  "name": "Togo",
+  "capital": "Lomé",
+  "largestCity": "Lomé",
+  "capitalIsLargest": true,
+  "cca2": "tg",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "neighbors": [
+   "Ghana",
+   "Burkina Faso",
+   "Benin"
+  ]
+ },
+ {
+  "name": "Tunisia",
+  "capital": "Tunis",
+  "largestCity": "Tunis",
+  "capitalIsLargest": true,
+  "cca2": "tn",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "neighbors": [
+   "Algeria",
+   "Libya"
+  ]
+ },
+ {
+  "name": "Uganda",
+  "capital": "Kampala",
+  "largestCity": "Kampala",
+  "capitalIsLargest": true,
+  "cca2": "ug",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "South Sudan",
+   "Kenya",
+   "Tanzania",
+   "Rwanda",
+   "DR Congo"
+  ]
+ },
+ {
+  "name": "Zambia",
+  "capital": "Lusaka",
+  "largestCity": "Lusaka",
+  "capitalIsLargest": true,
+  "cca2": "zm",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "neighbors": [
+   "DR Congo",
+   "Tanzania",
+   "Mozambique",
+   "Zimbabwe",
+   "Namibia",
+   "Angola"
+  ]
+ },
+ {
+  "name": "Zimbabwe",
+  "capital": "Harare",
+  "largestCity": "Harare",
+  "capitalIsLargest": true,
+  "cca2": "zw",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "neighbors": [
+   "Zambia",
+   "Mozambique",
+   "South Africa",
+   "Botswana",
+   "Namibia"
+  ]
+ },
+ {
+  "name": "Albania",
+  "capital": "Tirana",
+  "largestCity": "Tirana",
+  "capitalIsLargest": true,
+  "cca2": "al",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Montenegro",
+   "North Macedonia",
+   "Greece"
+  ]
+ },
+ {
+  "name": "Andorra",
+  "capital": "Andorra la Vella",
+  "largestCity": "Andorra la Vella",
+  "capitalIsLargest": true,
+  "cca2": "ad",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Spain",
+   "France"
+  ]
+ },
+ {
+  "name": "Austria",
+  "capital": "Vienna",
+  "largestCity": "Vienna",
+  "capitalIsLargest": true,
+  "cca2": "at",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "neighbors": [
+   "Germany",
+   "Czechia",
+   "Slovakia",
+   "Hungary",
+   "Slovenia",
+   "Italy"
+  ]
+ },
+ {
+  "name": "Belarus",
+  "capital": "Minsk",
+  "largestCity": "Minsk",
+  "capitalIsLargest": true,
+  "cca2": "by",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "neighbors": [
+   "Poland",
+   "Lithuania",
+   "Latvia",
+   "Russia",
+   "Ukraine"
+  ]
+ },
+ {
+  "name": "Belgium",
+  "capital": "Brussels",
+  "largestCity": "Brussels",
+  "capitalIsLargest": true,
+  "cca2": "be",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "neighbors": [
+   "France",
+   "Luxembourg",
+   "Germany",
+   "Netherlands"
+  ]
+ },
+ {
+  "name": "Bosnia and Herzegovina",
+  "capital": "Sarajevo",
+  "largestCity": "Sarajevo",
+  "capitalIsLargest": true,
+  "cca2": "ba",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Croatia",
+   "Serbia",
+   "Montenegro"
+  ]
+ },
+ {
+  "name": "Bulgaria",
+  "capital": "Sofia",
+  "largestCity": "Sofia",
+  "capitalIsLargest": true,
+  "cca2": "bg",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "neighbors": [
+   "Romania",
+   "Serbia",
+   "North Macedonia",
+   "Greece",
+   "Turkey"
+  ]
+ },
+ {
+  "name": "Croatia",
+  "capital": "Zagreb",
+  "largestCity": "Zagreb",
+  "capitalIsLargest": true,
+  "cca2": "hr",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Slovenia",
+   "Hungary",
+   "Serbia",
+   "Bosnia and Herzegovina",
+   "Montenegro"
+  ]
+ },
+ {
+  "name": "Czechia",
+  "capital": "Prague",
+  "largestCity": "Prague",
+  "capitalIsLargest": true,
+  "cca2": "cz",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "neighbors": [
+   "Germany",
+   "Poland",
+   "Slovakia",
+   "Austria"
+  ]
+ },
+ {
+  "name": "Denmark",
+  "capital": "Copenhagen",
+  "largestCity": "Copenhagen",
+  "capitalIsLargest": true,
+  "cca2": "dk",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "neighbors": [
+   "Germany",
+   "Sweden",
+   "Norway"
+  ]
+ },
+ {
+  "name": "Estonia",
+  "capital": "Tallinn",
+  "largestCity": "Tallinn",
+  "capitalIsLargest": true,
+  "cca2": "ee",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "neighbors": [
+   "Latvia",
+   "Russia",
+   "Finland"
+  ]
+ },
+ {
+  "name": "Finland",
+  "capital": "Helsinki",
+  "largestCity": "Helsinki",
+  "capitalIsLargest": true,
+  "cca2": "fi",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "neighbors": [
+   "Sweden",
+   "Norway",
+   "Russia"
+  ]
+ },
+ {
+  "name": "France",
+  "capital": "Paris",
+  "largestCity": "Paris",
+  "capitalIsLargest": true,
+  "cca2": "fr",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "neighbors": [
+   "Belgium",
+   "Luxembourg",
+   "Germany",
+   "Switzerland",
+   "Italy",
+   "Spain"
+  ]
+ },
+ {
+  "name": "Germany",
+  "capital": "Berlin",
+  "largestCity": "Berlin",
+  "capitalIsLargest": true,
+  "cca2": "de",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "neighbors": [
+   "Poland",
+   "Czechia",
+   "Austria",
+   "France",
+   "Belgium",
+   "Netherlands"
+  ]
+ },
+ {
+  "name": "Greece",
+  "capital": "Athens",
+  "largestCity": "Athens",
+  "capitalIsLargest": true,
+  "cca2": "gr",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Albania",
+   "North Macedonia",
+   "Bulgaria",
+   "Turkey"
+  ]
+ },
+ {
+  "name": "Hungary",
+  "capital": "Budapest",
+  "largestCity": "Budapest",
+  "capitalIsLargest": true,
+  "cca2": "hu",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "neighbors": [
+   "Austria",
+   "Slovakia",
+   "Ukraine",
+   "Romania",
+   "Serbia",
+   "Croatia"
+  ]
+ },
+ {
+  "name": "Iceland",
+  "capital": "Reykjavík",
+  "largestCity": "Reykjavík",
+  "capitalIsLargest": true,
+  "cca2": "is",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "neighbors": [
+   "Norway",
+   "United Kingdom",
+   "Ireland"
+  ]
+ },
+ {
+  "name": "Ireland",
+  "capital": "Dublin",
+  "largestCity": "Dublin",
+  "capitalIsLargest": true,
+  "cca2": "ie",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "neighbors": [
+   "United Kingdom",
+   "France"
+  ]
+ },
+ {
+  "name": "Italy",
+  "capital": "Rome",
+  "largestCity": "Rome",
+  "capitalIsLargest": true,
+  "cca2": "it",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "France",
+   "Switzerland",
+   "Austria",
+   "Slovenia",
+   "San Marino",
+   "Vatican City"
+  ]
+ },
+ {
+  "name": "Latvia",
+  "capital": "Riga",
+  "largestCity": "Riga",
+  "capitalIsLargest": true,
+  "cca2": "lv",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "neighbors": [
+   "Estonia",
+   "Russia",
+   "Belarus",
+   "Lithuania"
+  ]
+ },
+ {
+  "name": "Liechtenstein",
+  "capital": "Vaduz",
+  "largestCity": "Schaan",
+  "capitalIsLargest": false,
+  "cca2": "li",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "neighbors": [
+   "Switzerland",
+   "Austria"
+  ],
+  "note": "Vaduz is the capital, but Schaan is the largest municipality."
+ },
+ {
+  "name": "Lithuania",
+  "capital": "Vilnius",
+  "largestCity": "Vilnius",
+  "capitalIsLargest": true,
+  "cca2": "lt",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "neighbors": [
+   "Latvia",
+   "Belarus",
+   "Poland",
+   "Russia"
+  ]
+ },
+ {
+  "name": "Luxembourg",
+  "capital": "Luxembourg City",
+  "largestCity": "Luxembourg City",
+  "capitalIsLargest": true,
+  "cca2": "lu",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "neighbors": [
+   "Belgium",
+   "Germany",
+   "France"
+  ]
+ },
+ {
+  "name": "Malta",
+  "capital": "Valletta",
+  "largestCity": "Birkirkara",
+  "capitalIsLargest": false,
+  "cca2": "mt",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Italy",
+   "Tunisia",
+   "Libya"
+  ],
+  "note": "Valletta is the capital, but Birkirkara is the largest town/city (city proper)."
+ },
+ {
+  "name": "Moldova",
+  "capital": "Chișinău",
+  "largestCity": "Chișinău",
+  "capitalIsLargest": true,
+  "cca2": "md",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "neighbors": [
+   "Romania",
+   "Ukraine"
+  ]
+ },
+ {
+  "name": "Monaco",
+  "capital": "Monaco",
+  "largestCity": "Monaco",
+  "capitalIsLargest": true,
+  "cca2": "mc",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "neighbors": [
+   "France"
+  ],
+  "note": "City-state; Monaco is both capital and largest city. Monte Carlo is a district (quarter) of Monaco, not a separate largest city."
+ },
+ {
+  "name": "Montenegro",
+  "capital": "Podgorica",
+  "largestCity": "Podgorica",
+  "capitalIsLargest": true,
+  "cca2": "me",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Croatia",
+   "Bosnia and Herzegovina",
+   "Serbia",
+   "Albania"
+  ],
+  "note": "Podgorica is the capital and largest city; Cetinje is the Old Royal Capital (historical capital) and seat of the President's official residence."
+ },
+ {
+  "name": "Netherlands",
+  "capital": "Amsterdam",
+  "largestCity": "Amsterdam",
+  "capitalIsLargest": true,
+  "cca2": "nl",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "neighbors": [
+   "Germany",
+   "Belgium",
+   "United Kingdom"
+  ],
+  "note": "Amsterdam is the constitutional (official) capital and largest city; The Hague is the seat of government."
+ },
+ {
+  "name": "North Macedonia",
+  "capital": "Skopje",
+  "largestCity": "Skopje",
+  "capitalIsLargest": true,
+  "cca2": "mk",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Serbia",
+   "Bulgaria",
+   "Greece",
+   "Albania"
+  ]
+ },
+ {
+  "name": "Norway",
+  "capital": "Oslo",
+  "largestCity": "Oslo",
+  "capitalIsLargest": true,
+  "cca2": "no",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "neighbors": [
+   "Sweden",
+   "Finland",
+   "Russia"
+  ]
+ },
+ {
+  "name": "Poland",
+  "capital": "Warsaw",
+  "largestCity": "Warsaw",
+  "capitalIsLargest": true,
+  "cca2": "pl",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "neighbors": [
+   "Germany",
+   "Czechia",
+   "Slovakia",
+   "Ukraine",
+   "Belarus",
+   "Russia"
+  ]
+ },
+ {
+  "name": "Portugal",
+  "capital": "Lisbon",
+  "largestCity": "Lisbon",
+  "capitalIsLargest": true,
+  "cca2": "pt",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Spain"
+  ]
+ },
+ {
+  "name": "Romania",
+  "capital": "Bucharest",
+  "largestCity": "Bucharest",
+  "capitalIsLargest": true,
+  "cca2": "ro",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "neighbors": [
+   "Ukraine",
+   "Moldova",
+   "Bulgaria",
+   "Serbia",
+   "Hungary"
+  ]
+ },
+ {
+  "name": "Russia",
+  "capital": "Moscow",
+  "largestCity": "Moscow",
+  "capitalIsLargest": true,
+  "cca2": "ru",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "neighbors": [
+   "Norway",
+   "Finland",
+   "Estonia",
+   "Latvia",
+   "Belarus",
+   "Ukraine"
+  ]
+ },
+ {
+  "name": "San Marino",
+  "capital": "City of San Marino",
+  "largestCity": "Dogana",
+  "capitalIsLargest": false,
+  "cca2": "sm",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Italy"
+  ],
+  "note": "The City of San Marino is the capital, but Dogana (in the municipality of Serravalle) is the largest settlement."
+ },
+ {
+  "name": "Serbia",
+  "capital": "Belgrade",
+  "largestCity": "Belgrade",
+  "capitalIsLargest": true,
+  "cca2": "rs",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Hungary",
+   "Romania",
+   "Bulgaria",
+   "North Macedonia",
+   "Montenegro",
+   "Bosnia and Herzegovina"
+  ]
+ },
+ {
+  "name": "Slovakia",
+  "capital": "Bratislava",
+  "largestCity": "Bratislava",
+  "capitalIsLargest": true,
+  "cca2": "sk",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "neighbors": [
+   "Czechia",
+   "Poland",
+   "Ukraine",
+   "Hungary",
+   "Austria"
+  ]
+ },
+ {
+  "name": "Slovenia",
+  "capital": "Ljubljana",
+  "largestCity": "Ljubljana",
+  "capitalIsLargest": true,
+  "cca2": "si",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Italy",
+   "Austria",
+   "Hungary",
+   "Croatia"
+  ]
+ },
+ {
+  "name": "Spain",
+  "capital": "Madrid",
+  "largestCity": "Madrid",
+  "capitalIsLargest": true,
+  "cca2": "es",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "France",
+   "Andorra",
+   "Portugal"
+  ]
+ },
+ {
+  "name": "Sweden",
+  "capital": "Stockholm",
+  "largestCity": "Stockholm",
+  "capitalIsLargest": true,
+  "cca2": "se",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "neighbors": [
+   "Norway",
+   "Finland",
+   "Denmark"
+  ]
+ },
+ {
+  "name": "Switzerland",
+  "capital": "Bern",
+  "largestCity": "Zürich",
+  "capitalIsLargest": false,
+  "cca2": "ch",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "neighbors": [
+   "Germany",
+   "France",
+   "Italy",
+   "Austria",
+   "Liechtenstein"
+  ],
+  "note": "Switzerland has no official capital; Bern is the de facto capital (the 'federal city' and seat of government). Zürich is the largest city."
+ },
+ {
+  "name": "Ukraine",
+  "capital": "Kyiv",
+  "largestCity": "Kyiv",
+  "capitalIsLargest": true,
+  "cca2": "ua",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "neighbors": [
+   "Belarus",
+   "Poland",
+   "Slovakia",
+   "Hungary",
+   "Romania",
+   "Russia"
+  ]
+ },
+ {
+  "name": "United Kingdom",
+  "capital": "London",
+  "largestCity": "London",
+  "capitalIsLargest": true,
+  "cca2": "gb",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "neighbors": [
+   "Ireland",
+   "France",
+   "Belgium",
+   "Netherlands"
+  ]
+ },
+ {
+  "name": "Vatican City",
+  "capital": "Vatican City",
+  "largestCity": "Vatican City",
+  "capitalIsLargest": true,
+  "cca2": "va",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "neighbors": [
+   "Italy"
+  ],
+  "note": "City-state with no separate city; Vatican City is both the capital and the largest (only) city."
+ },
+ {
+  "name": "Afghanistan",
+  "capital": "Kabul",
+  "largestCity": "Kabul",
+  "capitalIsLargest": true,
+  "cca2": "af",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "neighbors": [
+   "Pakistan",
+   "Iran",
+   "Turkmenistan",
+   "Uzbekistan",
+   "Tajikistan",
+   "China"
+  ]
+ },
+ {
+  "name": "Armenia",
+  "capital": "Yerevan",
+  "largestCity": "Yerevan",
+  "capitalIsLargest": true,
+  "cca2": "am",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Turkey",
+   "Georgia",
+   "Azerbaijan",
+   "Iran"
+  ]
+ },
+ {
+  "name": "Azerbaijan",
+  "capital": "Baku",
+  "largestCity": "Baku",
+  "capitalIsLargest": true,
+  "cca2": "az",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Russia",
+   "Georgia",
+   "Armenia",
+   "Iran",
+   "Turkey"
+  ]
+ },
+ {
+  "name": "Bahrain",
+  "capital": "Manama",
+  "largestCity": "Manama",
+  "capitalIsLargest": true,
+  "cca2": "bh",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Saudi Arabia",
+   "Qatar",
+   "Iran"
+  ]
+ },
+ {
+  "name": "Bangladesh",
+  "capital": "Dhaka",
+  "largestCity": "Dhaka",
+  "capitalIsLargest": true,
+  "cca2": "bd",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "neighbors": [
+   "India",
+   "Myanmar"
+  ]
+ },
+ {
+  "name": "Bhutan",
+  "capital": "Thimphu",
+  "largestCity": "Thimphu",
+  "capitalIsLargest": true,
+  "cca2": "bt",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "neighbors": [
+   "India",
+   "China"
+  ]
+ },
+ {
+  "name": "Brunei",
+  "capital": "Bandar Seri Begawan",
+  "largestCity": "Bandar Seri Begawan",
+  "capitalIsLargest": true,
+  "cca2": "bn",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "Malaysia"
+  ]
+ },
+ {
+  "name": "Cambodia",
+  "capital": "Phnom Penh",
+  "largestCity": "Phnom Penh",
+  "capitalIsLargest": true,
+  "cca2": "kh",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "Thailand",
+   "Laos",
+   "Vietnam"
+  ]
+ },
+ {
+  "name": "China",
+  "capital": "Beijing",
+  "largestCity": "Shanghai",
+  "capitalIsLargest": false,
+  "cca2": "cn",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "neighbors": [
+   "India",
+   "Russia",
+   "Mongolia",
+   "Pakistan",
+   "Nepal",
+   "Kazakhstan"
+  ],
+  "note": "Shanghai is the largest city by urban population; Chongqing is larger only by total administrative area, a province-sized municipality that is largely rural."
+ },
+ {
+  "name": "Cyprus",
+  "capital": "Nicosia",
+  "largestCity": "Nicosia",
+  "capitalIsLargest": true,
+  "cca2": "cy",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Turkey",
+   "Syria",
+   "Lebanon",
+   "Israel"
+  ],
+  "note": "Nicosia is a divided capital, split between the Republic of Cyprus and the internationally unrecognized Turkish Cypriot north."
+ },
+ {
+  "name": "Georgia",
+  "capital": "Tbilisi",
+  "largestCity": "Tbilisi",
+  "capitalIsLargest": true,
+  "cca2": "ge",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Russia",
+   "Turkey",
+   "Armenia",
+   "Azerbaijan"
+  ]
+ },
+ {
+  "name": "India",
+  "capital": "New Delhi",
+  "largestCity": "Mumbai",
+  "capitalIsLargest": false,
+  "cca2": "in",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "neighbors": [
+   "Pakistan",
+   "China",
+   "Nepal",
+   "Bangladesh",
+   "Bhutan",
+   "Myanmar"
+  ],
+  "note": "New Delhi is the capital district within the larger metropolis of Delhi; Mumbai is the largest city proper."
+ },
+ {
+  "name": "Indonesia",
+  "capital": "Jakarta",
+  "largestCity": "Jakarta",
+  "capitalIsLargest": true,
+  "cca2": "id",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "Malaysia",
+   "Timor-Leste",
+   "Papua New Guinea"
+  ],
+  "note": "Jakarta is the de facto capital and largest city; a new capital, Nusantara on Borneo, is under construction and planned to replace it."
+ },
+ {
+  "name": "Iran",
+  "capital": "Tehran",
+  "largestCity": "Tehran",
+  "capitalIsLargest": true,
+  "cca2": "ir",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "neighbors": [
+   "Iraq",
+   "Turkey",
+   "Azerbaijan",
+   "Turkmenistan",
+   "Afghanistan",
+   "Pakistan"
+  ]
+ },
+ {
+  "name": "Iraq",
+  "capital": "Baghdad",
+  "largestCity": "Baghdad",
+  "capitalIsLargest": true,
+  "cca2": "iq",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Turkey",
+   "Iran",
+   "Kuwait",
+   "Saudi Arabia",
+   "Jordan",
+   "Syria"
+  ]
+ },
+ {
+  "name": "Israel",
+  "capital": "Jerusalem",
+  "largestCity": "Jerusalem",
+  "capitalIsLargest": true,
+  "cca2": "il",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Lebanon",
+   "Syria",
+   "Jordan",
+   "Palestine",
+   "Egypt"
+  ],
+  "note": "Jerusalem is proclaimed by Israel as its capital and is its largest city proper; its status is internationally disputed and most foreign embassies are in Tel Aviv."
+ },
+ {
+  "name": "Japan",
+  "capital": "Tokyo",
+  "largestCity": "Tokyo",
+  "capitalIsLargest": true,
+  "cca2": "jp",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "neighbors": [
+   "China",
+   "South Korea",
+   "North Korea",
+   "Russia"
+  ]
+ },
+ {
+  "name": "Jordan",
+  "capital": "Amman",
+  "largestCity": "Amman",
+  "capitalIsLargest": true,
+  "cca2": "jo",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Syria",
+   "Iraq",
+   "Saudi Arabia",
+   "Israel",
+   "Palestine"
+  ]
+ },
+ {
+  "name": "Kazakhstan",
+  "capital": "Astana",
+  "largestCity": "Almaty",
+  "capitalIsLargest": false,
+  "cca2": "kz",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "neighbors": [
+   "Russia",
+   "China",
+   "Kyrgyzstan",
+   "Uzbekistan",
+   "Turkmenistan"
+  ]
+ },
+ {
+  "name": "Kuwait",
+  "capital": "Kuwait City",
+  "largestCity": "Kuwait City",
+  "capitalIsLargest": true,
+  "cca2": "kw",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Iraq",
+   "Saudi Arabia",
+   "Iran"
+  ]
+ },
+ {
+  "name": "Kyrgyzstan",
+  "capital": "Bishkek",
+  "largestCity": "Bishkek",
+  "capitalIsLargest": true,
+  "cca2": "kg",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "neighbors": [
+   "Kazakhstan",
+   "Uzbekistan",
+   "Tajikistan",
+   "China"
+  ]
+ },
+ {
+  "name": "Laos",
+  "capital": "Vientiane",
+  "largestCity": "Vientiane",
+  "capitalIsLargest": true,
+  "cca2": "la",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "Myanmar",
+   "Thailand",
+   "Cambodia",
+   "Vietnam",
+   "China"
+  ]
+ },
+ {
+  "name": "Lebanon",
+  "capital": "Beirut",
+  "largestCity": "Beirut",
+  "capitalIsLargest": true,
+  "cca2": "lb",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Syria",
+   "Israel"
+  ]
+ },
+ {
+  "name": "Malaysia",
+  "capital": "Kuala Lumpur",
+  "largestCity": "Kuala Lumpur",
+  "capitalIsLargest": true,
+  "cca2": "my",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "Thailand",
+   "Indonesia",
+   "Singapore",
+   "Brunei"
+  ],
+  "note": "Kuala Lumpur is the official, royal and legislative capital and largest city; Putrajaya is the administrative and judicial seat."
+ },
+ {
+  "name": "Maldives",
+  "capital": "Malé",
+  "largestCity": "Malé",
+  "capitalIsLargest": true,
+  "cca2": "mv",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "neighbors": [
+   "India",
+   "Sri Lanka"
+  ]
+ },
+ {
+  "name": "Mongolia",
+  "capital": "Ulaanbaatar",
+  "largestCity": "Ulaanbaatar",
+  "capitalIsLargest": true,
+  "cca2": "mn",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "neighbors": [
+   "Russia",
+   "China"
+  ]
+ },
+ {
+  "name": "Myanmar",
+  "capital": "Naypyidaw",
+  "largestCity": "Yangon",
+  "capitalIsLargest": false,
+  "cca2": "mm",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "China",
+   "India",
+   "Bangladesh",
+   "Laos",
+   "Thailand"
+  ],
+  "note": "Capital moved from Yangon to Naypyidaw in 2006; Yangon remains the largest city."
+ },
+ {
+  "name": "Nepal",
+  "capital": "Kathmandu",
+  "largestCity": "Kathmandu",
+  "capitalIsLargest": true,
+  "cca2": "np",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "neighbors": [
+   "India",
+   "China"
+  ]
+ },
+ {
+  "name": "North Korea",
+  "capital": "Pyongyang",
+  "largestCity": "Pyongyang",
+  "capitalIsLargest": true,
+  "cca2": "kp",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "neighbors": [
+   "China",
+   "Russia",
+   "South Korea"
+  ]
+ },
+ {
+  "name": "Oman",
+  "capital": "Muscat",
+  "largestCity": "Muscat",
+  "capitalIsLargest": true,
+  "cca2": "om",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Saudi Arabia",
+   "United Arab Emirates",
+   "Yemen"
+  ]
+ },
+ {
+  "name": "Pakistan",
+  "capital": "Islamabad",
+  "largestCity": "Karachi",
+  "capitalIsLargest": false,
+  "cca2": "pk",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "neighbors": [
+   "India",
+   "Afghanistan",
+   "Iran",
+   "China"
+  ]
+ },
+ {
+  "name": "Palestine",
+  "capital": "East Jerusalem",
+  "largestCity": "Gaza City",
+  "capitalIsLargest": false,
+  "cca2": "ps",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Israel",
+   "Egypt",
+   "Jordan"
+  ],
+  "note": "East Jerusalem is the claimed capital; Ramallah is the de facto administrative seat. Wikipedia's capitals list shows Jerusalem with Ramallah (de facto), and Wikivoyage lists East Jerusalem as capital."
+ },
+ {
+  "name": "Philippines",
+  "capital": "Manila",
+  "largestCity": "Quezon City",
+  "capitalIsLargest": false,
+  "cca2": "ph",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "China",
+   "Vietnam",
+   "Malaysia",
+   "Indonesia"
+  ]
+ },
+ {
+  "name": "Qatar",
+  "capital": "Doha",
+  "largestCity": "Doha",
+  "capitalIsLargest": true,
+  "cca2": "qa",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Saudi Arabia",
+   "Bahrain",
+   "United Arab Emirates"
+  ]
+ },
+ {
+  "name": "Saudi Arabia",
+  "capital": "Riyadh",
+  "largestCity": "Riyadh",
+  "capitalIsLargest": true,
+  "cca2": "sa",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Jordan",
+   "Iraq",
+   "Kuwait",
+   "United Arab Emirates",
+   "Oman",
+   "Yemen"
+  ]
+ },
+ {
+  "name": "Singapore",
+  "capital": "Singapore",
+  "largestCity": "Singapore",
+  "capitalIsLargest": true,
+  "cca2": "sg",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "Malaysia",
+   "Indonesia"
+  ]
+ },
+ {
+  "name": "South Korea",
+  "capital": "Seoul",
+  "largestCity": "Seoul",
+  "capitalIsLargest": true,
+  "cca2": "kr",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "neighbors": [
+   "North Korea",
+   "China",
+   "Japan"
+  ]
+ },
+ {
+  "name": "Sri Lanka",
+  "capital": "Sri Jayawardenepura Kotte",
+  "largestCity": "Colombo",
+  "capitalIsLargest": false,
+  "cca2": "lk",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "neighbors": [
+   "India",
+   "Maldives"
+  ],
+  "note": "Sri Jayawardenepura Kotte is the legislative capital; Colombo, the largest city, is the executive and judicial seat and commercial capital."
+ },
+ {
+  "name": "Syria",
+  "capital": "Damascus",
+  "largestCity": "Damascus",
+  "capitalIsLargest": true,
+  "cca2": "sy",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Turkey",
+   "Iraq",
+   "Jordan",
+   "Lebanon",
+   "Israel",
+   "Palestine"
+  ]
+ },
+ {
+  "name": "Tajikistan",
+  "capital": "Dushanbe",
+  "largestCity": "Dushanbe",
+  "capitalIsLargest": true,
+  "cca2": "tj",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "neighbors": [
+   "Uzbekistan",
+   "Kyrgyzstan",
+   "China",
+   "Afghanistan"
+  ]
+ },
+ {
+  "name": "Thailand",
+  "capital": "Bangkok",
+  "largestCity": "Bangkok",
+  "capitalIsLargest": true,
+  "cca2": "th",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "Myanmar",
+   "Laos",
+   "Cambodia",
+   "Malaysia"
+  ]
+ },
+ {
+  "name": "Timor-Leste",
+  "capital": "Dili",
+  "largestCity": "Dili",
+  "capitalIsLargest": true,
+  "cca2": "tl",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "Indonesia"
+  ]
+ },
+ {
+  "name": "Turkey",
+  "capital": "Ankara",
+  "largestCity": "Istanbul",
+  "capitalIsLargest": false,
+  "cca2": "tr",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Greece",
+   "Bulgaria",
+   "Georgia",
+   "Iran",
+   "Iraq",
+   "Syria"
+  ]
+ },
+ {
+  "name": "Turkmenistan",
+  "capital": "Ashgabat",
+  "largestCity": "Ashgabat",
+  "capitalIsLargest": true,
+  "cca2": "tm",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "neighbors": [
+   "Kazakhstan",
+   "Uzbekistan",
+   "Afghanistan",
+   "Iran"
+  ]
+ },
+ {
+  "name": "United Arab Emirates",
+  "capital": "Abu Dhabi",
+  "largestCity": "Dubai",
+  "capitalIsLargest": false,
+  "cca2": "ae",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Saudi Arabia",
+   "Oman",
+   "Qatar"
+  ]
+ },
+ {
+  "name": "Uzbekistan",
+  "capital": "Tashkent",
+  "largestCity": "Tashkent",
+  "capitalIsLargest": true,
+  "cca2": "uz",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "neighbors": [
+   "Kazakhstan",
+   "Kyrgyzstan",
+   "Tajikistan",
+   "Afghanistan",
+   "Turkmenistan"
+  ]
+ },
+ {
+  "name": "Vietnam",
+  "capital": "Hanoi",
+  "largestCity": "Ho Chi Minh City",
+  "capitalIsLargest": false,
+  "cca2": "vn",
+  "region": "Asia",
+  "subregion": "South-eastern Asia",
+  "neighbors": [
+   "China",
+   "Laos",
+   "Cambodia"
+  ]
+ },
+ {
+  "name": "Yemen",
+  "capital": "Sanaa",
+  "largestCity": "Sanaa",
+  "capitalIsLargest": true,
+  "cca2": "ye",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "neighbors": [
+   "Saudi Arabia",
+   "Oman"
+  ],
+  "note": "Sanaa is the de jure capital; Aden serves as the temporary seat of the internationally recognized government during the civil war."
+ },
+ {
+  "name": "Antigua and Barbuda",
+  "capital": "St. John's",
+  "largestCity": "St. John's",
+  "capitalIsLargest": true,
+  "cca2": "ag",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Saint Kitts and Nevis",
+   "Dominica",
+   "Saint Lucia",
+   "Barbados"
+  ]
+ },
+ {
+  "name": "Bahamas",
+  "capital": "Nassau",
+  "largestCity": "Nassau",
+  "capitalIsLargest": true,
+  "cca2": "bs",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "United States",
+   "Cuba",
+   "Haiti",
+   "Dominican Republic"
+  ]
+ },
+ {
+  "name": "Barbados",
+  "capital": "Bridgetown",
+  "largestCity": "Bridgetown",
+  "capitalIsLargest": true,
+  "cca2": "bb",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Saint Lucia",
+   "Saint Vincent and the Grenadines",
+   "Grenada",
+   "Trinidad and Tobago"
+  ]
+ },
+ {
+  "name": "Belize",
+  "capital": "Belmopan",
+  "largestCity": "Belize City",
+  "capitalIsLargest": false,
+  "cca2": "bz",
+  "region": "North America",
+  "subregion": "Central America",
+  "neighbors": [
+   "Mexico",
+   "Guatemala",
+   "Honduras"
+  ]
+ },
+ {
+  "name": "Canada",
+  "capital": "Ottawa",
+  "largestCity": "Toronto",
+  "capitalIsLargest": false,
+  "cca2": "ca",
+  "region": "North America",
+  "subregion": "Northern America",
+  "neighbors": [
+   "United States"
+  ]
+ },
+ {
+  "name": "Costa Rica",
+  "capital": "San José",
+  "largestCity": "San José",
+  "capitalIsLargest": true,
+  "cca2": "cr",
+  "region": "North America",
+  "subregion": "Central America",
+  "neighbors": [
+   "Nicaragua",
+   "Panama",
+   "Colombia"
+  ]
+ },
+ {
+  "name": "Cuba",
+  "capital": "Havana",
+  "largestCity": "Havana",
+  "capitalIsLargest": true,
+  "cca2": "cu",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "United States",
+   "Bahamas",
+   "Jamaica",
+   "Haiti",
+   "Mexico"
+  ]
+ },
+ {
+  "name": "Dominica",
+  "capital": "Roseau",
+  "largestCity": "Roseau",
+  "capitalIsLargest": true,
+  "cca2": "dm",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Saint Lucia",
+   "Antigua and Barbuda",
+   "Saint Kitts and Nevis"
+  ]
+ },
+ {
+  "name": "Dominican Republic",
+  "capital": "Santo Domingo",
+  "largestCity": "Santo Domingo",
+  "capitalIsLargest": true,
+  "cca2": "do",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Haiti",
+   "Cuba",
+   "Bahamas",
+   "Jamaica"
+  ]
+ },
+ {
+  "name": "El Salvador",
+  "capital": "San Salvador",
+  "largestCity": "San Salvador",
+  "capitalIsLargest": true,
+  "cca2": "sv",
+  "region": "North America",
+  "subregion": "Central America",
+  "neighbors": [
+   "Guatemala",
+   "Honduras",
+   "Nicaragua"
+  ]
+ },
+ {
+  "name": "Grenada",
+  "capital": "St. George's",
+  "largestCity": "St. George's",
+  "capitalIsLargest": true,
+  "cca2": "gd",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Trinidad and Tobago",
+   "Saint Vincent and the Grenadines",
+   "Barbados",
+   "Venezuela"
+  ]
+ },
+ {
+  "name": "Guatemala",
+  "capital": "Guatemala City",
+  "largestCity": "Guatemala City",
+  "capitalIsLargest": true,
+  "cca2": "gt",
+  "region": "North America",
+  "subregion": "Central America",
+  "neighbors": [
+   "Mexico",
+   "Belize",
+   "Honduras",
+   "El Salvador"
+  ]
+ },
+ {
+  "name": "Haiti",
+  "capital": "Port-au-Prince",
+  "largestCity": "Port-au-Prince",
+  "capitalIsLargest": true,
+  "cca2": "ht",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Dominican Republic",
+   "Cuba",
+   "Jamaica",
+   "Bahamas"
+  ]
+ },
+ {
+  "name": "Honduras",
+  "capital": "Tegucigalpa",
+  "largestCity": "Tegucigalpa",
+  "capitalIsLargest": true,
+  "cca2": "hn",
+  "region": "North America",
+  "subregion": "Central America",
+  "neighbors": [
+   "Guatemala",
+   "El Salvador",
+   "Nicaragua",
+   "Belize"
+  ]
+ },
+ {
+  "name": "Jamaica",
+  "capital": "Kingston",
+  "largestCity": "Kingston",
+  "capitalIsLargest": true,
+  "cca2": "jm",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Cuba",
+   "Haiti",
+   "Dominican Republic"
+  ]
+ },
+ {
+  "name": "Mexico",
+  "capital": "Mexico City",
+  "largestCity": "Mexico City",
+  "capitalIsLargest": true,
+  "cca2": "mx",
+  "region": "North America",
+  "subregion": "Central America",
+  "neighbors": [
+   "United States",
+   "Guatemala",
+   "Belize",
+   "Cuba"
+  ]
+ },
+ {
+  "name": "Nicaragua",
+  "capital": "Managua",
+  "largestCity": "Managua",
+  "capitalIsLargest": true,
+  "cca2": "ni",
+  "region": "North America",
+  "subregion": "Central America",
+  "neighbors": [
+   "Honduras",
+   "Costa Rica",
+   "El Salvador",
+   "Colombia"
+  ]
+ },
+ {
+  "name": "Panama",
+  "capital": "Panama City",
+  "largestCity": "Panama City",
+  "capitalIsLargest": true,
+  "cca2": "pa",
+  "region": "North America",
+  "subregion": "Central America",
+  "neighbors": [
+   "Costa Rica",
+   "Colombia"
+  ]
+ },
+ {
+  "name": "Saint Kitts and Nevis",
+  "capital": "Basseterre",
+  "largestCity": "Basseterre",
+  "capitalIsLargest": true,
+  "cca2": "kn",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Antigua and Barbuda",
+   "Saint Lucia",
+   "Dominica",
+   "Barbados"
+  ]
+ },
+ {
+  "name": "Saint Lucia",
+  "capital": "Castries",
+  "largestCity": "Castries",
+  "capitalIsLargest": true,
+  "cca2": "lc",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Barbados",
+   "Saint Vincent and the Grenadines",
+   "Dominica",
+   "Antigua and Barbuda"
+  ]
+ },
+ {
+  "name": "Saint Vincent and the Grenadines",
+  "capital": "Kingstown",
+  "largestCity": "Kingstown",
+  "capitalIsLargest": true,
+  "cca2": "vc",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Saint Lucia",
+   "Barbados",
+   "Grenada",
+   "Trinidad and Tobago"
+  ]
+ },
+ {
+  "name": "Trinidad and Tobago",
+  "capital": "Port of Spain",
+  "largestCity": "Chaguanas",
+  "capitalIsLargest": false,
+  "cca2": "tt",
+  "region": "North America",
+  "subregion": "Caribbean",
+  "neighbors": [
+   "Venezuela",
+   "Grenada",
+   "Barbados",
+   "Saint Vincent and the Grenadines",
+   "Guyana"
+  ],
+  "note": "Largest by city proper is Chaguanas (83,516 in the 2011 census via CityPopulation/Wikivoyage), ahead of San Fernando (48,838) and Port of Spain proper (37,074); Port of Spain is larger only by urban/metro area."
+ },
+ {
+  "name": "United States",
+  "capital": "Washington, D.C.",
+  "largestCity": "New York City",
+  "capitalIsLargest": false,
+  "cca2": "us",
+  "region": "North America",
+  "subregion": "Northern America",
+  "neighbors": [
+   "Canada",
+   "Mexico",
+   "Cuba",
+   "Bahamas"
+  ]
+ },
+ {
+  "name": "Argentina",
+  "capital": "Buenos Aires",
+  "largestCity": "Buenos Aires",
+  "capitalIsLargest": true,
+  "cca2": "ar",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Chile",
+   "Bolivia",
+   "Paraguay",
+   "Brazil",
+   "Uruguay"
+  ]
+ },
+ {
+  "name": "Bolivia",
+  "capital": "Sucre",
+  "largestCity": "Santa Cruz de la Sierra",
+  "capitalIsLargest": false,
+  "cca2": "bo",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Brazil",
+   "Paraguay",
+   "Argentina",
+   "Chile",
+   "Peru"
+  ],
+  "note": "Sucre is the constitutional capital (and seat of the judiciary); La Paz is the seat of government, hosting the executive and legislative branches. Largest city is Santa Cruz de la Sierra."
+ },
+ {
+  "name": "Brazil",
+  "capital": "Brasília",
+  "largestCity": "São Paulo",
+  "capitalIsLargest": false,
+  "cca2": "br",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Argentina",
+   "Bolivia",
+   "Peru",
+   "Colombia",
+   "Venezuela",
+   "Paraguay"
+  ]
+ },
+ {
+  "name": "Chile",
+  "capital": "Santiago",
+  "largestCity": "Santiago",
+  "capitalIsLargest": true,
+  "cca2": "cl",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Argentina",
+   "Bolivia",
+   "Peru"
+  ],
+  "note": "Santiago is capital and largest city; the National Congress meets in Valparaíso, the legislative seat."
+ },
+ {
+  "name": "Colombia",
+  "capital": "Bogotá",
+  "largestCity": "Bogotá",
+  "capitalIsLargest": true,
+  "cca2": "co",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Panama",
+   "Venezuela",
+   "Brazil",
+   "Ecuador",
+   "Peru"
+  ]
+ },
+ {
+  "name": "Ecuador",
+  "capital": "Quito",
+  "largestCity": "Guayaquil",
+  "capitalIsLargest": false,
+  "cca2": "ec",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Colombia",
+   "Peru",
+   "Costa Rica"
+  ]
+ },
+ {
+  "name": "Guyana",
+  "capital": "Georgetown",
+  "largestCity": "Georgetown",
+  "capitalIsLargest": true,
+  "cca2": "gy",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Venezuela",
+   "Brazil",
+   "Suriname"
+  ]
+ },
+ {
+  "name": "Paraguay",
+  "capital": "Asunción",
+  "largestCity": "Asunción",
+  "capitalIsLargest": true,
+  "cca2": "py",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Argentina",
+   "Bolivia",
+   "Brazil"
+  ]
+ },
+ {
+  "name": "Peru",
+  "capital": "Lima",
+  "largestCity": "Lima",
+  "capitalIsLargest": true,
+  "cca2": "pe",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Ecuador",
+   "Colombia",
+   "Brazil",
+   "Bolivia",
+   "Chile"
+  ]
+ },
+ {
+  "name": "Suriname",
+  "capital": "Paramaribo",
+  "largestCity": "Paramaribo",
+  "capitalIsLargest": true,
+  "cca2": "sr",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Guyana",
+   "Brazil",
+   "Venezuela"
+  ]
+ },
+ {
+  "name": "Uruguay",
+  "capital": "Montevideo",
+  "largestCity": "Montevideo",
+  "capitalIsLargest": true,
+  "cca2": "uy",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Argentina",
+   "Brazil",
+   "Paraguay"
+  ]
+ },
+ {
+  "name": "Venezuela",
+  "capital": "Caracas",
+  "largestCity": "Caracas",
+  "capitalIsLargest": true,
+  "cca2": "ve",
+  "region": "South America",
+  "subregion": "South America",
+  "neighbors": [
+   "Colombia",
+   "Brazil",
+   "Guyana",
+   "Trinidad and Tobago"
+  ]
+ },
+ {
+  "name": "Australia",
+  "capital": "Canberra",
+  "largestCity": "Sydney",
+  "capitalIsLargest": false,
+  "cca2": "au",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "neighbors": [
+   "Indonesia",
+   "Papua New Guinea",
+   "New Zealand",
+   "Timor-Leste"
+  ]
+ },
+ {
+  "name": "Fiji",
+  "capital": "Suva",
+  "largestCity": "Suva",
+  "capitalIsLargest": true,
+  "cca2": "fj",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "neighbors": [
+   "Tuvalu",
+   "Vanuatu",
+   "Solomon Islands",
+   "Tonga"
+  ]
+ },
+ {
+  "name": "Kiribati",
+  "capital": "Tarawa",
+  "largestCity": "Tarawa",
+  "capitalIsLargest": true,
+  "cca2": "ki",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "neighbors": [
+   "Nauru",
+   "Tuvalu",
+   "Marshall Islands",
+   "Fiji"
+  ],
+  "note": "The capital settlement is South Tarawa, on the atoll of Tarawa; Wikipedia's List of national capitals lists it as South Tarawa. Betio, listed as largest in the Wikivoyage city-proper table, is a settlement within South Tarawa."
+ },
+ {
+  "name": "Marshall Islands",
+  "capital": "Majuro",
+  "largestCity": "Majuro",
+  "capitalIsLargest": true,
+  "cca2": "mh",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "neighbors": [
+   "Kiribati",
+   "Micronesia",
+   "Nauru"
+  ]
+ },
+ {
+  "name": "Micronesia",
+  "capital": "Palikir",
+  "largestCity": "Weno",
+  "capitalIsLargest": false,
+  "cca2": "fm",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "neighbors": [
+   "Palau",
+   "Marshall Islands",
+   "Papua New Guinea",
+   "Nauru"
+  ]
+ },
+ {
+  "name": "Nauru",
+  "capital": "Yaren (de facto)",
+  "largestCity": "Denigomodu",
+  "capitalIsLargest": false,
+  "cca2": "nr",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "neighbors": [
+   "Kiribati",
+   "Marshall Islands",
+   "Australia",
+   "Tuvalu"
+  ],
+  "note": "Nauru has no official capital and no cities; Yaren is the de facto capital as the district containing the government offices and parliament (Wikipedia List of national capitals: 'Yaren (de facto)'). Denigomodu is the largest/most populous district (1,874 in the 2021 census, vs 803 for Yaren) and is listed as 'Largest city' in Wikipedia's Nauru infobox."
+ },
+ {
+  "name": "New Zealand",
+  "capital": "Wellington",
+  "largestCity": "Auckland",
+  "capitalIsLargest": false,
+  "cca2": "nz",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "neighbors": [
+   "Australia",
+   "Fiji",
+   "Tonga",
+   "Samoa"
+  ]
+ },
+ {
+  "name": "Palau",
+  "capital": "Ngerulmud",
+  "largestCity": "Koror",
+  "capitalIsLargest": false,
+  "cca2": "pw",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "neighbors": [
+   "Micronesia",
+   "Philippines",
+   "Indonesia",
+   "Papua New Guinea"
+  ],
+  "note": "Ngerulmud is the seat of government in Melekeok State on Babeldaob, capital since October 2006; Koror is the former capital and largest city."
+ },
+ {
+  "name": "Papua New Guinea",
+  "capital": "Port Moresby",
+  "largestCity": "Port Moresby",
+  "capitalIsLargest": true,
+  "cca2": "pg",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "neighbors": [
+   "Indonesia",
+   "Australia",
+   "Solomon Islands"
+  ]
+ },
+ {
+  "name": "Samoa",
+  "capital": "Apia",
+  "largestCity": "Apia",
+  "capitalIsLargest": true,
+  "cca2": "ws",
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "neighbors": [
+   "Tonga",
+   "Tuvalu",
+   "Fiji"
+  ]
+ },
+ {
+  "name": "Solomon Islands",
+  "capital": "Honiara",
+  "largestCity": "Honiara",
+  "capitalIsLargest": true,
+  "cca2": "sb",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "neighbors": [
+   "Papua New Guinea",
+   "Vanuatu",
+   "Australia",
+   "Fiji"
+  ]
+ },
+ {
+  "name": "Tonga",
+  "capital": "Nukuʻalofa",
+  "largestCity": "Nukuʻalofa",
+  "capitalIsLargest": true,
+  "cca2": "to",
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "neighbors": [
+   "Fiji",
+   "Samoa",
+   "Tuvalu",
+   "New Zealand"
+  ]
+ },
+ {
+  "name": "Tuvalu",
+  "capital": "Funafuti",
+  "largestCity": "Funafuti",
+  "capitalIsLargest": true,
+  "cca2": "tv",
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "neighbors": [
+   "Fiji",
+   "Kiribati",
+   "Samoa",
+   "Solomon Islands"
+  ],
+  "note": "Funafuti is an atoll; the village of Vaiaku, within Funafuti, is the de facto seat of government containing the major government offices (per Wikipedia List of national capitals)."
+ },
+ {
+  "name": "Vanuatu",
+  "capital": "Port Vila",
+  "largestCity": "Port Vila",
+  "capitalIsLargest": true,
+  "cca2": "vu",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "neighbors": [
+   "Fiji",
+   "Solomon Islands",
+   "Australia"
+  ]
+ }
+]
