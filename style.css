@@ -42,6 +42,7 @@ button { color:inherit; -webkit-tap-highlight-color:transparent; }
 .home-headline b { color:var(--orange); }
 .home-tagline { grid-column:1/-1; margin:0; color:var(--muted); font-size:16px; }
 .bank-picker { grid-column:1/-1; }
+.bank-section { margin:14px 0 2px; }
 .bank-chips { gap:6px; }
 .bank-chip small { opacity:.7; font-weight:600; }
 .bank-note { margin:6px 0 0; color:var(--muted); font-size:12px; }

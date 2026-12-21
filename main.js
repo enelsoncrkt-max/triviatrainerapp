@@ -421,7 +421,7 @@ function home() {
   const steps = [
     { key: 'canon', title: 'The Canon', detail: 'Study one list, one card at a time', icon: 'book', go: 'todayCanon' },
     { key: 'misses', title: 'Miss Deck', detail: 'Review your missed questions · ~4 min', icon: 'drills', go: 'todayMisses' },
-    { key: 'pavlov', title: 'Pavlov Sprint', detail: 'One hint, four seconds. No thinking.', icon: 'timer', go: 'todayPavlov' },
+    { key: 'pavlov', title: 'Pavlov Sprint', detail: `One hint, four seconds. No thinking. · ${LEVELS[store.level]}`, icon: 'timer', go: 'todayPavlov' },
   ];
   const doneCount = steps.filter((step) => daily.steps[step.key]).length;
   const firstTodo = steps.find((step) => !daily.steps[step.key]);
@@ -442,9 +442,7 @@ function home() {
   show(`<header class="home-top"><div class="brand-title"><img class="home-badge" src="assets/sampson-badge.png" alt="Sampson, the Trivia Trainer badge"><span class="brand-title-text">Trivia <span>Trainer</span></span></div>
       <div class="home-tools"><div class="streak-chip"><span class="flame">♨</span>${store.streak.count ? `${store.streak.count}-day streak` : 'Start a streak'}</div>
       <label class="level-chip"><span>Level:</span><select id="levelSelect" aria-label="Difficulty">${LEVELS.map((level, i) => `<option value="${i}" ${store.level === i ? 'selected' : ''}>${level}</option>`).join('')}</select><span>▾</span></label></div>
-      <p class="home-headline">Know everything about everything. Train like the <b>champions</b> train.</p>
-      <p class="home-tagline">Train like the <b>best players</b> train.</p>
-      <div class="bank-picker"><div class="level-chips bank-chips"><button class="level-chip-option ${store.banks.length === BANK_RANGES.length ? 'selected' : ''}" id="bankAll">All</button>${bankChips}</div><p class="bank-note">Pick a bank and master it — or add banks together.</p></div>
+      <p class="home-headline">Train like the <b>champions</b> train.</p>
     </header>
     ${championQuote('home')}
     <section class="today-card"><div class="today-head"><span>TODAY’S TRAINING</span><b>${doneCount} of 3 done</b></div>
@@ -454,6 +452,9 @@ function home() {
         return `<button class="today-row ${done ? 'is-done' : ''} ${isNext ? 'is-next' : ''}" data-go="${step.go}"><span class="step-number">${i + 1}</span><span class="step-check">${done ? icon('check', 17) : ''}</span><span class="today-label"><b>${step.title}</b><small>${step.detail}</small></span>${step.key === 'misses' ? '<span class="start-link">Start ›</span>' : isNext ? '<span class="next-pill">NEXT</span>' : ''}<span class="today-chevron">›</span></button>`;
       }).join('')}
       ${doneCount === 3 ? '<div class="loop-complete">Today’s loop is complete. Nice work.</div>' : ''}
+    </section>
+    <section class="bank-section"><div class="section-label-row"><h2>QUESTION BANKS</h2></div>
+      <div class="bank-picker"><div class="level-chips bank-chips"><button class="level-chip-option ${store.banks.length === BANK_RANGES.length ? 'selected' : ''}" id="bankAll">All</button>${bankChips}</div><p class="bank-note">Pick a bank and master it — or add banks together.</p></div>
     </section>
     <section class="home-tools-section"><div class="section-label-row"><h2>YOUR TOOLS</h2></div><div class="tool-list">
       <button class="tool-row" data-go="misses"><span class="tool-icon">${icon('drills', 20)}</span><span><b>Miss Deck</b><small>Every question you miss becomes a flashcard until you own it.</small></span>${icon('arrow', 17)}</button>
@@ -471,7 +472,7 @@ function home() {
     category,
   });
   const picker = document.getElementById('levelSelect');
-  if (picker) picker.onchange = () => { store.level = Number(picker.value); save(); };
+  if (picker) picker.onchange = () => { store.level = Number(picker.value); save(); home(); };
   app.querySelectorAll('[data-bank]').forEach((chip) => (chip.onclick = () => {
     const bank = Number(chip.dataset.bank);
     store.banks = store.banks.includes(bank) ? store.banks.filter((i) => i !== bank) : [...store.banks, bank].sort((a, b) => a - b);
@@ -774,15 +775,26 @@ function misses(categoryIndex = null) {
   });
 }
 
-function pavlovItems() {
-  const bankTriggers = bankPool((q) => q.f === 'P').map((q) => ({ ...q, prompt: q.q, source: 'Pavlov Sprint' }));
-  const categoryMap = [3, 1, 2, 0, 1, 1, 1, 0, 1, 2, 1, 4];
-  const extra = TRIGGERS.map(([prompt, answer], i) => {
-    const c = categoryMap[i];
-    const wrong = shuffle(BANK.filter((q) => q.c === c).flatMap((q) => [q.a, ...q.w]).filter((choice) => choice !== answer));
-    return { q: `“${prompt}”`, prompt: `“${prompt}”`, a: answer, w: [...new Set(wrong)].slice(0, 3), c, missId: `pavlov:${prompt}`, source: 'Pavlov Sprint', f: 'P' };
-  });
-  return [...bankTriggers, ...extra].map((q) => ({ ...q, prompt: q.prompt || q.q }));
+function pavlovItems(categoryIndex = null) {
+  // Level drives Pavlov Sprint: triggers (f:'P') at the selected level,
+  // from the selected banks. Fallback if that pool can't fill a
+  // 10-question round: widen to all banks at the same level — levels
+  // never mix to fill a round (smallest level pool, Trivia PhD, is 25,
+  // so this always fills). Category focus rounds then top up with
+  // same-level questions from other categories, after the category's
+  // own (College has only 3-9 triggers per category). The 12 extra
+  // TRIGGERS phrases carry no level tag, so they sit out level-filtered
+  // rounds rather than being guessed into a level.
+  const atLevel = (q) => q.f === 'P' && q.l === store.level && (categoryIndex === null || q.c === categoryIndex);
+  let primary = bankRows().filter(atLevel);
+  if (primary.length < 10) primary = BANK.filter(atLevel);
+  let fill = [];
+  if (primary.length < 10) {
+    const used = new Set(primary.map((q) => q.id));
+    fill = BANK.filter((q) => q.f === 'P' && q.l === store.level && !used.has(q.id));
+  }
+  const dress = (q) => ({ ...q, prompt: q.q, source: 'Pavlov Sprint' });
+  return { primary: primary.map(dress), fill: fill.map(dress) };
 }
 
 function pavlov(categoryIndex = null, startNow = false) {
@@ -792,8 +804,8 @@ function pavlov(categoryIndex = null, startNow = false) {
     bind({ startSprint: () => { store.pavlovGateSeen = true; save(); pavlov(categoryIndex, true); } });
     return;
   }
-  const questionPool = pavlovItems().filter((q) => categoryIndex === null || q.c === categoryIndex);
-  const questions = shuffle(questionPool).slice(0, 10);
+  const { primary, fill } = pavlovItems(categoryIndex);
+  const questions = [...shuffle(primary), ...shuffle(fill)].slice(0, 10);
   let index = 0, streak = 0, averageTimes = [], finished = false;
   const next = () => {
     if (index >= questions.length) {
