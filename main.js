@@ -858,7 +858,7 @@ function buzzer() {
     if (index >= rounds.length) return resultScreen('Buzzer Trainer', `<div class="result-number">${store.buzzerStats.bestMs ?? '—'}<small>${store.buzzerStats.bestMs === null ? '' : ' ms'}</small></div><p>best reaction · ${store.buzzerStats.correct}/${store.buzzerStats.total} correct overall</p>`, buzzer, 'drills');
     const clue = rounds[index];
     const q = { q: clue.clues.join(' '), a: clue.answer, w: clue.w, c: clue.c, missId: `buzzer:${clue.id}`, source: 'Buzzer Trainer' };
-    let revealed = 1, buzzed = false, done = false, start = performance.now();
+    let revealed = 1, buzzed = false, done = false, start = performance.now(), optionOrder = null;
     const clueWords = () => `${clue.clues.slice(0, revealed).map((text) => `<span class="read-text">${escapeHTML(text)}</span>`).join(' ')}<i class="reading-caret"></i>${clue.clues.slice(revealed).map((text) => `<span class="incoming-text">${escapeHTML(text)}</span>`).join(' ')}`;
     const renderWords = () => { const node = document.getElementById('clueReading'); if (node) node.innerHTML = clueWords(); };
     const averageBuzz = store.buzzerStats.buzzCount ? Math.round(store.buzzerStats.buzzTotalMs / store.buzzerStats.buzzCount) : null;
@@ -890,7 +890,7 @@ function buzzer() {
       if (message) message.textContent = noBuzz ? `No buzz · answer: ${q.a}` : `${correct ? 'Correct' : `Answer: ${q.a}`} · ${store.buzzerStats.lastMs} ms`;
       const optionWrap = document.getElementById('buzzerOptions');
       if (optionWrap && !noBuzz) {
-        optionWrap.innerHTML = shuffle([q.a, ...q.w]).map((option) => `<button class="answer-option ${option === q.a ? 'correct-answer' : option === choice ? 'wrong-answer' : ''}" disabled>${escapeHTML(option)}</button>`).join('');
+        optionWrap.innerHTML = (optionOrder || [q.a, ...q.w]).map((option) => `<button class="answer-option ${option === q.a ? 'correct-answer' : option === choice ? 'wrong-answer' : ''}" disabled>${escapeHTML(option)}</button>`).join('');
       }
       if (buzzButton) buzzButton.disabled = true;
       const strip = document.querySelector('.buzzer-stats');
@@ -915,7 +915,8 @@ function buzzer() {
       buzzButton.disabled = true;
       area.hidden = false;
       document.getElementById('buzzMessage').textContent = `Buzzed in ${reaction} ms · 5 seconds to answer`;
-      document.getElementById('buzzerOptions').innerHTML = shuffle([q.a, ...q.w]).map((option) => `<button class="answer-option" data-buzz-answer="${escapeHTML(option)}">${escapeHTML(option)}</button>`).join('');
+      optionOrder = shuffle([q.a, ...q.w]);
+      document.getElementById('buzzerOptions').innerHTML = optionOrder.map((option) => `<button class="answer-option" data-buzz-answer="${escapeHTML(option)}">${escapeHTML(option)}</button>`).join('');
       const startAnswer = performance.now();
       app.querySelectorAll('[data-buzz-answer]').forEach((button) => (button.onclick = () => finish(button.dataset.buzzAnswer)));
       timerId = setInterval(() => {

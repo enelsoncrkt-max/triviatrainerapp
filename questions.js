@@ -4384,54 +4384,6 @@ export const CANON_COURSES = [
     "category": 3,
     "entries": [
       {
-        "id": "novel-1",
-        "front": "Don Quixote",
-        "answer": "Miguel de Cervantes",
-        "date": "1605",
-        "meta": "Classic novel",
-        "detail": "A deluded Spanish gentleman sets out as a knight-errant with his squire Sancho Panza."
-      },
-      {
-        "id": "novel-2",
-        "front": "Robinson Crusoe",
-        "answer": "Daniel Defoe",
-        "date": "1719",
-        "meta": "Classic novel",
-        "detail": "A shipwrecked sailor survives alone on a desert island for 28 years."
-      },
-      {
-        "id": "novel-3",
-        "front": "Gulliver's Travels",
-        "answer": "Jonathan Swift",
-        "date": "1726",
-        "meta": "Classic novel",
-        "detail": "Lemuel Gulliver is shipwrecked in Lilliput, a land of tiny people, in this satire."
-      },
-      {
-        "id": "novel-4",
-        "front": "Dream of the Red Chamber",
-        "answer": "Cao Xueqin",
-        "date": "1792",
-        "meta": "Classic novel",
-        "detail": "One of China's Four Great Classical Novels, it follows the decline of the Jia family."
-      },
-      {
-        "id": "novel-5",
-        "front": "Pride and Prejudice",
-        "answer": "Jane Austen",
-        "date": "1813",
-        "meta": "Classic novel",
-        "detail": "Elizabeth Bennet spars with the proud Mr. Darcy in Regency England."
-      },
-      {
-        "id": "novel-6",
-        "front": "Frankenstein",
-        "answer": "Mary Shelley",
-        "date": "1818",
-        "meta": "Classic novel",
-        "detail": "Mary Shelley began it at 18 after a famous ghost-story contest at Lake Geneva."
-      },
-      {
         "id": "novel-7",
         "front": "Oliver Twist",
         "answer": "Charles Dickens",
@@ -4439,7 +4391,7 @@ export const CANON_COURSES = [
         "meta": "Classic novel",
         "detail": "An orphan boy in a workhouse famously asks: \"Please, sir, I want some more.\""
       },
-      {
+{
         "id": "novel-8",
         "front": "The Three Musketeers",
         "answer": "Alexandre Dumas",
@@ -4447,47 +4399,7 @@ export const CANON_COURSES = [
         "meta": "Classic novel",
         "detail": "D'Artagnan joins Athos, Porthos and Aramis — \"All for one, and one for all.\""
       },
-      {
-        "id": "novel-9",
-        "front": "The Count of Monte Cristo",
-        "answer": "Alexandre Dumas",
-        "date": "1844",
-        "meta": "Classic novel",
-        "detail": "Edmond Dantès escapes from prison and plots revenge on the men who framed him."
-      },
-      {
-        "id": "novel-10",
-        "front": "Jane Eyre",
-        "answer": "Charlotte Brontë",
-        "date": "1847",
-        "meta": "Classic novel",
-        "detail": "An orphaned governess falls for Mr. Rochester, who keeps a secret in his attic."
-      },
-      {
-        "id": "novel-11",
-        "front": "Wuthering Heights",
-        "answer": "Emily Brontë",
-        "date": "1847",
-        "meta": "Classic novel",
-        "detail": "Heathcliff and Catherine's obsessive love haunts two families on the Yorkshire moors."
-      },
-      {
-        "id": "novel-12",
-        "front": "Moby-Dick",
-        "answer": "Herman Melville",
-        "date": "1851",
-        "meta": "Classic novel",
-        "detail": "Captain Ahab hunts the white whale in this American classic."
-      },
-      {
-        "id": "novel-13",
-        "front": "Madame Bovary",
-        "answer": "Gustave Flaubert",
-        "date": "1857",
-        "meta": "Classic novel",
-        "detail": "Emma Bovary's unhappy marriage and affairs end in ruin in provincial France."
-      },
-      {
+{
         "id": "novel-14",
         "front": "A Tale of Two Cities",
         "answer": "Charles Dickens",
@@ -4495,31 +4407,7 @@ export const CANON_COURSES = [
         "meta": "Classic novel",
         "detail": "Set in London and Paris around the French Revolution; it opens \"It was the best of times, it was the worst of times.\""
       },
-      {
-        "id": "novel-15",
-        "front": "Great Expectations",
-        "answer": "Charles Dickens",
-        "date": "1861",
-        "meta": "Classic novel",
-        "detail": "The orphan Pip receives a mysterious fortune from an unknown benefactor."
-      },
-      {
-        "id": "novel-16",
-        "front": "Les Misérables",
-        "answer": "Victor Hugo",
-        "date": "1862",
-        "meta": "Classic novel",
-        "detail": "Ex-convict Jean Valjean is pursued for decades by the policeman Javert."
-      },
-      {
-        "id": "novel-17",
-        "front": "Alice's Adventures in Wonderland",
-        "answer": "Lewis Carroll",
-        "date": "1865",
-        "meta": "Classic novel",
-        "detail": "Alice falls down a rabbit hole into Wonderland and meets the Mad Hatter and the Cheshire Cat."
-      },
-      {
+{
         "id": "novel-18",
         "front": "Crime and Punishment",
         "answer": "Fyodor Dostoyevsky",
@@ -4527,7 +4415,7 @@ export const CANON_COURSES = [
         "meta": "Classic novel",
         "detail": "Raskolnikov murders a pawnbroker in St. Petersburg and is tormented by guilt."
       },
-      {
+{
         "id": "novel-19",
         "front": "War and Peace",
         "answer": "Leo Tolstoy",
@@ -4535,79 +4423,7 @@ export const CANON_COURSES = [
         "meta": "Classic novel",
         "detail": "Russian aristocratic families live through Napoleon's invasion of Russia in 1812."
       },
-      {
-        "id": "novel-20",
-        "front": "Anna Karenina",
-        "answer": "Leo Tolstoy",
-        "date": "1877",
-        "meta": "Classic novel",
-        "detail": "Anna Karenina leaves her husband for Count Vronsky, with tragic results."
-      },
-      {
-        "id": "novel-21",
-        "front": "The Brothers Karamazov",
-        "answer": "Fyodor Dostoyevsky",
-        "date": "1880",
-        "meta": "Classic novel",
-        "detail": "Three brothers are drawn into the murder of their father in this philosophical novel."
-      },
-      {
-        "id": "novel-22",
-        "front": "Treasure Island",
-        "answer": "Robert Louis Stevenson",
-        "date": "1883",
-        "meta": "Classic novel",
-        "detail": "Young Jim Hawkins finds a treasure map and sails with Long John Silver."
-      },
-      {
-        "id": "novel-23",
-        "front": "Adventures of Huckleberry Finn",
-        "answer": "Mark Twain",
-        "date": "1884",
-        "meta": "Classic novel",
-        "detail": "Huck Finn rafts down the Mississippi River with the runaway slave Jim."
-      },
-      {
-        "id": "novel-24",
-        "front": "The Picture of Dorian Gray",
-        "answer": "Oscar Wilde",
-        "date": "1890",
-        "meta": "Classic novel",
-        "detail": "Dorian Gray stays young while his portrait ages — Oscar Wilde's only novel."
-      },
-      {
-        "id": "novel-25",
-        "front": "Dracula",
-        "answer": "Bram Stoker",
-        "date": "1897",
-        "meta": "Classic novel",
-        "detail": "Count Dracula travels from Transylvania to England; the story is told in letters and diary entries."
-      },
-      {
-        "id": "novel-26",
-        "front": "Ulysses",
-        "answer": "James Joyce",
-        "date": "1922",
-        "meta": "Classic novel",
-        "detail": "Leopold Bloom wanders Dublin over a single day, June 16, 1904, in this modernist epic."
-      },
-      {
-        "id": "novel-27",
-        "front": "The Great Gatsby",
-        "answer": "F. Scott Fitzgerald",
-        "date": "1925",
-        "meta": "Classic novel",
-        "detail": "Narrator Nick Carraway watches millionaire Jay Gatsby pursue Daisy Buchanan in the Jazz Age."
-      },
-      {
-        "id": "novel-28",
-        "front": "Brave New World",
-        "answer": "Aldous Huxley",
-        "date": "1932",
-        "meta": "Classic novel",
-        "detail": "A future society is engineered for stability and pleasure in this dystopian classic."
-      },
-      {
+{
         "id": "novel-29",
         "front": "The Hobbit",
         "answer": "J. R. R. Tolkien",
@@ -4615,15 +4431,7 @@ export const CANON_COURSES = [
         "meta": "Classic novel",
         "detail": "Bilbo Baggins joins Gandalf and thirteen dwarves to reclaim treasure guarded by the dragon Smaug."
       },
-      {
-        "id": "novel-30",
-        "front": "The Stranger",
-        "answer": "Albert Camus",
-        "date": "1942",
-        "meta": "Classic novel",
-        "detail": "Meursault, an indifferent clerk in Algiers, kills a man on a beach and faces trial."
-      },
-      {
+{
         "id": "novel-31",
         "front": "Animal Farm",
         "answer": "George Orwell",
@@ -4631,31 +4439,191 @@ export const CANON_COURSES = [
         "meta": "Classic novel",
         "detail": "Farm animals overthrow their human owner in this allegory of the Russian Revolution."
       },
-      {
-        "id": "novel-32",
-        "front": "Nineteen Eighty-Four",
-        "answer": "George Orwell",
-        "date": "1949",
+{
+        "id": "novel-1",
+        "front": "Don Quixote",
+        "answer": "Miguel de Cervantes",
+        "date": "1605",
         "meta": "Classic novel",
-        "detail": "Winston Smith lives under the watchful eye of Big Brother in totalitarian Oceania."
+        "detail": "A deluded Spanish gentleman sets out as a knight-errant with his squire Sancho Panza."
       },
-      {
-        "id": "novel-33",
-        "front": "The Catcher in the Rye",
-        "answer": "J. D. Salinger",
-        "date": "1951",
+{
+        "id": "novel-2",
+        "front": "Robinson Crusoe",
+        "answer": "Daniel Defoe",
+        "date": "1719",
         "meta": "Classic novel",
-        "detail": "Teenager Holden Caulfield wanders New York after being expelled from prep school."
+        "detail": "A shipwrecked sailor survives alone on a desert island for 28 years."
       },
-      {
-        "id": "novel-34",
-        "front": "The Old Man and the Sea",
-        "answer": "Ernest Hemingway",
-        "date": "1952",
+{
+        "id": "novel-3",
+        "front": "Gulliver's Travels",
+        "answer": "Jonathan Swift",
+        "date": "1726",
         "meta": "Classic novel",
-        "detail": "An aging Cuban fisherman struggles for days with a giant marlin."
+        "detail": "Lemuel Gulliver is shipwrecked in Lilliput, a land of tiny people, in this satire."
       },
-      {
+{
+        "id": "novel-4",
+        "front": "Dream of the Red Chamber",
+        "answer": "Cao Xueqin",
+        "date": "1792",
+        "meta": "Classic novel",
+        "detail": "One of China's Four Great Classical Novels, it follows the decline of the Jia family."
+      },
+{
+        "id": "novel-5",
+        "front": "Pride and Prejudice",
+        "answer": "Jane Austen",
+        "date": "1813",
+        "meta": "Classic novel",
+        "detail": "Elizabeth Bennet spars with the proud Mr. Darcy in Regency England."
+      },
+{
+        "id": "novel-6",
+        "front": "Frankenstein",
+        "answer": "Mary Shelley",
+        "date": "1818",
+        "meta": "Classic novel",
+        "detail": "Mary Shelley began it at 18 after a famous ghost-story contest at Lake Geneva."
+      },
+{
+        "id": "novel-15",
+        "front": "Great Expectations",
+        "answer": "Charles Dickens",
+        "date": "1861",
+        "meta": "Classic novel",
+        "detail": "The orphan Pip receives a mysterious fortune from an unknown benefactor."
+      },
+{
+        "id": "novel-9",
+        "front": "The Count of Monte Cristo",
+        "answer": "Alexandre Dumas",
+        "date": "1844",
+        "meta": "Classic novel",
+        "detail": "Edmond Dantès escapes from prison and plots revenge on the men who framed him."
+      },
+{
+        "id": "novel-10",
+        "front": "Jane Eyre",
+        "answer": "Charlotte Brontë",
+        "date": "1847",
+        "meta": "Classic novel",
+        "detail": "An orphaned governess falls for Mr. Rochester, who keeps a secret in his attic."
+      },
+{
+        "id": "novel-11",
+        "front": "Wuthering Heights",
+        "answer": "Emily Brontë",
+        "date": "1847",
+        "meta": "Classic novel",
+        "detail": "Heathcliff and Catherine's obsessive love haunts two families on the Yorkshire moors."
+      },
+{
+        "id": "novel-12",
+        "front": "Moby-Dick",
+        "answer": "Herman Melville",
+        "date": "1851",
+        "meta": "Classic novel",
+        "detail": "Captain Ahab hunts the white whale in this American classic."
+      },
+{
+        "id": "novel-13",
+        "front": "Madame Bovary",
+        "answer": "Gustave Flaubert",
+        "date": "1857",
+        "meta": "Classic novel",
+        "detail": "Emma Bovary's unhappy marriage and affairs end in ruin in provincial France."
+      },
+{
+        "id": "novel-16",
+        "front": "Les Misérables",
+        "answer": "Victor Hugo",
+        "date": "1862",
+        "meta": "Classic novel",
+        "detail": "Ex-convict Jean Valjean is pursued for decades by the policeman Javert."
+      },
+{
+        "id": "novel-17",
+        "front": "Alice's Adventures in Wonderland",
+        "answer": "Lewis Carroll",
+        "date": "1865",
+        "meta": "Classic novel",
+        "detail": "Alice falls down a rabbit hole into Wonderland and meets the Mad Hatter and the Cheshire Cat."
+      },
+{
+        "id": "novel-21",
+        "front": "The Brothers Karamazov",
+        "answer": "Fyodor Dostoyevsky",
+        "date": "1880",
+        "meta": "Classic novel",
+        "detail": "Three brothers are drawn into the murder of their father in this philosophical novel."
+      },
+{
+        "id": "novel-20",
+        "front": "Anna Karenina",
+        "answer": "Leo Tolstoy",
+        "date": "1877",
+        "meta": "Classic novel",
+        "detail": "Anna Karenina leaves her husband for Count Vronsky, with tragic results."
+      },
+{
+        "id": "novel-22",
+        "front": "Treasure Island",
+        "answer": "Robert Louis Stevenson",
+        "date": "1883",
+        "meta": "Classic novel",
+        "detail": "Young Jim Hawkins finds a treasure map and sails with Long John Silver."
+      },
+{
+        "id": "novel-23",
+        "front": "Adventures of Huckleberry Finn",
+        "answer": "Mark Twain",
+        "date": "1884",
+        "meta": "Classic novel",
+        "detail": "Huck Finn rafts down the Mississippi River with the runaway slave Jim."
+      },
+{
+        "id": "novel-24",
+        "front": "The Picture of Dorian Gray",
+        "answer": "Oscar Wilde",
+        "date": "1890",
+        "meta": "Classic novel",
+        "detail": "Dorian Gray stays young while his portrait ages — Oscar Wilde's only novel."
+      },
+{
+        "id": "novel-25",
+        "front": "Dracula",
+        "answer": "Bram Stoker",
+        "date": "1897",
+        "meta": "Classic novel",
+        "detail": "Count Dracula travels from Transylvania to England; the story is told in letters and diary entries."
+      },
+{
+        "id": "novel-26",
+        "front": "Ulysses",
+        "answer": "James Joyce",
+        "date": "1922",
+        "meta": "Classic novel",
+        "detail": "Leopold Bloom wanders Dublin over a single day, June 16, 1904, in this modernist epic."
+      },
+{
+        "id": "novel-27",
+        "front": "The Great Gatsby",
+        "answer": "F. Scott Fitzgerald",
+        "date": "1925",
+        "meta": "Classic novel",
+        "detail": "Narrator Nick Carraway watches millionaire Jay Gatsby pursue Daisy Buchanan in the Jazz Age."
+      },
+{
+        "id": "novel-28",
+        "front": "Brave New World",
+        "answer": "Aldous Huxley",
+        "date": "1932",
+        "meta": "Classic novel",
+        "detail": "A future society is engineered for stability and pleasure in this dystopian classic."
+      },
+{
         "id": "novel-35",
         "front": "The Lord of the Rings",
         "answer": "J. R. R. Tolkien",
@@ -4663,15 +4631,46 @@ export const CANON_COURSES = [
         "meta": "Classic novel",
         "detail": "Frodo Baggins journeys to Mount Doom to destroy the One Ring."
       },
-      {
+{
+        "id": "novel-30",
+        "front": "The Stranger",
+        "answer": "Albert Camus",
+        "date": "1942",
+        "meta": "Classic novel",
+        "detail": "Meursault, an indifferent clerk in Algiers, kills a man on a beach and faces trial."
+      },
+{
+        "id": "novel-32",
+        "front": "Nineteen Eighty-Four",
+        "answer": "George Orwell",
+        "date": "1949",
+        "meta": "Classic novel",
+        "detail": "Winston Smith lives under the watchful eye of Big Brother in totalitarian Oceania."
+      },
+{
+        "id": "novel-33",
+        "front": "The Catcher in the Rye",
+        "answer": "J. D. Salinger",
+        "date": "1951",
+        "meta": "Classic novel",
+        "detail": "Teenager Holden Caulfield wanders New York after being expelled from prep school."
+      },
+{
+        "id": "novel-34",
+        "front": "The Old Man and the Sea",
+        "answer": "Ernest Hemingway",
+        "date": "1952",
+        "meta": "Classic novel",
+        "detail": "An aging Cuban fisherman struggles for days with a giant marlin."
+      },
+{
         "id": "novel-36",
         "front": "One Hundred Years of Solitude",
         "answer": "Gabriel García Márquez",
         "date": "1967",
         "meta": "Classic novel",
         "detail": "Six generations of the Buendía family live in the magical town of Macondo."
-      }
-    ]
+      }]
   },
   {
     "id": "operas",
@@ -4680,14 +4679,6 @@ export const CANON_COURSES = [
     "category": 4,
     "entries": [
       {
-        "id": "opera-1",
-        "front": "Carmen",
-        "answer": "Georges Bizet",
-        "date": "Premiered 1875",
-        "meta": "Opera",
-        "detail": "Its Habanera and Toreador Song are among the most famous tunes in opera."
-      },
-      {
         "id": "opera-2",
         "front": "La Traviata",
         "answer": "Giuseppe Verdi",
@@ -4695,31 +4686,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "The courtesan Violetta gives up her love, and its drinking song Libiamo is a famous duet."
       },
-      {
-        "id": "opera-3",
-        "front": "Rigoletto",
-        "answer": "Giuseppe Verdi",
-        "date": "Premiered 1851",
-        "meta": "Opera",
-        "detail": "The jester Rigoletto tries to protect his daughter, and it features the aria La donna è mobile."
-      },
-      {
-        "id": "opera-4",
-        "front": "Aida",
-        "answer": "Giuseppe Verdi",
-        "date": "Premiered 1871",
-        "meta": "Opera",
-        "detail": "Set in ancient Egypt, it is famous for its grand triumphal scene."
-      },
-      {
-        "id": "opera-5",
-        "front": "Il Trovatore",
-        "answer": "Giuseppe Verdi",
-        "date": "Premiered 1853",
-        "meta": "Opera",
-        "detail": "Its Anvil Chorus is sung by gypsies striking anvils."
-      },
-      {
+{
         "id": "opera-6",
         "front": "La Bohème",
         "answer": "Giacomo Puccini",
@@ -4727,31 +4694,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "Starving artists in Paris, centred on the poet Rodolfo and the seamstress Mimì."
       },
-      {
-        "id": "opera-7",
-        "front": "Tosca",
-        "answer": "Giacomo Puccini",
-        "date": "Premiered 1900",
-        "meta": "Opera",
-        "detail": "The singer Tosca confronts the villainous police chief Scarpia in Rome."
-      },
-      {
-        "id": "opera-8",
-        "front": "Madama Butterfly",
-        "answer": "Giacomo Puccini",
-        "date": "Premiered 1904",
-        "meta": "Opera",
-        "detail": "Cio-Cio-San waits in Nagasaki for the American lieutenant Pinkerton."
-      },
-      {
-        "id": "opera-9",
-        "front": "Turandot",
-        "answer": "Giacomo Puccini",
-        "date": "Premiered 1926",
-        "meta": "Opera",
-        "detail": "It features Nessun dorma, and Puccini died before finishing it."
-      },
-      {
+{
         "id": "opera-10",
         "front": "The Magic Flute",
         "answer": "Wolfgang Amadeus Mozart",
@@ -4759,47 +4702,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "Prince Tamino undertakes a quest, and the Queen of the Night sings a famous coloratura aria."
       },
-      {
-        "id": "opera-11",
-        "front": "The Marriage of Figaro",
-        "answer": "Wolfgang Amadeus Mozart",
-        "date": "Premiered 1786",
-        "meta": "Opera",
-        "detail": "The servant Figaro outwits his master, Count Almaviva."
-      },
-      {
-        "id": "opera-12",
-        "front": "Don Giovanni",
-        "answer": "Wolfgang Amadeus Mozart",
-        "date": "Premiered 1787",
-        "meta": "Opera",
-        "detail": "The seducer Don Giovanni is dragged down to hell at the end."
-      },
-      {
-        "id": "opera-13",
-        "front": "Così fan tutte",
-        "answer": "Wolfgang Amadeus Mozart",
-        "date": "Premiered 1790",
-        "meta": "Opera",
-        "detail": "Two men in disguise test the fidelity of their fiancées."
-      },
-      {
-        "id": "opera-14",
-        "front": "The Barber of Seville",
-        "answer": "Gioachino Rossini",
-        "date": "Premiered 1816",
-        "meta": "Opera",
-        "detail": "The barber Figaro helps Count Almaviva win Rosina."
-      },
-      {
-        "id": "opera-15",
-        "front": "William Tell",
-        "answer": "Gioachino Rossini",
-        "date": "Premiered 1829",
-        "meta": "Opera",
-        "detail": "The finale of its overture became famous as the Lone Ranger theme."
-      },
-      {
+{
         "id": "opera-16",
         "front": "Die Walküre",
         "answer": "Richard Wagner",
@@ -4807,7 +4710,31 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "Part of the Ring cycle, it features the Ride of the Valkyries."
       },
-      {
+{
+        "id": "opera-3",
+        "front": "Rigoletto",
+        "answer": "Giuseppe Verdi",
+        "date": "Premiered 1851",
+        "meta": "Opera",
+        "detail": "The jester Rigoletto tries to protect his daughter, and it features the aria La donna è mobile."
+      },
+{
+        "id": "opera-7",
+        "front": "Tosca",
+        "answer": "Giacomo Puccini",
+        "date": "Premiered 1900",
+        "meta": "Opera",
+        "detail": "The singer Tosca confronts the villainous police chief Scarpia in Rome."
+      },
+{
+        "id": "opera-11",
+        "front": "The Marriage of Figaro",
+        "answer": "Wolfgang Amadeus Mozart",
+        "date": "Premiered 1786",
+        "meta": "Opera",
+        "detail": "The servant Figaro outwits his master, Count Almaviva."
+      },
+{
         "id": "opera-17",
         "front": "Lohengrin",
         "answer": "Richard Wagner",
@@ -4815,7 +4742,39 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "A knight arrives drawn by a swan, and it gave us the Bridal Chorus."
       },
-      {
+{
+        "id": "opera-4",
+        "front": "Aida",
+        "answer": "Giuseppe Verdi",
+        "date": "Premiered 1871",
+        "meta": "Opera",
+        "detail": "Set in ancient Egypt, it is famous for its grand triumphal scene."
+      },
+{
+        "id": "opera-8",
+        "front": "Madama Butterfly",
+        "answer": "Giacomo Puccini",
+        "date": "Premiered 1904",
+        "meta": "Opera",
+        "detail": "Cio-Cio-San waits in Nagasaki for the American lieutenant Pinkerton."
+      },
+{
+        "id": "opera-12",
+        "front": "Don Giovanni",
+        "answer": "Wolfgang Amadeus Mozart",
+        "date": "Premiered 1787",
+        "meta": "Opera",
+        "detail": "The seducer Don Giovanni is dragged down to hell at the end."
+      },
+{
+        "id": "opera-14",
+        "front": "The Barber of Seville",
+        "answer": "Gioachino Rossini",
+        "date": "Premiered 1816",
+        "meta": "Opera",
+        "detail": "The barber Figaro helps Count Almaviva win Rosina."
+      },
+{
         "id": "opera-18",
         "front": "Tannhäuser",
         "answer": "Richard Wagner",
@@ -4823,23 +4782,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "A minstrel knight is torn between sacred and profane love."
       },
-      {
-        "id": "opera-19",
-        "front": "The Flying Dutchman",
-        "answer": "Richard Wagner",
-        "date": "Premiered 1843",
-        "meta": "Opera",
-        "detail": "A cursed sea captain sails forever unless redeemed by faithful love."
-      },
-      {
-        "id": "opera-20",
-        "front": "Norma",
-        "answer": "Vincenzo Bellini",
-        "date": "Premiered 1831",
-        "meta": "Opera",
-        "detail": "The Druid priestess Norma sings the famous aria Casta Diva."
-      },
-      {
+{
         "id": "opera-21",
         "front": "Lucia di Lammermoor",
         "answer": "Gaetano Donizetti",
@@ -4847,7 +4790,63 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "Based on a Walter Scott novel, it is famous for Lucia's mad scene."
       },
-      {
+{
+        "id": "opera-1",
+        "front": "Carmen",
+        "answer": "Georges Bizet",
+        "date": "Premiered 1875",
+        "meta": "Opera",
+        "detail": "Its Habanera and Toreador Song are among the most famous tunes in opera."
+      },
+{
+        "id": "opera-5",
+        "front": "Il Trovatore",
+        "answer": "Giuseppe Verdi",
+        "date": "Premiered 1853",
+        "meta": "Opera",
+        "detail": "Its Anvil Chorus is sung by gypsies striking anvils."
+      },
+{
+        "id": "opera-9",
+        "front": "Turandot",
+        "answer": "Giacomo Puccini",
+        "date": "Premiered 1926",
+        "meta": "Opera",
+        "detail": "It features Nessun dorma, and Puccini died before finishing it."
+      },
+{
+        "id": "opera-13",
+        "front": "Così fan tutte",
+        "answer": "Wolfgang Amadeus Mozart",
+        "date": "Premiered 1790",
+        "meta": "Opera",
+        "detail": "Two men in disguise test the fidelity of their fiancées."
+      },
+{
+        "id": "opera-15",
+        "front": "William Tell",
+        "answer": "Gioachino Rossini",
+        "date": "Premiered 1829",
+        "meta": "Opera",
+        "detail": "The finale of its overture became famous as the Lone Ranger theme."
+      },
+{
+        "id": "opera-19",
+        "front": "The Flying Dutchman",
+        "answer": "Richard Wagner",
+        "date": "Premiered 1843",
+        "meta": "Opera",
+        "detail": "A cursed sea captain sails forever unless redeemed by faithful love."
+      },
+{
+        "id": "opera-20",
+        "front": "Norma",
+        "answer": "Vincenzo Bellini",
+        "date": "Premiered 1831",
+        "meta": "Opera",
+        "detail": "The Druid priestess Norma sings the famous aria Casta Diva."
+      },
+{
         "id": "opera-22",
         "front": "L'elisir d'amore",
         "answer": "Gaetano Donizetti",
@@ -4855,7 +4854,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "A quack doctor sells a fake love potion that is really just wine."
       },
-      {
+{
         "id": "opera-23",
         "front": "Faust",
         "answer": "Charles Gounod",
@@ -4863,7 +4862,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "Faust sells his soul to Mephistopheles in exchange for youth."
       },
-      {
+{
         "id": "opera-24",
         "front": "Les Contes d'Hoffmann",
         "answer": "Jacques Offenbach",
@@ -4871,7 +4870,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "The poet Hoffmann tells tales of his three lost loves."
       },
-      {
+{
         "id": "opera-25",
         "front": "Samson and Delilah",
         "answer": "Camille Saint-Saëns",
@@ -4879,7 +4878,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "Samson is betrayed by Delilah and pulls the temple down on his enemies."
       },
-      {
+{
         "id": "opera-26",
         "front": "Boris Godunov",
         "answer": "Modest Mussorgsky",
@@ -4887,7 +4886,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "Tsar Boris is haunted by guilt over a murdered child."
       },
-      {
+{
         "id": "opera-27",
         "front": "Eugene Onegin",
         "answer": "Pyotr Ilyich Tchaikovsky",
@@ -4895,7 +4894,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "Onegin rejects Tatyana's love and later regrets it."
       },
-      {
+{
         "id": "opera-28",
         "front": "Porgy and Bess",
         "answer": "George Gershwin",
@@ -4903,7 +4902,7 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "Set in Charleston's Catfish Row, it gave us the song Summertime."
       },
-      {
+{
         "id": "opera-29",
         "front": "Fidelio",
         "answer": "Ludwig van Beethoven",
@@ -4911,15 +4910,14 @@ export const CANON_COURSES = [
         "meta": "Opera",
         "detail": "Beethoven's only opera: Leonore disguises herself as Fidelio to rescue her husband."
       },
-      {
+{
         "id": "opera-30",
         "front": "Pagliacci",
         "answer": "Ruggero Leoncavallo",
         "date": "Premiered 1892",
         "meta": "Opera",
         "detail": "The clown Canio sings Vesti la giubba before tragedy strikes on stage."
-      }
-    ]
+      }]
   },
   {
     "id": "mythology",
@@ -6440,654 +6438,6 @@ export const CANON_COURSES = [
     "category": 6,
     "entries": [
       {
-        "id": "hit60-1",
-        "front": "El Paso",
-        "answer": "Marty Robbins",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'El Paso' — Marty Robbins hit #1 in 1960."
-      },
-      {
-        "id": "hit60-2",
-        "front": "Running Bear",
-        "answer": "Johnny Preston",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Running Bear' — Johnny Preston hit #1 in 1960."
-      },
-      {
-        "id": "hit60-3",
-        "front": "Teen Angel",
-        "answer": "Mark Dinning",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Teen Angel' — Mark Dinning hit #1 in 1960."
-      },
-      {
-        "id": "hit60-4",
-        "front": "Theme from 'A Summer Place'",
-        "answer": "Percy Faith",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Theme from 'A Summer Place'' — Percy Faith hit #1 in 1960."
-      },
-      {
-        "id": "hit60-5",
-        "front": "Stuck on You",
-        "answer": "Elvis Presley",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Stuck on You' — Elvis Presley hit #1 in 1960."
-      },
-      {
-        "id": "hit60-6",
-        "front": "Cathy's Clown",
-        "answer": "The Everly Brothers",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Cathy's Clown' — The Everly Brothers hit #1 in 1960."
-      },
-      {
-        "id": "hit60-7",
-        "front": "Everybody's Somebody's Fool",
-        "answer": "Connie Francis",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Everybody's Somebody's Fool' — Connie Francis hit #1 in 1960."
-      },
-      {
-        "id": "hit60-8",
-        "front": "Alley-Oop",
-        "answer": "Hollywood Argyles",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Alley-Oop' — Hollywood Argyles hit #1 in 1960."
-      },
-      {
-        "id": "hit60-9",
-        "front": "I'm Sorry",
-        "answer": "Brenda Lee",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'I'm Sorry' — Brenda Lee hit #1 in 1960."
-      },
-      {
-        "id": "hit60-10",
-        "front": "Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini",
-        "answer": "Brian Hyland",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini' — Brian Hyland hit #1 in 1960."
-      },
-      {
-        "id": "hit60-11",
-        "front": "It's Now or Never",
-        "answer": "Elvis Presley",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'It's Now or Never' — Elvis Presley hit #1 in 1960."
-      },
-      {
-        "id": "hit60-12",
-        "front": "The Twist",
-        "answer": "Chubby Checker",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'The Twist' — Chubby Checker hit #1 in 1960."
-      },
-      {
-        "id": "hit60-13",
-        "front": "My Heart Has a Mind of Its Own",
-        "answer": "Connie Francis",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'My Heart Has a Mind of Its Own' — Connie Francis hit #1 in 1960."
-      },
-      {
-        "id": "hit60-14",
-        "front": "Mr. Custer",
-        "answer": "Larry Verne",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Mr. Custer' — Larry Verne hit #1 in 1960."
-      },
-      {
-        "id": "hit60-15",
-        "front": "Save the Last Dance for Me",
-        "answer": "The Drifters",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Save the Last Dance for Me' — The Drifters hit #1 in 1960."
-      },
-      {
-        "id": "hit60-16",
-        "front": "I Want to Be Wanted",
-        "answer": "Brenda Lee",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'I Want to Be Wanted' — Brenda Lee hit #1 in 1960."
-      },
-      {
-        "id": "hit60-17",
-        "front": "Georgia on My Mind",
-        "answer": "Ray Charles",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Georgia on My Mind' — Ray Charles hit #1 in 1960."
-      },
-      {
-        "id": "hit60-18",
-        "front": "Stay",
-        "answer": "Maurice Williams and the Zodiacs",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Stay' — Maurice Williams and the Zodiacs hit #1 in 1960."
-      },
-      {
-        "id": "hit60-19",
-        "front": "Are You Lonesome Tonight?",
-        "answer": "Elvis Presley",
-        "date": "1960",
-        "meta": "Music",
-        "detail": "'Are You Lonesome Tonight?' — Elvis Presley hit #1 in 1960."
-      },
-      {
-        "id": "hit60-20",
-        "front": "Wonderland by Night",
-        "answer": "Bert Kaempfert",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Wonderland by Night' — Bert Kaempfert hit #1 in 1961."
-      },
-      {
-        "id": "hit60-21",
-        "front": "Will You Love Me Tomorrow",
-        "answer": "The Shirelles",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Will You Love Me Tomorrow' — The Shirelles hit #1 in 1961."
-      },
-      {
-        "id": "hit60-22",
-        "front": "Calcutta",
-        "answer": "Lawrence Welk",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Calcutta' — Lawrence Welk hit #1 in 1961."
-      },
-      {
-        "id": "hit60-23",
-        "front": "Pony Time",
-        "answer": "Chubby Checker",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Pony Time' — Chubby Checker hit #1 in 1961."
-      },
-      {
-        "id": "hit60-24",
-        "front": "Surrender",
-        "answer": "Elvis Presley",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Surrender' — Elvis Presley hit #1 in 1961."
-      },
-      {
-        "id": "hit60-25",
-        "front": "Blue Moon",
-        "answer": "The Marcels",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Blue Moon' — The Marcels hit #1 in 1961."
-      },
-      {
-        "id": "hit60-26",
-        "front": "Runaway",
-        "answer": "Del Shannon",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Runaway' — Del Shannon hit #1 in 1961."
-      },
-      {
-        "id": "hit60-27",
-        "front": "Mother-in-Law",
-        "answer": "Ernie K-Doe",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Mother-in-Law' — Ernie K-Doe hit #1 in 1961."
-      },
-      {
-        "id": "hit60-28",
-        "front": "Travelin' Man",
-        "answer": "Ricky Nelson",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Travelin' Man' — Ricky Nelson hit #1 in 1961."
-      },
-      {
-        "id": "hit60-29",
-        "front": "Running Scared",
-        "answer": "Roy Orbison",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Running Scared' — Roy Orbison hit #1 in 1961."
-      },
-      {
-        "id": "hit60-30",
-        "front": "Moody River",
-        "answer": "Pat Boone",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Moody River' — Pat Boone hit #1 in 1961."
-      },
-      {
-        "id": "hit60-31",
-        "front": "Quarter to Three",
-        "answer": "Gary U.S. Bonds",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Quarter to Three' — Gary U.S. Bonds hit #1 in 1961."
-      },
-      {
-        "id": "hit60-32",
-        "front": "Tossin' and Turnin'",
-        "answer": "Bobby Lewis",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Tossin' and Turnin'' — Bobby Lewis hit #1 in 1961."
-      },
-      {
-        "id": "hit60-33",
-        "front": "Wooden Heart (Muss I Denn)",
-        "answer": "Joe Dowell",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Wooden Heart (Muss I Denn)' — Joe Dowell hit #1 in 1961."
-      },
-      {
-        "id": "hit60-34",
-        "front": "Michael",
-        "answer": "The Highwaymen",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Michael' — The Highwaymen hit #1 in 1961."
-      },
-      {
-        "id": "hit60-35",
-        "front": "Take Good Care of My Baby",
-        "answer": "Bobby Vee",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Take Good Care of My Baby' — Bobby Vee hit #1 in 1961."
-      },
-      {
-        "id": "hit60-36",
-        "front": "Hit the Road Jack",
-        "answer": "Ray Charles",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Hit the Road Jack' — Ray Charles hit #1 in 1961."
-      },
-      {
-        "id": "hit60-37",
-        "front": "Runaround Sue",
-        "answer": "Dion",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Runaround Sue' — Dion hit #1 in 1961."
-      },
-      {
-        "id": "hit60-38",
-        "front": "Big Bad John",
-        "answer": "Jimmy Dean",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Big Bad John' — Jimmy Dean hit #1 in 1961."
-      },
-      {
-        "id": "hit60-39",
-        "front": "Please Mr. Postman",
-        "answer": "The Marvelettes",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'Please Mr. Postman' — The Marvelettes hit #1 in 1961."
-      },
-      {
-        "id": "hit60-40",
-        "front": "The Lion Sleeps Tonight",
-        "answer": "The Tokens",
-        "date": "1961",
-        "meta": "Music",
-        "detail": "'The Lion Sleeps Tonight' — The Tokens hit #1 in 1961."
-      },
-      {
-        "id": "hit60-41",
-        "front": "The Twist",
-        "answer": "Chubby Checker",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'The Twist' — Chubby Checker hit #1 in 1962."
-      },
-      {
-        "id": "hit60-42",
-        "front": "Peppermint Twist",
-        "answer": "Joey Dee and the Starliters",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Peppermint Twist' — Joey Dee and the Starliters hit #1 in 1962."
-      },
-      {
-        "id": "hit60-43",
-        "front": "Duke of Earl",
-        "answer": "Gene Chandler",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Duke of Earl' — Gene Chandler hit #1 in 1962."
-      },
-      {
-        "id": "hit60-44",
-        "front": "Hey! Baby",
-        "answer": "Bruce Channel",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Hey! Baby' — Bruce Channel hit #1 in 1962."
-      },
-      {
-        "id": "hit60-45",
-        "front": "Don't Break the Heart That Loves You",
-        "answer": "Connie Francis",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Don't Break the Heart That Loves You' — Connie Francis hit #1 in 1962."
-      },
-      {
-        "id": "hit60-46",
-        "front": "Johnny Angel",
-        "answer": "Shelley Fabares",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Johnny Angel' — Shelley Fabares hit #1 in 1962."
-      },
-      {
-        "id": "hit60-47",
-        "front": "Good Luck Charm",
-        "answer": "Elvis Presley",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Good Luck Charm' — Elvis Presley hit #1 in 1962."
-      },
-      {
-        "id": "hit60-48",
-        "front": "Soldier Boy",
-        "answer": "The Shirelles",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Soldier Boy' — The Shirelles hit #1 in 1962."
-      },
-      {
-        "id": "hit60-49",
-        "front": "Stranger on the Shore",
-        "answer": "Mr. Acker Bilk",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Stranger on the Shore' — Mr. Acker Bilk hit #1 in 1962."
-      },
-      {
-        "id": "hit60-50",
-        "front": "I Can't Stop Loving You",
-        "answer": "Ray Charles",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'I Can't Stop Loving You' — Ray Charles hit #1 in 1962."
-      },
-      {
-        "id": "hit60-51",
-        "front": "The Stripper",
-        "answer": "David Rose",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'The Stripper' — David Rose hit #1 in 1962."
-      },
-      {
-        "id": "hit60-52",
-        "front": "Roses Are Red (My Love)",
-        "answer": "Bobby Vinton",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Roses Are Red (My Love)' — Bobby Vinton hit #1 in 1962."
-      },
-      {
-        "id": "hit60-53",
-        "front": "Breaking Up Is Hard to Do",
-        "answer": "Neil Sedaka",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Breaking Up Is Hard to Do' — Neil Sedaka hit #1 in 1962."
-      },
-      {
-        "id": "hit60-54",
-        "front": "The Loco-Motion",
-        "answer": "Little Eva",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'The Loco-Motion' — Little Eva hit #1 in 1962."
-      },
-      {
-        "id": "hit60-55",
-        "front": "Sheila",
-        "answer": "Tommy Roe",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Sheila' — Tommy Roe hit #1 in 1962."
-      },
-      {
-        "id": "hit60-56",
-        "front": "Sherry",
-        "answer": "The Four Seasons",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Sherry' — The Four Seasons hit #1 in 1962."
-      },
-      {
-        "id": "hit60-57",
-        "front": "Monster Mash",
-        "answer": "Bobby \"Boris\" Pickett and the Crypt-Kickers",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Monster Mash' — Bobby \"Boris\" Pickett and the Crypt-Kickers hit #1 in 1962."
-      },
-      {
-        "id": "hit60-58",
-        "front": "He's a Rebel",
-        "answer": "The Crystals",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'He's a Rebel' — The Crystals hit #1 in 1962."
-      },
-      {
-        "id": "hit60-59",
-        "front": "Big Girls Don't Cry",
-        "answer": "The Four Seasons",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Big Girls Don't Cry' — The Four Seasons hit #1 in 1962."
-      },
-      {
-        "id": "hit60-60",
-        "front": "Telstar",
-        "answer": "The Tornados",
-        "date": "1962",
-        "meta": "Music",
-        "detail": "'Telstar' — The Tornados hit #1 in 1962."
-      },
-      {
-        "id": "hit60-61",
-        "front": "Go Away Little Girl",
-        "answer": "Steve Lawrence",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Go Away Little Girl' — Steve Lawrence hit #1 in 1963."
-      },
-      {
-        "id": "hit60-62",
-        "front": "Walk Right In",
-        "answer": "The Rooftop Singers",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Walk Right In' — The Rooftop Singers hit #1 in 1963."
-      },
-      {
-        "id": "hit60-63",
-        "front": "Hey Paula",
-        "answer": "Paul & Paula",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Hey Paula' — Paul & Paula hit #1 in 1963."
-      },
-      {
-        "id": "hit60-64",
-        "front": "Walk Like a Man",
-        "answer": "The Four Seasons",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Walk Like a Man' — The Four Seasons hit #1 in 1963."
-      },
-      {
-        "id": "hit60-65",
-        "front": "Our Day Will Come",
-        "answer": "Ruby & the Romantics",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Our Day Will Come' — Ruby & the Romantics hit #1 in 1963."
-      },
-      {
-        "id": "hit60-66",
-        "front": "He's So Fine",
-        "answer": "The Chiffons",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'He's So Fine' — The Chiffons hit #1 in 1963."
-      },
-      {
-        "id": "hit60-67",
-        "front": "I Will Follow Him",
-        "answer": "Little Peggy March",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'I Will Follow Him' — Little Peggy March hit #1 in 1963."
-      },
-      {
-        "id": "hit60-68",
-        "front": "If You Wanna Be Happy",
-        "answer": "Jimmy Soul",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'If You Wanna Be Happy' — Jimmy Soul hit #1 in 1963."
-      },
-      {
-        "id": "hit60-69",
-        "front": "It's My Party",
-        "answer": "Lesley Gore",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'It's My Party' — Lesley Gore hit #1 in 1963."
-      },
-      {
-        "id": "hit60-70",
-        "front": "Sukiyaki",
-        "answer": "Kyu Sakamoto",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Sukiyaki' — Kyu Sakamoto hit #1 in 1963."
-      },
-      {
-        "id": "hit60-71",
-        "front": "Easier Said Than Done",
-        "answer": "The Essex",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Easier Said Than Done' — The Essex hit #1 in 1963."
-      },
-      {
-        "id": "hit60-72",
-        "front": "Surf City",
-        "answer": "Jan and Dean",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Surf City' — Jan and Dean hit #1 in 1963."
-      },
-      {
-        "id": "hit60-73",
-        "front": "So Much in Love",
-        "answer": "The Tymes",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'So Much in Love' — The Tymes hit #1 in 1963."
-      },
-      {
-        "id": "hit60-74",
-        "front": "Fingertips",
-        "answer": "Little Stevie Wonder",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Fingertips' — Little Stevie Wonder hit #1 in 1963."
-      },
-      {
-        "id": "hit60-75",
-        "front": "My Boyfriend's Back",
-        "answer": "The Angels",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'My Boyfriend's Back' — The Angels hit #1 in 1963."
-      },
-      {
-        "id": "hit60-76",
-        "front": "Blue Velvet",
-        "answer": "Bobby Vinton",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Blue Velvet' — Bobby Vinton hit #1 in 1963."
-      },
-      {
-        "id": "hit60-77",
-        "front": "Sugar Shack",
-        "answer": "Jimmy Gilmer and the Fireballs",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Sugar Shack' — Jimmy Gilmer and the Fireballs hit #1 in 1963."
-      },
-      {
-        "id": "hit60-78",
-        "front": "Deep Purple",
-        "answer": "Nino Tempo and April Stevens",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Deep Purple' — Nino Tempo and April Stevens hit #1 in 1963."
-      },
-      {
-        "id": "hit60-79",
-        "front": "I'm Leaving It Up to You",
-        "answer": "Dale & Grace",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'I'm Leaving It Up to You' — Dale & Grace hit #1 in 1963."
-      },
-      {
-        "id": "hit60-80",
-        "front": "Dominique",
-        "answer": "The Singing Nun",
-        "date": "1963",
-        "meta": "Music",
-        "detail": "'Dominique' — The Singing Nun hit #1 in 1963."
-      },
-      {
-        "id": "hit60-81",
-        "front": "There! I've Said It Again",
-        "answer": "Bobby Vinton",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'There! I've Said It Again' — Bobby Vinton hit #1 in 1964."
-      },
-      {
         "id": "hit60-82",
         "front": "I Want to Hold Your Hand",
         "answer": "The Beatles",
@@ -7095,95 +6445,7 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'I Want to Hold Your Hand' — The Beatles hit #1 in 1964."
       },
-      {
-        "id": "hit60-83",
-        "front": "She Loves You",
-        "answer": "The Beatles",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'She Loves You' — The Beatles hit #1 in 1964."
-      },
-      {
-        "id": "hit60-84",
-        "front": "Can't Buy Me Love",
-        "answer": "The Beatles",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'Can't Buy Me Love' — The Beatles hit #1 in 1964."
-      },
-      {
-        "id": "hit60-85",
-        "front": "Hello, Dolly!",
-        "answer": "Louis Armstrong",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'Hello, Dolly!' — Louis Armstrong hit #1 in 1964."
-      },
-      {
-        "id": "hit60-86",
-        "front": "My Guy",
-        "answer": "Mary Wells",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'My Guy' — Mary Wells hit #1 in 1964."
-      },
-      {
-        "id": "hit60-87",
-        "front": "Love Me Do",
-        "answer": "The Beatles",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'Love Me Do' — The Beatles hit #1 in 1964."
-      },
-      {
-        "id": "hit60-88",
-        "front": "Chapel of Love",
-        "answer": "The Dixie Cups",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'Chapel of Love' — The Dixie Cups hit #1 in 1964."
-      },
-      {
-        "id": "hit60-89",
-        "front": "A World Without Love",
-        "answer": "Peter and Gordon",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'A World Without Love' — Peter and Gordon hit #1 in 1964."
-      },
-      {
-        "id": "hit60-90",
-        "front": "I Get Around",
-        "answer": "The Beach Boys",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'I Get Around' — The Beach Boys hit #1 in 1964."
-      },
-      {
-        "id": "hit60-91",
-        "front": "Rag Doll",
-        "answer": "The Four Seasons",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'Rag Doll' — The Four Seasons hit #1 in 1964."
-      },
-      {
-        "id": "hit60-92",
-        "front": "A Hard Day's Night",
-        "answer": "The Beatles",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'A Hard Day's Night' — The Beatles hit #1 in 1964."
-      },
-      {
-        "id": "hit60-93",
-        "front": "Everybody Loves Somebody",
-        "answer": "Dean Martin",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'Everybody Loves Somebody' — Dean Martin hit #1 in 1964."
-      },
-      {
+{
         "id": "hit60-94",
         "front": "Where Did Our Love Go",
         "answer": "The Supremes",
@@ -7191,31 +6453,15 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Where Did Our Love Go' — The Supremes hit #1 in 1964."
       },
-      {
-        "id": "hit60-95",
-        "front": "The House of the Rising Sun",
-        "answer": "The Animals",
+{
+        "id": "hit60-83",
+        "front": "She Loves You",
+        "answer": "The Beatles",
         "date": "1964",
         "meta": "Music",
-        "detail": "'The House of the Rising Sun' — The Animals hit #1 in 1964."
+        "detail": "'She Loves You' — The Beatles hit #1 in 1964."
       },
-      {
-        "id": "hit60-96",
-        "front": "Oh, Pretty Woman",
-        "answer": "Roy Orbison",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'Oh, Pretty Woman' — Roy Orbison hit #1 in 1964."
-      },
-      {
-        "id": "hit60-97",
-        "front": "Do Wah Diddy Diddy",
-        "answer": "Manfred Mann",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'Do Wah Diddy Diddy' — Manfred Mann hit #1 in 1964."
-      },
-      {
+{
         "id": "hit60-98",
         "front": "Baby Love",
         "answer": "The Supremes",
@@ -7223,31 +6469,15 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Baby Love' — The Supremes hit #1 in 1964."
       },
-      {
-        "id": "hit60-99",
-        "front": "Leader of the Pack",
-        "answer": "The Shangri-Las",
+{
+        "id": "hit60-84",
+        "front": "Can't Buy Me Love",
+        "answer": "The Beatles",
         "date": "1964",
         "meta": "Music",
-        "detail": "'Leader of the Pack' — The Shangri-Las hit #1 in 1964."
+        "detail": "'Can't Buy Me Love' — The Beatles hit #1 in 1964."
       },
-      {
-        "id": "hit60-100",
-        "front": "Ringo",
-        "answer": "Lorne Greene",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'Ringo' — Lorne Greene hit #1 in 1964."
-      },
-      {
-        "id": "hit60-101",
-        "front": "Mr. Lonely",
-        "answer": "Bobby Vinton",
-        "date": "1964",
-        "meta": "Music",
-        "detail": "'Mr. Lonely' — Bobby Vinton hit #1 in 1964."
-      },
-      {
+{
         "id": "hit60-102",
         "front": "Come See About Me",
         "answer": "The Supremes",
@@ -7255,55 +6485,15 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Come See About Me' — The Supremes hit #1 in 1964."
       },
-      {
-        "id": "hit60-103",
-        "front": "I Feel Fine",
+{
+        "id": "hit60-87",
+        "front": "Love Me Do",
         "answer": "The Beatles",
         "date": "1964",
         "meta": "Music",
-        "detail": "'I Feel Fine' — The Beatles hit #1 in 1964."
+        "detail": "'Love Me Do' — The Beatles hit #1 in 1964."
       },
-      {
-        "id": "hit60-104",
-        "front": "Downtown",
-        "answer": "Petula Clark",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'Downtown' — Petula Clark hit #1 in 1965."
-      },
-      {
-        "id": "hit60-105",
-        "front": "You've Lost That Lovin' Feelin'",
-        "answer": "The Righteous Brothers",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'You've Lost That Lovin' Feelin'' — The Righteous Brothers hit #1 in 1965."
-      },
-      {
-        "id": "hit60-106",
-        "front": "This Diamond Ring",
-        "answer": "Gary Lewis & The Playboys",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'This Diamond Ring' — Gary Lewis & The Playboys hit #1 in 1965."
-      },
-      {
-        "id": "hit60-107",
-        "front": "My Girl",
-        "answer": "The Temptations",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'My Girl' — The Temptations hit #1 in 1965."
-      },
-      {
-        "id": "hit60-108",
-        "front": "Eight Days a Week",
-        "answer": "The Beatles",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'Eight Days a Week' — The Beatles hit #1 in 1965."
-      },
-      {
+{
         "id": "hit60-109",
         "front": "Stop! In the Name of Love",
         "answer": "The Supremes",
@@ -7311,47 +6501,31 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Stop! In the Name of Love' — The Supremes hit #1 in 1965."
       },
-      {
-        "id": "hit60-110",
-        "front": "I'm Telling You Now",
-        "answer": "Freddie and the Dreamers",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'I'm Telling You Now' — Freddie and the Dreamers hit #1 in 1965."
-      },
-      {
-        "id": "hit60-111",
-        "front": "Game of Love",
-        "answer": "Wayne Fontana & The Mindbenders",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'Game of Love' — Wayne Fontana & The Mindbenders hit #1 in 1965."
-      },
-      {
-        "id": "hit60-112",
-        "front": "Mrs. Brown, You've Got a Lovely Daughter",
-        "answer": "Herman's Hermits",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'Mrs. Brown, You've Got a Lovely Daughter' — Herman's Hermits hit #1 in 1965."
-      },
-      {
-        "id": "hit60-113",
-        "front": "Ticket to Ride",
+{
+        "id": "hit60-92",
+        "front": "A Hard Day's Night",
         "answer": "The Beatles",
-        "date": "1965",
+        "date": "1964",
         "meta": "Music",
-        "detail": "'Ticket to Ride' — The Beatles hit #1 in 1965."
+        "detail": "'A Hard Day's Night' — The Beatles hit #1 in 1964."
       },
-      {
-        "id": "hit60-114",
-        "front": "Help Me, Rhonda",
-        "answer": "The Beach Boys",
-        "date": "1965",
+{
+        "id": "hit60-5",
+        "front": "Stuck on You",
+        "answer": "Elvis Presley",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'Help Me, Rhonda' — The Beach Boys hit #1 in 1965."
+        "detail": "'Stuck on You' — Elvis Presley hit #1 in 1960."
       },
-      {
+{
+        "id": "hit60-103",
+        "front": "I Feel Fine",
+        "answer": "The Beatles",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'I Feel Fine' — The Beatles hit #1 in 1964."
+      },
+{
         "id": "hit60-115",
         "front": "Back in My Arms Again",
         "answer": "The Supremes",
@@ -7359,87 +6533,31 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Back in My Arms Again' — The Supremes hit #1 in 1965."
       },
-      {
-        "id": "hit60-116",
-        "front": "I Can't Help Myself (Sugar Pie, Honey Bunch)",
-        "answer": "Four Tops",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'I Can't Help Myself (Sugar Pie, Honey Bunch)' — Four Tops hit #1 in 1965."
-      },
-      {
-        "id": "hit60-117",
-        "front": "Mr. Tambourine Man",
-        "answer": "The Byrds",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'Mr. Tambourine Man' — The Byrds hit #1 in 1965."
-      },
-      {
-        "id": "hit60-118",
-        "front": "(I Can't Get No) Satisfaction",
-        "answer": "The Rolling Stones",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'(I Can't Get No) Satisfaction' — The Rolling Stones hit #1 in 1965."
-      },
-      {
-        "id": "hit60-119",
-        "front": "I'm Henry VIII, I Am",
-        "answer": "Herman's Hermits",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'I'm Henry VIII, I Am' — Herman's Hermits hit #1 in 1965."
-      },
-      {
-        "id": "hit60-120",
-        "front": "I Got You Babe",
-        "answer": "Sonny & Cher",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'I Got You Babe' — Sonny & Cher hit #1 in 1965."
-      },
-      {
-        "id": "hit60-121",
-        "front": "Help!",
+{
+        "id": "hit60-108",
+        "front": "Eight Days a Week",
         "answer": "The Beatles",
         "date": "1965",
         "meta": "Music",
-        "detail": "'Help!' — The Beatles hit #1 in 1965."
+        "detail": "'Eight Days a Week' — The Beatles hit #1 in 1965."
       },
-      {
-        "id": "hit60-122",
-        "front": "Eve of Destruction",
-        "answer": "Barry McGuire",
-        "date": "1965",
+{
+        "id": "hit60-11",
+        "front": "It's Now or Never",
+        "answer": "Elvis Presley",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'Eve of Destruction' — Barry McGuire hit #1 in 1965."
+        "detail": "'It's Now or Never' — Elvis Presley hit #1 in 1960."
       },
-      {
-        "id": "hit60-123",
-        "front": "Hang On Sloopy",
-        "answer": "The McCoys",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'Hang On Sloopy' — The McCoys hit #1 in 1965."
-      },
-      {
-        "id": "hit60-124",
-        "front": "Yesterday",
+{
+        "id": "hit60-113",
+        "front": "Ticket to Ride",
         "answer": "The Beatles",
         "date": "1965",
         "meta": "Music",
-        "detail": "'Yesterday' — The Beatles hit #1 in 1965."
+        "detail": "'Ticket to Ride' — The Beatles hit #1 in 1965."
       },
-      {
-        "id": "hit60-125",
-        "front": "Get Off of My Cloud",
-        "answer": "The Rolling Stones",
-        "date": "1965",
-        "meta": "Music",
-        "detail": "'Get Off of My Cloud' — The Rolling Stones hit #1 in 1965."
-      },
-      {
+{
         "id": "hit60-126",
         "front": "I Hear a Symphony",
         "answer": "The Supremes",
@@ -7447,31 +6565,39 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'I Hear a Symphony' — The Supremes hit #1 in 1965."
       },
-      {
-        "id": "hit60-127",
-        "front": "Turn! Turn! Turn! (To Everything There Is a Season)",
-        "answer": "The Byrds",
+{
+        "id": "hit60-121",
+        "front": "Help!",
+        "answer": "The Beatles",
         "date": "1965",
         "meta": "Music",
-        "detail": "'Turn! Turn! Turn! (To Everything There Is a Season)' — The Byrds hit #1 in 1965."
+        "detail": "'Help!' — The Beatles hit #1 in 1965."
       },
-      {
-        "id": "hit60-128",
-        "front": "Over and Over",
-        "answer": "The Dave Clark Five",
+{
+        "id": "hit60-118",
+        "front": "(I Can't Get No) Satisfaction",
+        "answer": "The Rolling Stones",
         "date": "1965",
         "meta": "Music",
-        "detail": "'Over and Over' — The Dave Clark Five hit #1 in 1965."
+        "detail": "'(I Can't Get No) Satisfaction' — The Rolling Stones hit #1 in 1965."
       },
-      {
-        "id": "hit60-129",
-        "front": "The Sound of Silence",
-        "answer": "Simon & Garfunkel",
-        "date": "1966",
+{
+        "id": "hit60-124",
+        "front": "Yesterday",
+        "answer": "The Beatles",
+        "date": "1965",
         "meta": "Music",
-        "detail": "'The Sound of Silence' — Simon & Garfunkel hit #1 in 1966."
+        "detail": "'Yesterday' — The Beatles hit #1 in 1965."
       },
-      {
+{
+        "id": "hit60-19",
+        "front": "Are You Lonesome Tonight?",
+        "answer": "Elvis Presley",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Are You Lonesome Tonight?' — Elvis Presley hit #1 in 1960."
+      },
+{
         "id": "hit60-130",
         "front": "We Can Work It Out",
         "answer": "The Beatles",
@@ -7479,79 +6605,15 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'We Can Work It Out' — The Beatles hit #1 in 1966."
       },
-      {
-        "id": "hit60-131",
-        "front": "My Love",
-        "answer": "Petula Clark",
-        "date": "1966",
+{
+        "id": "hit60-52",
+        "front": "Roses Are Red (My Love)",
+        "answer": "Bobby Vinton",
+        "date": "1962",
         "meta": "Music",
-        "detail": "'My Love' — Petula Clark hit #1 in 1966."
+        "detail": "'Roses Are Red (My Love)' — Bobby Vinton hit #1 in 1962."
       },
-      {
-        "id": "hit60-132",
-        "front": "Lightnin' Strikes",
-        "answer": "Lou Christie",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Lightnin' Strikes' — Lou Christie hit #1 in 1966."
-      },
-      {
-        "id": "hit60-133",
-        "front": "These Boots Are Made for Walkin'",
-        "answer": "Nancy Sinatra",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'These Boots Are Made for Walkin'' — Nancy Sinatra hit #1 in 1966."
-      },
-      {
-        "id": "hit60-134",
-        "front": "The Ballad of the Green Berets",
-        "answer": "Barry Sadler",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'The Ballad of the Green Berets' — Barry Sadler hit #1 in 1966."
-      },
-      {
-        "id": "hit60-135",
-        "front": "(You're My) Soul and Inspiration",
-        "answer": "The Righteous Brothers",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'(You're My) Soul and Inspiration' — The Righteous Brothers hit #1 in 1966."
-      },
-      {
-        "id": "hit60-136",
-        "front": "Good Lovin'",
-        "answer": "The Young Rascals",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Good Lovin'' — The Young Rascals hit #1 in 1966."
-      },
-      {
-        "id": "hit60-137",
-        "front": "Monday, Monday",
-        "answer": "The Mamas & the Papas",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Monday, Monday' — The Mamas & the Papas hit #1 in 1966."
-      },
-      {
-        "id": "hit60-138",
-        "front": "When a Man Loves a Woman",
-        "answer": "Percy Sledge",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'When a Man Loves a Woman' — Percy Sledge hit #1 in 1966."
-      },
-      {
-        "id": "hit60-139",
-        "front": "Paint It Black",
-        "answer": "The Rolling Stones",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Paint It Black' — The Rolling Stones hit #1 in 1966."
-      },
-      {
+{
         "id": "hit60-140",
         "front": "Paperback Writer",
         "answer": "The Beatles",
@@ -7559,151 +6621,15 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Paperback Writer' — The Beatles hit #1 in 1966."
       },
-      {
-        "id": "hit60-141",
-        "front": "Strangers in the Night",
-        "answer": "Frank Sinatra",
-        "date": "1966",
+{
+        "id": "hit60-56",
+        "front": "Sherry",
+        "answer": "The Four Seasons",
+        "date": "1962",
         "meta": "Music",
-        "detail": "'Strangers in the Night' — Frank Sinatra hit #1 in 1966."
+        "detail": "'Sherry' — The Four Seasons hit #1 in 1962."
       },
-      {
-        "id": "hit60-142",
-        "front": "Hanky Panky",
-        "answer": "Tommy James and the Shondells",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Hanky Panky' — Tommy James and the Shondells hit #1 in 1966."
-      },
-      {
-        "id": "hit60-143",
-        "front": "Wild Thing",
-        "answer": "The Troggs",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Wild Thing' — The Troggs hit #1 in 1966."
-      },
-      {
-        "id": "hit60-144",
-        "front": "Summer in the City",
-        "answer": "The Lovin' Spoonful",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Summer in the City' — The Lovin' Spoonful hit #1 in 1966."
-      },
-      {
-        "id": "hit60-145",
-        "front": "Sunshine Superman",
-        "answer": "Donovan",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Sunshine Superman' — Donovan hit #1 in 1966."
-      },
-      {
-        "id": "hit60-146",
-        "front": "You Can't Hurry Love",
-        "answer": "The Supremes",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'You Can't Hurry Love' — The Supremes hit #1 in 1966."
-      },
-      {
-        "id": "hit60-147",
-        "front": "Cherish",
-        "answer": "The Association",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Cherish' — The Association hit #1 in 1966."
-      },
-      {
-        "id": "hit60-148",
-        "front": "Reach Out I'll Be There",
-        "answer": "Four Tops",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Reach Out I'll Be There' — Four Tops hit #1 in 1966."
-      },
-      {
-        "id": "hit60-149",
-        "front": "96 Tears",
-        "answer": "? & the Mysterians",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'96 Tears' — ? & the Mysterians hit #1 in 1966."
-      },
-      {
-        "id": "hit60-150",
-        "front": "Last Train to Clarksville",
-        "answer": "The Monkees",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Last Train to Clarksville' — The Monkees hit #1 in 1966."
-      },
-      {
-        "id": "hit60-151",
-        "front": "Poor Side of Town",
-        "answer": "Johnny Rivers",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Poor Side of Town' — Johnny Rivers hit #1 in 1966."
-      },
-      {
-        "id": "hit60-152",
-        "front": "You Keep Me Hangin' On",
-        "answer": "The Supremes",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'You Keep Me Hangin' On' — The Supremes hit #1 in 1966."
-      },
-      {
-        "id": "hit60-153",
-        "front": "Winchester Cathedral",
-        "answer": "The New Vaudeville Band",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Winchester Cathedral' — The New Vaudeville Band hit #1 in 1966."
-      },
-      {
-        "id": "hit60-154",
-        "front": "Good Vibrations",
-        "answer": "The Beach Boys",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'Good Vibrations' — The Beach Boys hit #1 in 1966."
-      },
-      {
-        "id": "hit60-155",
-        "front": "I'm a Believer",
-        "answer": "The Monkees",
-        "date": "1966",
-        "meta": "Music",
-        "detail": "'I'm a Believer' — The Monkees hit #1 in 1966."
-      },
-      {
-        "id": "hit60-156",
-        "front": "Kind of a Drag",
-        "answer": "The Buckinghams",
-        "date": "1967",
-        "meta": "Music",
-        "detail": "'Kind of a Drag' — The Buckinghams hit #1 in 1967."
-      },
-      {
-        "id": "hit60-157",
-        "front": "Ruby Tuesday",
-        "answer": "The Rolling Stones",
-        "date": "1967",
-        "meta": "Music",
-        "detail": "'Ruby Tuesday' — The Rolling Stones hit #1 in 1967."
-      },
-      {
-        "id": "hit60-158",
-        "front": "Love Is Here and Now You're Gone",
-        "answer": "The Supremes",
-        "date": "1967",
-        "meta": "Music",
-        "detail": "'Love Is Here and Now You're Gone' — The Supremes hit #1 in 1967."
-      },
-      {
+{
         "id": "hit60-159",
         "front": "Penny Lane",
         "answer": "The Beatles",
@@ -7711,63 +6637,15 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Penny Lane' — The Beatles hit #1 in 1967."
       },
-      {
-        "id": "hit60-160",
-        "front": "Happy Together",
-        "answer": "The Turtles",
-        "date": "1967",
-        "meta": "Music",
-        "detail": "'Happy Together' — The Turtles hit #1 in 1967."
-      },
-      {
-        "id": "hit60-161",
-        "front": "Somethin' Stupid",
-        "answer": "Nancy Sinatra and Frank Sinatra",
-        "date": "1967",
-        "meta": "Music",
-        "detail": "'Somethin' Stupid' — Nancy Sinatra and Frank Sinatra hit #1 in 1967."
-      },
-      {
-        "id": "hit60-162",
-        "front": "The Happening",
+{
+        "id": "hit60-146",
+        "front": "You Can't Hurry Love",
         "answer": "The Supremes",
-        "date": "1967",
+        "date": "1966",
         "meta": "Music",
-        "detail": "'The Happening' — The Supremes hit #1 in 1967."
+        "detail": "'You Can't Hurry Love' — The Supremes hit #1 in 1966."
       },
-      {
-        "id": "hit60-163",
-        "front": "Groovin'",
-        "answer": "The Young Rascals",
-        "date": "1967",
-        "meta": "Music",
-        "detail": "'Groovin'' — The Young Rascals hit #1 in 1967."
-      },
-      {
-        "id": "hit60-164",
-        "front": "Respect",
-        "answer": "Aretha Franklin",
-        "date": "1967",
-        "meta": "Music",
-        "detail": "'Respect' — Aretha Franklin hit #1 in 1967."
-      },
-      {
-        "id": "hit60-165",
-        "front": "Windy",
-        "answer": "The Association",
-        "date": "1967",
-        "meta": "Music",
-        "detail": "'Windy' — The Association hit #1 in 1967."
-      },
-      {
-        "id": "hit60-166",
-        "front": "Light My Fire",
-        "answer": "The Doors",
-        "date": "1967",
-        "meta": "Music",
-        "detail": "'Light My Fire' — The Doors hit #1 in 1967."
-      },
-      {
+{
         "id": "hit60-167",
         "front": "All You Need Is Love",
         "answer": "The Beatles",
@@ -7775,47 +6653,63 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'All You Need Is Love' — The Beatles hit #1 in 1967."
       },
-      {
-        "id": "hit60-168",
-        "front": "Ode to Billie Joe",
-        "answer": "Bobbie Gentry",
-        "date": "1967",
+{
+        "id": "hit60-125",
+        "front": "Get Off of My Cloud",
+        "answer": "The Rolling Stones",
+        "date": "1965",
         "meta": "Music",
-        "detail": "'Ode to Billie Joe' — Bobbie Gentry hit #1 in 1967."
+        "detail": "'Get Off of My Cloud' — The Rolling Stones hit #1 in 1965."
       },
-      {
-        "id": "hit60-169",
-        "front": "The Letter",
-        "answer": "Box Tops",
-        "date": "1967",
+{
+        "id": "hit60-24",
+        "front": "Surrender",
+        "answer": "Elvis Presley",
+        "date": "1961",
         "meta": "Music",
-        "detail": "'The Letter' — Box Tops hit #1 in 1967."
+        "detail": "'Surrender' — Elvis Presley hit #1 in 1961."
       },
-      {
-        "id": "hit60-170",
-        "front": "To Sir With Love",
-        "answer": "Lulu",
-        "date": "1967",
+{
+        "id": "hit60-7",
+        "front": "Everybody's Somebody's Fool",
+        "answer": "Connie Francis",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'To Sir With Love' — Lulu hit #1 in 1967."
+        "detail": "'Everybody's Somebody's Fool' — Connie Francis hit #1 in 1960."
       },
-      {
-        "id": "hit60-171",
-        "front": "Incense and Peppermints",
-        "answer": "Strawberry Alarm Clock",
-        "date": "1967",
+{
+        "id": "hit60-12",
+        "front": "The Twist",
+        "answer": "Chubby Checker",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'Incense and Peppermints' — Strawberry Alarm Clock hit #1 in 1967."
+        "detail": "'The Twist' — Chubby Checker hit #1 in 1960."
       },
-      {
-        "id": "hit60-172",
-        "front": "Daydream Believer",
-        "answer": "The Monkees",
-        "date": "1967",
+{
+        "id": "hit60-17",
+        "front": "Georgia on My Mind",
+        "answer": "Ray Charles",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'Daydream Believer' — The Monkees hit #1 in 1967."
+        "detail": "'Georgia on My Mind' — Ray Charles hit #1 in 1960."
       },
-      {
+{
+        "id": "hit60-76",
+        "front": "Blue Velvet",
+        "answer": "Bobby Vinton",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Blue Velvet' — Bobby Vinton hit #1 in 1963."
+      },
+{
+        "id": "hit60-59",
+        "front": "Big Girls Don't Cry",
+        "answer": "The Four Seasons",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Big Girls Don't Cry' — The Four Seasons hit #1 in 1962."
+      },
+{
         "id": "hit60-173",
         "front": "Hello, Goodbye",
         "answer": "The Beatles",
@@ -7823,103 +6717,119 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Hello, Goodbye' — The Beatles hit #1 in 1967."
       },
-      {
-        "id": "hit60-174",
-        "front": "Judy in Disguise (With Glasses)",
-        "answer": "John Fred & His Playboy Band",
-        "date": "1968",
+{
+        "id": "hit60-90",
+        "front": "I Get Around",
+        "answer": "The Beach Boys",
+        "date": "1964",
         "meta": "Music",
-        "detail": "'Judy in Disguise (With Glasses)' — John Fred & His Playboy Band hit #1 in 1968."
+        "detail": "'I Get Around' — The Beach Boys hit #1 in 1964."
       },
-      {
-        "id": "hit60-175",
-        "front": "Green Tambourine",
-        "answer": "The Lemon Pipers",
-        "date": "1968",
+{
+        "id": "hit60-152",
+        "front": "You Keep Me Hangin' On",
+        "answer": "The Supremes",
+        "date": "1966",
         "meta": "Music",
-        "detail": "'Green Tambourine' — The Lemon Pipers hit #1 in 1968."
+        "detail": "'You Keep Me Hangin' On' — The Supremes hit #1 in 1966."
       },
-      {
-        "id": "hit60-176",
-        "front": "Love Is Blue",
-        "answer": "Paul Mauriat",
-        "date": "1968",
+{
+        "id": "hit60-139",
+        "front": "Paint It Black",
+        "answer": "The Rolling Stones",
+        "date": "1966",
         "meta": "Music",
-        "detail": "'Love Is Blue' — Paul Mauriat hit #1 in 1968."
+        "detail": "'Paint It Black' — The Rolling Stones hit #1 in 1966."
       },
-      {
-        "id": "hit60-177",
-        "front": "(Sittin' On) The Dock of the Bay",
-        "answer": "Otis Redding",
-        "date": "1968",
+{
+        "id": "hit60-150",
+        "front": "Last Train to Clarksville",
+        "answer": "The Monkees",
+        "date": "1966",
         "meta": "Music",
-        "detail": "'(Sittin' On) The Dock of the Bay' — Otis Redding hit #1 in 1968."
+        "detail": "'Last Train to Clarksville' — The Monkees hit #1 in 1966."
       },
-      {
-        "id": "hit60-178",
-        "front": "Honey",
-        "answer": "Bobby Goldsboro",
-        "date": "1968",
+{
+        "id": "hit60-47",
+        "front": "Good Luck Charm",
+        "answer": "Elvis Presley",
+        "date": "1962",
         "meta": "Music",
-        "detail": "'Honey' — Bobby Goldsboro hit #1 in 1968."
+        "detail": "'Good Luck Charm' — Elvis Presley hit #1 in 1962."
       },
-      {
-        "id": "hit60-179",
-        "front": "Tighten Up",
-        "answer": "Archie Bell & the Drells",
-        "date": "1968",
+{
+        "id": "hit60-13",
+        "front": "My Heart Has a Mind of Its Own",
+        "answer": "Connie Francis",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'Tighten Up' — Archie Bell & the Drells hit #1 in 1968."
+        "detail": "'My Heart Has a Mind of Its Own' — Connie Francis hit #1 in 1960."
       },
-      {
-        "id": "hit60-180",
-        "front": "Mrs. Robinson",
-        "answer": "Simon & Garfunkel",
-        "date": "1968",
+{
+        "id": "hit60-9",
+        "front": "I'm Sorry",
+        "answer": "Brenda Lee",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'Mrs. Robinson' — Simon & Garfunkel hit #1 in 1968."
+        "detail": "'I'm Sorry' — Brenda Lee hit #1 in 1960."
       },
-      {
-        "id": "hit60-181",
-        "front": "This Guy's in Love with You",
-        "answer": "Herb Alpert",
-        "date": "1968",
+{
+        "id": "hit60-23",
+        "front": "Pony Time",
+        "answer": "Chubby Checker",
+        "date": "1961",
         "meta": "Music",
-        "detail": "'This Guy's in Love with You' — Herb Alpert hit #1 in 1968."
+        "detail": "'Pony Time' — Chubby Checker hit #1 in 1961."
       },
-      {
-        "id": "hit60-182",
-        "front": "Grazing in the Grass",
-        "answer": "Hugh Masekela",
-        "date": "1968",
+{
+        "id": "hit60-36",
+        "front": "Hit the Road Jack",
+        "answer": "Ray Charles",
+        "date": "1961",
         "meta": "Music",
-        "detail": "'Grazing in the Grass' — Hugh Masekela hit #1 in 1968."
+        "detail": "'Hit the Road Jack' — Ray Charles hit #1 in 1961."
       },
-      {
-        "id": "hit60-183",
-        "front": "Hello, I Love You",
-        "answer": "The Doors",
-        "date": "1968",
+{
+        "id": "hit60-21",
+        "front": "Will You Love Me Tomorrow",
+        "answer": "The Shirelles",
+        "date": "1961",
         "meta": "Music",
-        "detail": "'Hello, I Love You' — The Doors hit #1 in 1968."
+        "detail": "'Will You Love Me Tomorrow' — The Shirelles hit #1 in 1961."
       },
-      {
-        "id": "hit60-184",
-        "front": "People Got to Be Free",
-        "answer": "The Rascals",
-        "date": "1968",
+{
+        "id": "hit60-29",
+        "front": "Running Scared",
+        "answer": "Roy Orbison",
+        "date": "1961",
         "meta": "Music",
-        "detail": "'People Got to Be Free' — The Rascals hit #1 in 1968."
+        "detail": "'Running Scared' — Roy Orbison hit #1 in 1961."
       },
-      {
-        "id": "hit60-185",
-        "front": "Harper Valley P.T.A.",
-        "answer": "Jeannie C. Riley",
-        "date": "1968",
+{
+        "id": "hit60-81",
+        "front": "There! I've Said It Again",
+        "answer": "Bobby Vinton",
+        "date": "1964",
         "meta": "Music",
-        "detail": "'Harper Valley P.T.A.' — Jeannie C. Riley hit #1 in 1968."
+        "detail": "'There! I've Said It Again' — Bobby Vinton hit #1 in 1964."
       },
-      {
+{
+        "id": "hit60-55",
+        "front": "Sheila",
+        "answer": "Tommy Roe",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Sheila' — Tommy Roe hit #1 in 1962."
+      },
+{
+        "id": "hit60-64",
+        "front": "Walk Like a Man",
+        "answer": "The Four Seasons",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Walk Like a Man' — The Four Seasons hit #1 in 1963."
+      },
+{
         "id": "hit60-186",
         "front": "Hey Jude",
         "answer": "The Beatles",
@@ -7927,7 +6837,127 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Hey Jude' — The Beatles hit #1 in 1968."
       },
-      {
+{
+        "id": "hit60-114",
+        "front": "Help Me, Rhonda",
+        "answer": "The Beach Boys",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Help Me, Rhonda' — The Beach Boys hit #1 in 1965."
+      },
+{
+        "id": "hit60-158",
+        "front": "Love Is Here and Now You're Gone",
+        "answer": "The Supremes",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Love Is Here and Now You're Gone' — The Supremes hit #1 in 1967."
+      },
+{
+        "id": "hit60-104",
+        "front": "Downtown",
+        "answer": "Petula Clark",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Downtown' — Petula Clark hit #1 in 1965."
+      },
+{
+        "id": "hit60-105",
+        "front": "You've Lost That Lovin' Feelin'",
+        "answer": "The Righteous Brothers",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'You've Lost That Lovin' Feelin'' — The Righteous Brothers hit #1 in 1965."
+      },
+{
+        "id": "hit60-107",
+        "front": "My Girl",
+        "answer": "The Temptations",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'My Girl' — The Temptations hit #1 in 1965."
+      },
+{
+        "id": "hit60-112",
+        "front": "Mrs. Brown, You've Got a Lovely Daughter",
+        "answer": "Herman's Hermits",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Mrs. Brown, You've Got a Lovely Daughter' — Herman's Hermits hit #1 in 1965."
+      },
+{
+        "id": "hit60-116",
+        "front": "I Can't Help Myself (Sugar Pie, Honey Bunch)",
+        "answer": "Four Tops",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'I Can't Help Myself (Sugar Pie, Honey Bunch)' — Four Tops hit #1 in 1965."
+      },
+{
+        "id": "hit60-117",
+        "front": "Mr. Tambourine Man",
+        "answer": "The Byrds",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Mr. Tambourine Man' — The Byrds hit #1 in 1965."
+      },
+{
+        "id": "hit60-157",
+        "front": "Ruby Tuesday",
+        "answer": "The Rolling Stones",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Ruby Tuesday' — The Rolling Stones hit #1 in 1967."
+      },
+{
+        "id": "hit60-129",
+        "front": "The Sound of Silence",
+        "answer": "Simon & Garfunkel",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'The Sound of Silence' — Simon & Garfunkel hit #1 in 1966."
+      },
+{
+        "id": "hit60-136",
+        "front": "Good Lovin'",
+        "answer": "The Young Rascals",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Good Lovin'' — The Young Rascals hit #1 in 1966."
+      },
+{
+        "id": "hit60-142",
+        "front": "Hanky Panky",
+        "answer": "Tommy James and the Shondells",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Hanky Panky' — Tommy James and the Shondells hit #1 in 1966."
+      },
+{
+        "id": "hit60-147",
+        "front": "Cherish",
+        "answer": "The Association",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Cherish' — The Association hit #1 in 1966."
+      },
+{
+        "id": "hit60-155",
+        "front": "I'm a Believer",
+        "answer": "The Monkees",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'I'm a Believer' — The Monkees hit #1 in 1966."
+      },
+{
+        "id": "hit60-166",
+        "front": "Light My Fire",
+        "answer": "The Doors",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Light My Fire' — The Doors hit #1 in 1967."
+      },
+{
         "id": "hit60-187",
         "front": "Love Child",
         "answer": "Diana Ross & the Supremes",
@@ -7935,39 +6965,7 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Love Child' — Diana Ross & the Supremes hit #1 in 1968."
       },
-      {
-        "id": "hit60-188",
-        "front": "I Heard It Through the Grapevine",
-        "answer": "Marvin Gaye",
-        "date": "1968",
-        "meta": "Music",
-        "detail": "'I Heard It Through the Grapevine' — Marvin Gaye hit #1 in 1968."
-      },
-      {
-        "id": "hit60-189",
-        "front": "Crimson and Clover",
-        "answer": "Tommy James and the Shondells",
-        "date": "1969",
-        "meta": "Music",
-        "detail": "'Crimson and Clover' — Tommy James and the Shondells hit #1 in 1969."
-      },
-      {
-        "id": "hit60-190",
-        "front": "Everyday People",
-        "answer": "Sly and the Family Stone",
-        "date": "1969",
-        "meta": "Music",
-        "detail": "'Everyday People' — Sly and the Family Stone hit #1 in 1969."
-      },
-      {
-        "id": "hit60-191",
-        "front": "Dizzy",
-        "answer": "Tommy Roe",
-        "date": "1969",
-        "meta": "Music",
-        "detail": "'Dizzy' — Tommy Roe hit #1 in 1969."
-      },
-      {
+{
         "id": "hit60-192",
         "front": "Aquarius/Let the Sunshine In",
         "answer": "The 5th Dimension",
@@ -7975,55 +6973,39 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Aquarius/Let the Sunshine In' — The 5th Dimension hit #1 in 1969."
       },
-      {
-        "id": "hit60-193",
-        "front": "Get Back",
-        "answer": "The Beatles with Billy Preston",
-        "date": "1969",
+{
+        "id": "hit60-1",
+        "front": "El Paso",
+        "answer": "Marty Robbins",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'Get Back' — The Beatles with Billy Preston hit #1 in 1969."
+        "detail": "'El Paso' — Marty Robbins hit #1 in 1960."
       },
-      {
-        "id": "hit60-194",
-        "front": "Love Theme from Romeo and Juliet",
-        "answer": "Henry Mancini",
-        "date": "1969",
+{
+        "id": "hit60-2",
+        "front": "Running Bear",
+        "answer": "Johnny Preston",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'Love Theme from Romeo and Juliet' — Henry Mancini hit #1 in 1969."
+        "detail": "'Running Bear' — Johnny Preston hit #1 in 1960."
       },
-      {
-        "id": "hit60-195",
-        "front": "In the Year 2525",
-        "answer": "Zager and Evans",
-        "date": "1969",
+{
+        "id": "hit60-3",
+        "front": "Teen Angel",
+        "answer": "Mark Dinning",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'In the Year 2525' — Zager and Evans hit #1 in 1969."
+        "detail": "'Teen Angel' — Mark Dinning hit #1 in 1960."
       },
-      {
-        "id": "hit60-196",
-        "front": "Honky Tonk Women",
-        "answer": "The Rolling Stones",
-        "date": "1969",
+{
+        "id": "hit60-4",
+        "front": "Theme from 'A Summer Place'",
+        "answer": "Percy Faith",
+        "date": "1960",
         "meta": "Music",
-        "detail": "'Honky Tonk Women' — The Rolling Stones hit #1 in 1969."
+        "detail": "'Theme from 'A Summer Place'' — Percy Faith hit #1 in 1960."
       },
-      {
-        "id": "hit60-197",
-        "front": "Sugar, Sugar",
-        "answer": "The Archies",
-        "date": "1969",
-        "meta": "Music",
-        "detail": "'Sugar, Sugar' — The Archies hit #1 in 1969."
-      },
-      {
-        "id": "hit60-198",
-        "front": "I Can't Get Next to You",
-        "answer": "The Temptations",
-        "date": "1969",
-        "meta": "Music",
-        "detail": "'I Can't Get Next to You' — The Temptations hit #1 in 1969."
-      },
-      {
+{
         "id": "hit60-199",
         "front": "Suspicious Minds",
         "answer": "Elvis Presley",
@@ -8031,15 +7013,487 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Suspicious Minds' — Elvis Presley hit #1 in 1969."
       },
-      {
-        "id": "hit60-200",
-        "front": "Wedding Bell Blues",
-        "answer": "The 5th Dimension",
+{
+        "id": "hit60-6",
+        "front": "Cathy's Clown",
+        "answer": "The Everly Brothers",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Cathy's Clown' — The Everly Brothers hit #1 in 1960."
+      },
+{
+        "id": "hit60-45",
+        "front": "Don't Break the Heart That Loves You",
+        "answer": "Connie Francis",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Don't Break the Heart That Loves You' — Connie Francis hit #1 in 1962."
+      },
+{
+        "id": "hit60-8",
+        "front": "Alley-Oop",
+        "answer": "Hollywood Argyles",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Alley-Oop' — Hollywood Argyles hit #1 in 1960."
+      },
+{
+        "id": "hit60-16",
+        "front": "I Want to Be Wanted",
+        "answer": "Brenda Lee",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'I Want to Be Wanted' — Brenda Lee hit #1 in 1960."
+      },
+{
+        "id": "hit60-10",
+        "front": "Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini",
+        "answer": "Brian Hyland",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini' — Brian Hyland hit #1 in 1960."
+      },
+{
+        "id": "hit60-41",
+        "front": "The Twist",
+        "answer": "Chubby Checker",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'The Twist' — Chubby Checker hit #1 in 1962."
+      },
+{
+        "id": "hit60-14",
+        "front": "Mr. Custer",
+        "answer": "Larry Verne",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Mr. Custer' — Larry Verne hit #1 in 1960."
+      },
+{
+        "id": "hit60-15",
+        "front": "Save the Last Dance for Me",
+        "answer": "The Drifters",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Save the Last Dance for Me' — The Drifters hit #1 in 1960."
+      },
+{
+        "id": "hit60-50",
+        "front": "I Can't Stop Loving You",
+        "answer": "Ray Charles",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'I Can't Stop Loving You' — Ray Charles hit #1 in 1962."
+      },
+{
+        "id": "hit60-18",
+        "front": "Stay",
+        "answer": "Maurice Williams and the Zodiacs",
+        "date": "1960",
+        "meta": "Music",
+        "detail": "'Stay' — Maurice Williams and the Zodiacs hit #1 in 1960."
+      },
+{
+        "id": "hit60-20",
+        "front": "Wonderland by Night",
+        "answer": "Bert Kaempfert",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Wonderland by Night' — Bert Kaempfert hit #1 in 1961."
+      },
+{
+        "id": "hit60-48",
+        "front": "Soldier Boy",
+        "answer": "The Shirelles",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Soldier Boy' — The Shirelles hit #1 in 1962."
+      },
+{
+        "id": "hit60-22",
+        "front": "Calcutta",
+        "answer": "Lawrence Welk",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Calcutta' — Lawrence Welk hit #1 in 1961."
+      },
+{
+        "id": "hit60-25",
+        "front": "Blue Moon",
+        "answer": "The Marcels",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Blue Moon' — The Marcels hit #1 in 1961."
+      },
+{
+        "id": "hit60-26",
+        "front": "Runaway",
+        "answer": "Del Shannon",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Runaway' — Del Shannon hit #1 in 1961."
+      },
+{
+        "id": "hit60-27",
+        "front": "Mother-in-Law",
+        "answer": "Ernie K-Doe",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Mother-in-Law' — Ernie K-Doe hit #1 in 1961."
+      },
+{
+        "id": "hit60-28",
+        "front": "Travelin' Man",
+        "answer": "Ricky Nelson",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Travelin' Man' — Ricky Nelson hit #1 in 1961."
+      },
+{
+        "id": "hit60-96",
+        "front": "Oh, Pretty Woman",
+        "answer": "Roy Orbison",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Oh, Pretty Woman' — Roy Orbison hit #1 in 1964."
+      },
+{
+        "id": "hit60-30",
+        "front": "Moody River",
+        "answer": "Pat Boone",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Moody River' — Pat Boone hit #1 in 1961."
+      },
+{
+        "id": "hit60-31",
+        "front": "Quarter to Three",
+        "answer": "Gary U.S. Bonds",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Quarter to Three' — Gary U.S. Bonds hit #1 in 1961."
+      },
+{
+        "id": "hit60-32",
+        "front": "Tossin' and Turnin'",
+        "answer": "Bobby Lewis",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Tossin' and Turnin'' — Bobby Lewis hit #1 in 1961."
+      },
+{
+        "id": "hit60-33",
+        "front": "Wooden Heart (Muss I Denn)",
+        "answer": "Joe Dowell",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Wooden Heart (Muss I Denn)' — Joe Dowell hit #1 in 1961."
+      },
+{
+        "id": "hit60-34",
+        "front": "Michael",
+        "answer": "The Highwaymen",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Michael' — The Highwaymen hit #1 in 1961."
+      },
+{
+        "id": "hit60-35",
+        "front": "Take Good Care of My Baby",
+        "answer": "Bobby Vee",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Take Good Care of My Baby' — Bobby Vee hit #1 in 1961."
+      },
+{
+        "id": "hit60-37",
+        "front": "Runaround Sue",
+        "answer": "Dion",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Runaround Sue' — Dion hit #1 in 1961."
+      },
+{
+        "id": "hit60-38",
+        "front": "Big Bad John",
+        "answer": "Jimmy Dean",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Big Bad John' — Jimmy Dean hit #1 in 1961."
+      },
+{
+        "id": "hit60-39",
+        "front": "Please Mr. Postman",
+        "answer": "The Marvelettes",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'Please Mr. Postman' — The Marvelettes hit #1 in 1961."
+      },
+{
+        "id": "hit60-40",
+        "front": "The Lion Sleeps Tonight",
+        "answer": "The Tokens",
+        "date": "1961",
+        "meta": "Music",
+        "detail": "'The Lion Sleeps Tonight' — The Tokens hit #1 in 1961."
+      },
+{
+        "id": "hit60-42",
+        "front": "Peppermint Twist",
+        "answer": "Joey Dee and the Starliters",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Peppermint Twist' — Joey Dee and the Starliters hit #1 in 1962."
+      },
+{
+        "id": "hit60-43",
+        "front": "Duke of Earl",
+        "answer": "Gene Chandler",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Duke of Earl' — Gene Chandler hit #1 in 1962."
+      },
+{
+        "id": "hit60-44",
+        "front": "Hey! Baby",
+        "answer": "Bruce Channel",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Hey! Baby' — Bruce Channel hit #1 in 1962."
+      },
+{
+        "id": "hit60-46",
+        "front": "Johnny Angel",
+        "answer": "Shelley Fabares",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Johnny Angel' — Shelley Fabares hit #1 in 1962."
+      },
+{
+        "id": "hit60-49",
+        "front": "Stranger on the Shore",
+        "answer": "Mr. Acker Bilk",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Stranger on the Shore' — Mr. Acker Bilk hit #1 in 1962."
+      },
+{
+        "id": "hit60-51",
+        "front": "The Stripper",
+        "answer": "David Rose",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'The Stripper' — David Rose hit #1 in 1962."
+      },
+{
+        "id": "hit60-101",
+        "front": "Mr. Lonely",
+        "answer": "Bobby Vinton",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Mr. Lonely' — Bobby Vinton hit #1 in 1964."
+      },
+{
+        "id": "hit60-53",
+        "front": "Breaking Up Is Hard to Do",
+        "answer": "Neil Sedaka",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Breaking Up Is Hard to Do' — Neil Sedaka hit #1 in 1962."
+      },
+{
+        "id": "hit60-54",
+        "front": "The Loco-Motion",
+        "answer": "Little Eva",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'The Loco-Motion' — Little Eva hit #1 in 1962."
+      },
+{
+        "id": "hit60-191",
+        "front": "Dizzy",
+        "answer": "Tommy Roe",
         "date": "1969",
         "meta": "Music",
-        "detail": "'Wedding Bell Blues' — The 5th Dimension hit #1 in 1969."
+        "detail": "'Dizzy' — Tommy Roe hit #1 in 1969."
       },
-      {
+{
+        "id": "hit60-91",
+        "front": "Rag Doll",
+        "answer": "The Four Seasons",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Rag Doll' — The Four Seasons hit #1 in 1964."
+      },
+{
+        "id": "hit60-57",
+        "front": "Monster Mash",
+        "answer": "Bobby \"Boris\" Pickett and the Crypt-Kickers",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Monster Mash' — Bobby \"Boris\" Pickett and the Crypt-Kickers hit #1 in 1962."
+      },
+{
+        "id": "hit60-58",
+        "front": "He's a Rebel",
+        "answer": "The Crystals",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'He's a Rebel' — The Crystals hit #1 in 1962."
+      },
+{
+        "id": "hit60-60",
+        "front": "Telstar",
+        "answer": "The Tornados",
+        "date": "1962",
+        "meta": "Music",
+        "detail": "'Telstar' — The Tornados hit #1 in 1962."
+      },
+{
+        "id": "hit60-61",
+        "front": "Go Away Little Girl",
+        "answer": "Steve Lawrence",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Go Away Little Girl' — Steve Lawrence hit #1 in 1963."
+      },
+{
+        "id": "hit60-62",
+        "front": "Walk Right In",
+        "answer": "The Rooftop Singers",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Walk Right In' — The Rooftop Singers hit #1 in 1963."
+      },
+{
+        "id": "hit60-63",
+        "front": "Hey Paula",
+        "answer": "Paul & Paula",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Hey Paula' — Paul & Paula hit #1 in 1963."
+      },
+{
+        "id": "hit60-65",
+        "front": "Our Day Will Come",
+        "answer": "Ruby & the Romantics",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Our Day Will Come' — Ruby & the Romantics hit #1 in 1963."
+      },
+{
+        "id": "hit60-66",
+        "front": "He's So Fine",
+        "answer": "The Chiffons",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'He's So Fine' — The Chiffons hit #1 in 1963."
+      },
+{
+        "id": "hit60-67",
+        "front": "I Will Follow Him",
+        "answer": "Little Peggy March",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'I Will Follow Him' — Little Peggy March hit #1 in 1963."
+      },
+{
+        "id": "hit60-68",
+        "front": "If You Wanna Be Happy",
+        "answer": "Jimmy Soul",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'If You Wanna Be Happy' — Jimmy Soul hit #1 in 1963."
+      },
+{
+        "id": "hit60-69",
+        "front": "It's My Party",
+        "answer": "Lesley Gore",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'It's My Party' — Lesley Gore hit #1 in 1963."
+      },
+{
+        "id": "hit60-70",
+        "front": "Sukiyaki",
+        "answer": "Kyu Sakamoto",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Sukiyaki' — Kyu Sakamoto hit #1 in 1963."
+      },
+{
+        "id": "hit60-71",
+        "front": "Easier Said Than Done",
+        "answer": "The Essex",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Easier Said Than Done' — The Essex hit #1 in 1963."
+      },
+{
+        "id": "hit60-72",
+        "front": "Surf City",
+        "answer": "Jan and Dean",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Surf City' — Jan and Dean hit #1 in 1963."
+      },
+{
+        "id": "hit60-73",
+        "front": "So Much in Love",
+        "answer": "The Tymes",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'So Much in Love' — The Tymes hit #1 in 1963."
+      },
+{
+        "id": "hit60-74",
+        "front": "Fingertips",
+        "answer": "Little Stevie Wonder",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Fingertips' — Little Stevie Wonder hit #1 in 1963."
+      },
+{
+        "id": "hit60-75",
+        "front": "My Boyfriend's Back",
+        "answer": "The Angels",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'My Boyfriend's Back' — The Angels hit #1 in 1963."
+      },
+{
+        "id": "hit60-77",
+        "front": "Sugar Shack",
+        "answer": "Jimmy Gilmer and the Fireballs",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Sugar Shack' — Jimmy Gilmer and the Fireballs hit #1 in 1963."
+      },
+{
+        "id": "hit60-78",
+        "front": "Deep Purple",
+        "answer": "Nino Tempo and April Stevens",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Deep Purple' — Nino Tempo and April Stevens hit #1 in 1963."
+      },
+{
+        "id": "hit60-79",
+        "front": "I'm Leaving It Up to You",
+        "answer": "Dale & Grace",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'I'm Leaving It Up to You' — Dale & Grace hit #1 in 1963."
+      },
+{
+        "id": "hit60-80",
+        "front": "Dominique",
+        "answer": "The Singing Nun",
+        "date": "1963",
+        "meta": "Music",
+        "detail": "'Dominique' — The Singing Nun hit #1 in 1963."
+      },
+{
         "id": "hit60-201",
         "front": "Come Together / Something",
         "answer": "The Beatles",
@@ -8047,7 +7501,559 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Come Together / Something' — The Beatles hit #1 in 1969."
       },
-      {
+{
+        "id": "hit60-85",
+        "front": "Hello, Dolly!",
+        "answer": "Louis Armstrong",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Hello, Dolly!' — Louis Armstrong hit #1 in 1964."
+      },
+{
+        "id": "hit60-86",
+        "front": "My Guy",
+        "answer": "Mary Wells",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'My Guy' — Mary Wells hit #1 in 1964."
+      },
+{
+        "id": "hit60-88",
+        "front": "Chapel of Love",
+        "answer": "The Dixie Cups",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Chapel of Love' — The Dixie Cups hit #1 in 1964."
+      },
+{
+        "id": "hit60-89",
+        "front": "A World Without Love",
+        "answer": "Peter and Gordon",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'A World Without Love' — Peter and Gordon hit #1 in 1964."
+      },
+{
+        "id": "hit60-154",
+        "front": "Good Vibrations",
+        "answer": "The Beach Boys",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Good Vibrations' — The Beach Boys hit #1 in 1966."
+      },
+{
+        "id": "hit60-93",
+        "front": "Everybody Loves Somebody",
+        "answer": "Dean Martin",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Everybody Loves Somebody' — Dean Martin hit #1 in 1964."
+      },
+{
+        "id": "hit60-162",
+        "front": "The Happening",
+        "answer": "The Supremes",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'The Happening' — The Supremes hit #1 in 1967."
+      },
+{
+        "id": "hit60-95",
+        "front": "The House of the Rising Sun",
+        "answer": "The Animals",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'The House of the Rising Sun' — The Animals hit #1 in 1964."
+      },
+{
+        "id": "hit60-97",
+        "front": "Do Wah Diddy Diddy",
+        "answer": "Manfred Mann",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Do Wah Diddy Diddy' — Manfred Mann hit #1 in 1964."
+      },
+{
+        "id": "hit60-99",
+        "front": "Leader of the Pack",
+        "answer": "The Shangri-Las",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Leader of the Pack' — The Shangri-Las hit #1 in 1964."
+      },
+{
+        "id": "hit60-100",
+        "front": "Ringo",
+        "answer": "Lorne Greene",
+        "date": "1964",
+        "meta": "Music",
+        "detail": "'Ringo' — Lorne Greene hit #1 in 1964."
+      },
+{
+        "id": "hit60-131",
+        "front": "My Love",
+        "answer": "Petula Clark",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'My Love' — Petula Clark hit #1 in 1966."
+      },
+{
+        "id": "hit60-135",
+        "front": "(You're My) Soul and Inspiration",
+        "answer": "The Righteous Brothers",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'(You're My) Soul and Inspiration' — The Righteous Brothers hit #1 in 1966."
+      },
+{
+        "id": "hit60-106",
+        "front": "This Diamond Ring",
+        "answer": "Gary Lewis & The Playboys",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'This Diamond Ring' — Gary Lewis & The Playboys hit #1 in 1965."
+      },
+{
+        "id": "hit60-198",
+        "front": "I Can't Get Next to You",
+        "answer": "The Temptations",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'I Can't Get Next to You' — The Temptations hit #1 in 1969."
+      },
+{
+        "id": "hit60-110",
+        "front": "I'm Telling You Now",
+        "answer": "Freddie and the Dreamers",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'I'm Telling You Now' — Freddie and the Dreamers hit #1 in 1965."
+      },
+{
+        "id": "hit60-111",
+        "front": "Game of Love",
+        "answer": "Wayne Fontana & The Mindbenders",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Game of Love' — Wayne Fontana & The Mindbenders hit #1 in 1965."
+      },
+{
+        "id": "hit60-119",
+        "front": "I'm Henry VIII, I Am",
+        "answer": "Herman's Hermits",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'I'm Henry VIII, I Am' — Herman's Hermits hit #1 in 1965."
+      },
+{
+        "id": "hit60-148",
+        "front": "Reach Out I'll Be There",
+        "answer": "Four Tops",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Reach Out I'll Be There' — Four Tops hit #1 in 1966."
+      },
+{
+        "id": "hit60-127",
+        "front": "Turn! Turn! Turn! (To Everything There Is a Season)",
+        "answer": "The Byrds",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Turn! Turn! Turn! (To Everything There Is a Season)' — The Byrds hit #1 in 1965."
+      },
+{
+        "id": "hit60-196",
+        "front": "Honky Tonk Women",
+        "answer": "The Rolling Stones",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Honky Tonk Women' — The Rolling Stones hit #1 in 1969."
+      },
+{
+        "id": "hit60-120",
+        "front": "I Got You Babe",
+        "answer": "Sonny & Cher",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'I Got You Babe' — Sonny & Cher hit #1 in 1965."
+      },
+{
+        "id": "hit60-122",
+        "front": "Eve of Destruction",
+        "answer": "Barry McGuire",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Eve of Destruction' — Barry McGuire hit #1 in 1965."
+      },
+{
+        "id": "hit60-123",
+        "front": "Hang On Sloopy",
+        "answer": "The McCoys",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Hang On Sloopy' — The McCoys hit #1 in 1965."
+      },
+{
+        "id": "hit60-128",
+        "front": "Over and Over",
+        "answer": "The Dave Clark Five",
+        "date": "1965",
+        "meta": "Music",
+        "detail": "'Over and Over' — The Dave Clark Five hit #1 in 1965."
+      },
+{
+        "id": "hit60-180",
+        "front": "Mrs. Robinson",
+        "answer": "Simon & Garfunkel",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Mrs. Robinson' — Simon & Garfunkel hit #1 in 1968."
+      },
+{
+        "id": "hit60-132",
+        "front": "Lightnin' Strikes",
+        "answer": "Lou Christie",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Lightnin' Strikes' — Lou Christie hit #1 in 1966."
+      },
+{
+        "id": "hit60-133",
+        "front": "These Boots Are Made for Walkin'",
+        "answer": "Nancy Sinatra",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'These Boots Are Made for Walkin'' — Nancy Sinatra hit #1 in 1966."
+      },
+{
+        "id": "hit60-134",
+        "front": "The Ballad of the Green Berets",
+        "answer": "Barry Sadler",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'The Ballad of the Green Berets' — Barry Sadler hit #1 in 1966."
+      },
+{
+        "id": "hit60-163",
+        "front": "Groovin'",
+        "answer": "The Young Rascals",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Groovin'' — The Young Rascals hit #1 in 1967."
+      },
+{
+        "id": "hit60-137",
+        "front": "Monday, Monday",
+        "answer": "The Mamas & the Papas",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Monday, Monday' — The Mamas & the Papas hit #1 in 1966."
+      },
+{
+        "id": "hit60-138",
+        "front": "When a Man Loves a Woman",
+        "answer": "Percy Sledge",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'When a Man Loves a Woman' — Percy Sledge hit #1 in 1966."
+      },
+{
+        "id": "hit60-141",
+        "front": "Strangers in the Night",
+        "answer": "Frank Sinatra",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Strangers in the Night' — Frank Sinatra hit #1 in 1966."
+      },
+{
+        "id": "hit60-189",
+        "front": "Crimson and Clover",
+        "answer": "Tommy James and the Shondells",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Crimson and Clover' — Tommy James and the Shondells hit #1 in 1969."
+      },
+{
+        "id": "hit60-143",
+        "front": "Wild Thing",
+        "answer": "The Troggs",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Wild Thing' — The Troggs hit #1 in 1966."
+      },
+{
+        "id": "hit60-144",
+        "front": "Summer in the City",
+        "answer": "The Lovin' Spoonful",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Summer in the City' — The Lovin' Spoonful hit #1 in 1966."
+      },
+{
+        "id": "hit60-145",
+        "front": "Sunshine Superman",
+        "answer": "Donovan",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Sunshine Superman' — Donovan hit #1 in 1966."
+      },
+{
+        "id": "hit60-165",
+        "front": "Windy",
+        "answer": "The Association",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Windy' — The Association hit #1 in 1967."
+      },
+{
+        "id": "hit60-149",
+        "front": "96 Tears",
+        "answer": "? & the Mysterians",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'96 Tears' — ? & the Mysterians hit #1 in 1966."
+      },
+{
+        "id": "hit60-172",
+        "front": "Daydream Believer",
+        "answer": "The Monkees",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Daydream Believer' — The Monkees hit #1 in 1967."
+      },
+{
+        "id": "hit60-151",
+        "front": "Poor Side of Town",
+        "answer": "Johnny Rivers",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Poor Side of Town' — Johnny Rivers hit #1 in 1966."
+      },
+{
+        "id": "hit60-153",
+        "front": "Winchester Cathedral",
+        "answer": "The New Vaudeville Band",
+        "date": "1966",
+        "meta": "Music",
+        "detail": "'Winchester Cathedral' — The New Vaudeville Band hit #1 in 1966."
+      },
+{
+        "id": "hit60-156",
+        "front": "Kind of a Drag",
+        "answer": "The Buckinghams",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Kind of a Drag' — The Buckinghams hit #1 in 1967."
+      },
+{
+        "id": "hit60-160",
+        "front": "Happy Together",
+        "answer": "The Turtles",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Happy Together' — The Turtles hit #1 in 1967."
+      },
+{
+        "id": "hit60-161",
+        "front": "Somethin' Stupid",
+        "answer": "Nancy Sinatra and Frank Sinatra",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Somethin' Stupid' — Nancy Sinatra and Frank Sinatra hit #1 in 1967."
+      },
+{
+        "id": "hit60-164",
+        "front": "Respect",
+        "answer": "Aretha Franklin",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Respect' — Aretha Franklin hit #1 in 1967."
+      },
+{
+        "id": "hit60-183",
+        "front": "Hello, I Love You",
+        "answer": "The Doors",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Hello, I Love You' — The Doors hit #1 in 1968."
+      },
+{
+        "id": "hit60-168",
+        "front": "Ode to Billie Joe",
+        "answer": "Bobbie Gentry",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Ode to Billie Joe' — Bobbie Gentry hit #1 in 1967."
+      },
+{
+        "id": "hit60-169",
+        "front": "The Letter",
+        "answer": "Box Tops",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'The Letter' — Box Tops hit #1 in 1967."
+      },
+{
+        "id": "hit60-170",
+        "front": "To Sir With Love",
+        "answer": "Lulu",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'To Sir With Love' — Lulu hit #1 in 1967."
+      },
+{
+        "id": "hit60-171",
+        "front": "Incense and Peppermints",
+        "answer": "Strawberry Alarm Clock",
+        "date": "1967",
+        "meta": "Music",
+        "detail": "'Incense and Peppermints' — Strawberry Alarm Clock hit #1 in 1967."
+      },
+{
+        "id": "hit60-174",
+        "front": "Judy in Disguise (With Glasses)",
+        "answer": "John Fred & His Playboy Band",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Judy in Disguise (With Glasses)' — John Fred & His Playboy Band hit #1 in 1968."
+      },
+{
+        "id": "hit60-175",
+        "front": "Green Tambourine",
+        "answer": "The Lemon Pipers",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Green Tambourine' — The Lemon Pipers hit #1 in 1968."
+      },
+{
+        "id": "hit60-176",
+        "front": "Love Is Blue",
+        "answer": "Paul Mauriat",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Love Is Blue' — Paul Mauriat hit #1 in 1968."
+      },
+{
+        "id": "hit60-177",
+        "front": "(Sittin' On) The Dock of the Bay",
+        "answer": "Otis Redding",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'(Sittin' On) The Dock of the Bay' — Otis Redding hit #1 in 1968."
+      },
+{
+        "id": "hit60-178",
+        "front": "Honey",
+        "answer": "Bobby Goldsboro",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Honey' — Bobby Goldsboro hit #1 in 1968."
+      },
+{
+        "id": "hit60-179",
+        "front": "Tighten Up",
+        "answer": "Archie Bell & the Drells",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Tighten Up' — Archie Bell & the Drells hit #1 in 1968."
+      },
+{
+        "id": "hit60-181",
+        "front": "This Guy's in Love with You",
+        "answer": "Herb Alpert",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'This Guy's in Love with You' — Herb Alpert hit #1 in 1968."
+      },
+{
+        "id": "hit60-182",
+        "front": "Grazing in the Grass",
+        "answer": "Hugh Masekela",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Grazing in the Grass' — Hugh Masekela hit #1 in 1968."
+      },
+{
+        "id": "hit60-184",
+        "front": "People Got to Be Free",
+        "answer": "The Rascals",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'People Got to Be Free' — The Rascals hit #1 in 1968."
+      },
+{
+        "id": "hit60-185",
+        "front": "Harper Valley P.T.A.",
+        "answer": "Jeannie C. Riley",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'Harper Valley P.T.A.' — Jeannie C. Riley hit #1 in 1968."
+      },
+{
+        "id": "hit60-204",
+        "front": "Someday We'll Be Together",
+        "answer": "Diana Ross & the Supremes",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Someday We'll Be Together' — Diana Ross & the Supremes hit #1 in 1969."
+      },
+{
+        "id": "hit60-188",
+        "front": "I Heard It Through the Grapevine",
+        "answer": "Marvin Gaye",
+        "date": "1968",
+        "meta": "Music",
+        "detail": "'I Heard It Through the Grapevine' — Marvin Gaye hit #1 in 1968."
+      },
+{
+        "id": "hit60-190",
+        "front": "Everyday People",
+        "answer": "Sly and the Family Stone",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Everyday People' — Sly and the Family Stone hit #1 in 1969."
+      },
+{
+        "id": "hit60-200",
+        "front": "Wedding Bell Blues",
+        "answer": "The 5th Dimension",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Wedding Bell Blues' — The 5th Dimension hit #1 in 1969."
+      },
+{
+        "id": "hit60-193",
+        "front": "Get Back",
+        "answer": "The Beatles with Billy Preston",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Get Back' — The Beatles with Billy Preston hit #1 in 1969."
+      },
+{
+        "id": "hit60-194",
+        "front": "Love Theme from Romeo and Juliet",
+        "answer": "Henry Mancini",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Love Theme from Romeo and Juliet' — Henry Mancini hit #1 in 1969."
+      },
+{
+        "id": "hit60-195",
+        "front": "In the Year 2525",
+        "answer": "Zager and Evans",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'In the Year 2525' — Zager and Evans hit #1 in 1969."
+      },
+{
+        "id": "hit60-197",
+        "front": "Sugar, Sugar",
+        "answer": "The Archies",
+        "date": "1969",
+        "meta": "Music",
+        "detail": "'Sugar, Sugar' — The Archies hit #1 in 1969."
+      },
+{
         "id": "hit60-202",
         "front": "Na Na Hey Hey Kiss Him Goodbye",
         "answer": "Steam",
@@ -8055,23 +8061,14 @@ export const CANON_COURSES = [
         "meta": "Music",
         "detail": "'Na Na Hey Hey Kiss Him Goodbye' — Steam hit #1 in 1969."
       },
-      {
+{
         "id": "hit60-203",
         "front": "Leaving on a Jet Plane",
         "answer": "Peter, Paul & Mary",
         "date": "1969",
         "meta": "Music",
         "detail": "'Leaving on a Jet Plane' — Peter, Paul & Mary hit #1 in 1969."
-      },
-      {
-        "id": "hit60-204",
-        "front": "Someday We'll Be Together",
-        "answer": "Diana Ross & the Supremes",
-        "date": "1969",
-        "meta": "Music",
-        "detail": "'Someday We'll Be Together' — Diana Ross & the Supremes hit #1 in 1969."
-      }
-    ]
+      }]
   },
   {
     "id": "hits-70s",
