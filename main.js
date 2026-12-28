@@ -463,7 +463,7 @@ function home() {
     </div></section>
     <section class="courses-section"><div class="section-label-row"><h2>SOLO QUIZ — BY CATEGORY</h2><button data-go="allCourses">All ›</button></div><div class="course-list">${categories}</div></section>
     <div class="home-summary">${totalAttempts ? `${totalAttempts} answers practiced` : 'Start small. Keep showing up.'}</div>
-    <div class="ads-note">A note on ads: Trivia Trainer is free right now, with no ads. Down the road I'll add light ads to help keep the lights on — and there will always be a one-time $2.99 remove-ads option. No subscriptions, ever.</div>
+    <div class="ads-note">A note on ads: Trivia Trainer is free with light ads to help keep the lights on. Prefer none? There's a one-time $2.99 remove-ads option in the Android app. No subscriptions, ever.</div>
     <div class="ads-note">Get the app: Trivia Trainer is free on <a href="https://play.google.com/store/apps/details?id=com.nelsonapp.triviatrainer" target="_blank" rel="noopener">Google Play for Android</a>. On an iPhone? There's no App Store version — this web version is the iPhone version. Tap Share, then “Add to Home Screen,” and it works like an app.</div>`, 'home', 'hub');
   bind({
     todayCanon: () => studySession('presidents', 20, 10, true),
@@ -1346,13 +1346,13 @@ function lobby() {
   const selectedLevel = store.matchLevel;
   const chips = [{ name: 'All categories', value: -1 }, ...APP_CATS.map((name, i) => ({ name, value: i }))].map(({ name, value }) =>
     `<button class="category-chip ${selected === value ? 'selected' : ''}" data-category="${value}">${escapeHTML(name)}</button>`).join('');
-  const humans = [{ name: store.name, initials: store.name.slice(0, 2).toUpperCase(), host: true }, { name: 'Kayla', initials: 'KA' }, { name: 'August', initials: 'AU' }];
+  const humans = [{ name: store.name, initials: store.name.slice(0, 2).toUpperCase(), host: true }];
   const bots = ['Ada', 'Niels'].slice(0, store.botCount);
   const categoryLabel = selected < 0 ? 'All categories' : APP_CATS[selected];
   show(`${screenHeader('Play Together', 'Lobby · buzzer match')}
     <p class="mode-description">One phone, your whole crew — take turns and buzz in.</p>
     <section class="room-code-hero"><div class="room-code-label">ROOM CODE</div><div class="room-code-line"><div class="room-code-value">${escapeHTML(store.roomCode.slice(0, 2))}<span>${escapeHTML(store.roomCode.slice(2))}</span></div><button class="copy-button" id="copyRoom">${icon('copy', 19)} <b>Copy</b></button></div><small id="copyStatus">No accounts. Share the code.</small></section>
-    <section class="lobby-players"><h2>ROOM · 3 PLAYERS + ${bots.length} BOTS</h2>${humans.map((player, i) => `<div class="human-player"><span class="player-avatar ${i === 0 ? 'host-avatar' : ''}">${escapeHTML(player.initials)}</span><span class="human-player-copy"><b>${escapeHTML(player.name)}</b><small>${i === 0 ? 'Host — tap Start match when everyone is ready' : 'Ready to play'}</small></span><span class="ready-badge ${player.host ? 'host-badge' : ''}">${player.host ? 'HOST' : 'READY'}</span></div>`).join('')}
+    <section class="lobby-players"><h2>ROOM · ${humans.length} PLAYER + ${bots.length} BOTS</h2>${humans.map((player, i) => `<div class="human-player"><span class="player-avatar ${i === 0 ? 'host-avatar' : ''}">${escapeHTML(player.initials)}</span><span class="human-player-copy"><b>${escapeHTML(player.name)}</b><small>${i === 0 ? 'Host — tap Start match when everyone is ready' : 'Ready to play'}</small></span><span class="ready-badge ${player.host ? 'host-badge' : ''}">${player.host ? 'HOST' : 'READY'}</span></div>`).join('')}
       <div class="bot-divider"><i></i><span>BOTS FILLING EMPTY SEATS</span><i></i><button class="bot-edit" id="editBots">Edit</button></div>${bots.map((bot) => `<div class="bot-player"><span class="bot-avatar">${bot.slice(0, 2).toUpperCase()}</span><span class="bot-player-copy"><b>${bot}</b><small>Bot · ${escapeHTML(LEVELS[selectedLevel])} level</small></span><span class="bot-badge">BOT</span></div>`).join('')}</section>
     <section class="category-select"><div class="section-label-row"><h2>CATEGORY</h2><button class="more-pill" id="moreCategories">More ›</button></div><div class="category-chips" id="categoryChips">${chips}</div></section>
     <section class="lobby-level-select"><h2>LEVEL</h2><div class="level-chips">${LEVELS.map((level, i) => `<button class="level-chip-option ${selectedLevel === i ? 'selected' : ''}" data-level="${i}">${escapeHTML(level)}</button>`).join('')}</div></section>
