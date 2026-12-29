@@ -245,14 +245,6 @@ button { color:inherit; -webkit-tap-highlight-color:transparent; }
 .buzzer-answer-area[hidden] { display:none !important; }
 .buzz-message { margin:10px 2px; color:var(--muted); text-align:center; font-size:13px; font-weight:750; }
 /* Lobby and Match */
-.room-code-hero { padding:17px 18px 15px; border-radius:24px; background:var(--navy); color:#fff; text-align:center; box-shadow:0 13px 24px #17254126; }
-.room-code-label { color:#aebbd0; font-size:12px; font-weight:850; letter-spacing:2px; }
-.room-code-line { display:flex; align-items:center; justify-content:center; gap:16px; margin:4px 0 0; }
-.room-code-value { margin:0; font-size:clamp(39px, 11vw, 54px); line-height:1.2; font-weight:850; letter-spacing:9px; padding-left:9px; }
-.room-code-value span { color:var(--orange); }
-.copy-button { min-height:46px; display:inline-flex; align-items:center; justify-content:center; gap:7px; padding:0 14px; border:0; border-radius:24px; background:#3c3a39; color:var(--orange); font-size:14px; cursor:pointer; }
-.copy-button b { font-size:14px; }
-.room-code-hero small { display:block; margin-top:7px; color:#d5deed; font-size:13px; font-weight:650; }
 .lobby-players { margin:17px 0 14px; }
 .lobby-players h2, .lobby-level-select h2 { margin:0 0 8px; color:var(--muted); font-size:13px; font-weight:850; letter-spacing:1.3px; }
 .human-player, .bot-player { min-height:59px; display:flex; align-items:center; gap:11px; padding:6px 4px; border-bottom:1px solid var(--line); }
@@ -282,11 +274,6 @@ button { color:inherit; -webkit-tap-highlight-color:transparent; }
 .lobby-status b { color:var(--muted); }
 .lobby-status span { color:var(--muted); font-weight:600; }
 .start-match { display:flex; align-items:center; justify-content:center; min-height:60px; margin-top:8px; border-radius:24px; font-size:16px; }
-.join-room { margin:20px 0 2px; padding:13px; border:1px solid var(--line); border-radius:17px; background:#fffefa; }
-.join-room>b { font-size:12px; }
-.join-row { display:flex; gap:8px; margin-top:6px; }
-.join-row input { width:100%; min-width:0; height:44px; padding:0 12px; border:1px solid var(--line); border-radius:12px; background:#fff; font-size:13px; text-transform:uppercase; }
-.join-row .button { min-height:44px; padding:0 15px; }
 .match-scores { display:grid; grid-template-columns:repeat(4,1fr); gap:7px; margin-bottom:15px; }
 .match-scores>div { display:flex; flex-direction:column; gap:4px; padding:10px 6px; border:1px solid var(--line); border-radius:13px; background:#fffefa; text-align:center; }
 .match-scores b { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:10px; }
@@ -446,9 +433,6 @@ button { color:inherit; -webkit-tap-highlight-color:transparent; }
   .leak-card { padding:14px; }
   .leak-title b { font-size:15px; }
   .leak-pill { max-width:100%; font-size:11px; padding:0 12px; }
-  .room-code-line { gap:10px; }
-  .room-code-value { letter-spacing:6px; padding-left:6px; }
-  .copy-button { padding:0 11px; }
 }
 @media (max-width:360px) and (max-height:760px) {
   #app { padding:8px 13px 0; }
@@ -490,14 +474,6 @@ button { color:inherit; -webkit-tap-highlight-color:transparent; }
   .sprint-options .answer-option { min-height:50px; padding:7px; border-radius:12px; font-size:12px; }
   .sprint-options+.miss-reminder, .buzzer-stats~.miss-reminder { display:block; margin:6px 0 0; font-size:10px; line-height:1.2; }
 
-  .room-code-hero { padding:10px 12px; border-radius:18px; }
-  .room-code-label { font-size:10px; }
-  .room-code-line { gap:9px; margin-top:2px; }
-  .room-code-value { font-size:34px; letter-spacing:5px; padding-left:5px; }
-  .copy-button { min-height:34px; gap:5px; padding:0 9px; font-size:11px; }
-  .copy-button svg { width:15px; height:15px; }
-  .copy-button b { font-size:11px; }
-  .room-code-hero small { margin-top:4px; font-size:10px; }
   .lobby-players { margin:8px 0 6px; }
   .lobby-players h2, .lobby-level-select h2 { margin-bottom:3px; font-size:10px; letter-spacing:.9px; }
   .human-player, .bot-player { min-height:34px; gap:7px; padding:3px; }

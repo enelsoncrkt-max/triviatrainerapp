@@ -85,6 +85,7 @@ store.canonStudied = store.canonStudied || {};
 store.canonCurrent = store.canonCurrent || {};
 store.level = Number.isInteger(store.level) ? store.level : 2;
 store.banks = Array.isArray(store.banks) ? [...new Set(store.banks.filter((i) => Number.isInteger(i) && i >= 0 && i < BANK_RANGES.length))] : [0];
+if (!store.banks.length) store.banks = BANK_RANGES.map((_, i) => i);
 store.name = store.name || 'You';
 const clampAudio = (value, fallback) => {
   const number = Number(value);
@@ -453,7 +454,7 @@ function home() {
     for (let id = start; id <= end; id++) if (completionIds.has(id)) done++;
     return `<button class="level-chip-option bank-chip ${store.banks.includes(i) ? 'selected' : ''}" data-bank="${i}">Bank ${i + 1} <small>${Math.round(done / total * 100)}%</small></button>`;
   }).join('');
-  show(`<header class="home-top"><div class="brand-title"><img class="home-badge" src="assets/sampson-badge.png" alt="Sampson, the Trivia Trainer badge"><span class="brand-title-text">Trivia <span>Trainer</span></span></div>
+  show(`<header class="home-top"><div class="brand-title"><img class="home-badge" src="assets/sampson-badge.png" alt="Trivia Trainer mascot"><span class="brand-title-text">Trivia <span>Trainer</span></span></div>
       <div class="home-tools"><div class="streak-chip"><span class="flame">♨</span>${store.streak.count ? `${store.streak.count}-day streak` : 'Start a streak'}</div>
       <label class="level-chip"><span>Level:</span><select id="levelSelect" aria-label="Difficulty">${LEVELS.map((level, i) => `<option value="${i}" ${store.level === i ? 'selected' : ''}>${level}</option>`).join('')}</select><span>▾</span></label></div>
       <p class="home-headline">Train like the <b>champions</b> train.</p>
@@ -489,6 +490,11 @@ function home() {
   if (picker) picker.onchange = () => { store.level = Number(picker.value); save(); home(); };
   app.querySelectorAll('[data-bank]').forEach((chip) => (chip.onclick = () => {
     const bank = Number(chip.dataset.bank);
+    if (store.banks.includes(bank) && store.banks.length === 1) {
+      const note = document.querySelector('.bank-note');
+      if (note) note.textContent = 'Pick at least one bank — your games draw from the banks you select.';
+      return;
+    }
     store.banks = store.banks.includes(bank) ? store.banks.filter((i) => i !== bank) : [...store.banks, bank].sort((a, b) => a - b);
     save();
     home();
@@ -642,8 +648,8 @@ function canonDetail(id) {
   const entry = course.entries[current];
   const progress = Math.round(mastered.size / course.entries.length * 100);
   const remaining = course.entries.length - mastered.size;
-  const courseTitle = id === 'presidents' ? 'Two-thirds of the line is yours.' : course.name;
-  const courseSubtitle = id === 'presidents' ? "most players stall around the forgettable middle. You won't." : id === 'flags' ? 'Look at the flag and name its country.' : course.subtitle;
+  const courseTitle = course.name;
+  const courseSubtitle = id === 'presidents' ? `All ${course.entries.length} presidents, in order — ${mastered.size} of ${course.entries.length} mastered so far.` : id === 'flags' ? 'Look at the flag and name its country.' : course.subtitle;
   const line = course.entries.map((item, i) => {
     const status = mastered.has(item.id) ? `<span class="line-badge mastered">${icon('check', 14)}</span>` : i === current ? '<span class="line-badge studying">STUDYING</span>' : i === current + 1 ? '<span class="line-badge upcoming">UP NEXT</span>' : '';
     const lineName = id === 'flags' ? `Flag card ${String(i + 1).padStart(2, '0')}` : item.front;
@@ -1554,7 +1560,7 @@ function drills() {
   const buzzerBestMs = store.buzzerStats.bestMs;
   const missDueToday = allMisses().filter((item) => item.nextAt <= dayEnd()).length;
   const items = [
-    ['Solo Quiz', `Timed or your own pace · ${BANK.length} Qs`, 'Questions by category, at your speed.', 'match', () => solo('')],
+    ['Solo Quiz', `Timed or your own pace · ${CORE_BANK.length} bank Qs + ${BANK.length - CORE_BANK.length} Fun Facts`, 'Questions by category, at your speed.', 'match', () => solo('')],
     ['Mixed Run', 'All categories · shuffled', 'Questions from every category, shuffled — no picking just one subject.', 'globe', () => mixedRun()],
     ['Pavlov Sprint', '5 min round', 'One fast clue, 4 seconds to answer — train instant recall.', 'drills', pavlov],
     ['Buzzer Trainer', buzzerBestMs === null ? `${BUZZER_CLUES.length} clues · No runs yet` : `${BUZZER_CLUES.length} clues · Best ${buzzerBestMs} ms`, 'Buzz as soon as you know it — wrong buzzes lose the clue.', 'timer', buzzer],
