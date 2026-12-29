@@ -379,10 +379,30 @@ function resultScreen(title, body, again, active = 'drills', win = false) {
   bind({ again });
 }
 
+const GROSS_SPLAT_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="5.2"/><circle cx="12" cy="4.6" r="2.1"/><circle cx="19" cy="7.5" r="1.8"/><circle cx="20" cy="14.5" r="2.2"/><circle cx="16.5" cy="19.5" r="1.7"/><circle cx="9" cy="20" r="2"/><circle cx="4.8" cy="16" r="1.8"/><circle cx="4.2" cy="9" r="2.1"/><circle cx="7" cy="5.5" r="1.5"/><circle cx="21.5" cy="10.5" r="1.1"/><circle cx="2.8" cy="12.5" r="1.1"/></svg>';
+
+// Gross Corner scenes: small, silent, pure SVG/CSS cartoon strips keyed by each
+// gross question's `gross` field. Unknown keys degrade to no scene at all.
+const GROSS_SCENES = {
+  'puffs': '<svg viewBox="0 0 320 72" aria-hidden="true"><g fill="#d9efb8" stroke="#79c144" stroke-width="2"><g class="gs-puff"><circle cx="52" cy="44" r="9"/><circle cx="65" cy="37" r="12"/><circle cx="78" cy="44" r="8"/></g><g class="gs-puff gs-d1"><circle cx="142" cy="46" r="8"/><circle cx="154" cy="40" r="11"/><circle cx="166" cy="46" r="7"/></g><g class="gs-puff gs-d2"><circle cx="228" cy="44" r="10"/><circle cx="242" cy="37" r="13"/><circle cx="256" cy="44" r="9"/></g></g><text x="288" y="45" class="gs-count">×14</text></svg>',
+  'stink-party': '<svg viewBox="0 0 320 72" aria-hidden="true"><g class="gs-wobble"><g fill="#cfe39a" stroke="#79c144" stroke-width="2"><ellipse cx="160" cy="44" rx="64" ry="19"/><ellipse cx="126" cy="34" rx="26" ry="14"/><ellipse cx="168" cy="29" rx="30" ry="16"/><ellipse cx="200" cy="36" rx="22" ry="12"/></g><g fill="#8e6cc8"><circle class="gs-bug" cx="136" cy="40" r="5.5"/><circle class="gs-bug gs-d1" cx="163" cy="31" r="4.5"/><circle class="gs-bug gs-d2" cx="188" cy="42" r="5.5"/></g><g fill="#3d2b5c"><circle cx="134" cy="38" r="1.2"/><circle cx="138" cy="38" r="1.2"/><circle cx="186" cy="40" r="1.2"/><circle cx="190" cy="40" r="1.2"/></g></g></svg>',
+  'goo-fill': '<svg viewBox="0 0 320 72" aria-hidden="true"><rect class="gs-goo" x="143" y="27" width="34" height="36" rx="6" fill="#8fd14f"/><g fill="#cdeea4"><circle class="gs-bubble" cx="153" cy="52" r="3"/><circle class="gs-bubble gs-d1" cx="165" cy="56" r="2.4"/></g><path d="M153 12h14v10l5 7v30a7 7 0 0 1-7 7h-10a7 7 0 0 1-7-7V29l5-7z" fill="rgba(255,255,255,.35)" stroke="#7a9bb0" stroke-width="2.5"/><rect x="150" y="6" width="20" height="7" rx="3" fill="#7a9bb0"/><text x="196" y="45" class="gs-count">1.5 L</text></svg>',
+  'pink-sweat': '<svg viewBox="0 0 320 72" aria-hidden="true"><g class="gs-sun"><circle cx="278" cy="17" r="8" fill="#f5b53f"/><g stroke="#d98a16" stroke-width="2.5" stroke-linecap="round"><path d="M278 3v4M278 27v4M264 17h-4M292 17h4M268 7l-2.8-2.8M288 7l2.8-2.8M268 27l-2.8 2.8M288 27l2.8 2.8"/></g></g><path d="M40 67Q60 24 160 24Q260 24 280 67Z" fill="#93a1ad" stroke="#6e7c88" stroke-width="2.5"/><g fill="#f191b8" stroke="#d95f92" stroke-width="1.8"><circle class="gs-bead" cx="126" cy="28" r="4"/><circle class="gs-bead gs-d1" cx="166" cy="25" r="4.6"/><circle class="gs-bead gs-d2" cx="205" cy="29" r="3.6"/></g></svg>',
+  'splat-cycle': '<svg viewBox="0 0 320 72" aria-hidden="true"><circle cx="66" cy="36" r="14" fill="#d94f4f"/><circle cx="66" cy="36" r="6.5" fill="#f0a3a3"/><path d="M88 36h20m0 0-6-6m6 6-6 6" fill="none" stroke="#6c7789" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g class="gs-splat"><circle cx="176" cy="36" r="15"/><circle cx="176" cy="17" r="6"/><circle cx="195" cy="25" r="5"/><circle cx="196" cy="45" r="6"/><circle cx="178" cy="54" r="5"/><circle cx="158" cy="48" r="6"/><circle cx="156" cy="26" r="5"/><circle cx="205" cy="36" r="3.4"/><circle cx="150" cy="38" r="3.2"/></g><path d="M222 36h20m0 0-6-6m6 6-6 6" fill="none" stroke="#6c7789" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="272" cy="36" r="11" fill="#8a5a2b"/><circle cx="268" cy="32" r="3.4" fill="#a9743f"/></svg>',
+  'wax-shield': '<svg viewBox="0 0 320 72" aria-hidden="true"><g fill="#9aa5b1"><circle class="gs-dust" cx="66" cy="22" r="4"/><circle class="gs-dust gs-d1" cx="52" cy="38" r="5.5"/><circle class="gs-dust gs-d2" cx="68" cy="53" r="3.6"/></g><path d="M172 8l32 12v17c0 16-14 24-32 29-18-5-32-13-32-29V20z" fill="#f2b544" stroke="#c07f1d" stroke-width="2.5"/><path d="M172 20l20 7.5V37c0 10-8.5 15.5-20 19-11.5-3.5-20-9-20-19v-9.5z" fill="#f7cd72"/><path d="M172 30v14m-7-7h14" stroke="#c07f1d" stroke-width="3" stroke-linecap="round"/></svg>',
+  'droplet': '<svg viewBox="0 0 320 72" aria-hidden="true"><path class="gs-drop" d="M160 0c4.5 6.5 7 10.5 7 15a7 7 0 1 1-14 0c0-4.5 2.5-8.5 7-15z" fill="#7fb2d9"/><path class="gs-tint" d="M149.5 42h21l-2.2 21.5a4.5 4.5 0 0 1-4.5 4h-7.6a4.5 4.5 0 0 1-4.5-4z"/><path d="M145 24h30l-3.6 40a6 6 0 0 1-6 5.4h-10.8a6 6 0 0 1-6-5.4z" fill="rgba(255,255,255,.35)" stroke="#7a9bb0" stroke-width="2.5"/></svg>',
+  'tile-flip': '<svg viewBox="0 0 320 72" aria-hidden="true"><rect x="84" y="12" width="152" height="36" rx="11" fill="#f3c1cd"/><g><rect class="gs-tile" x="92" y="18" width="30" height="24" rx="5"/><rect class="gs-tile gs-d1" x="128" y="18" width="30" height="24" rx="5"/><rect class="gs-tile gs-d2" x="164" y="18" width="30" height="24" rx="5"/><rect class="gs-tile gs-d3" x="200" y="18" width="30" height="24" rx="5"/></g><g fill="#e58aa0"><circle class="gs-bubble" cx="120" cy="62" r="3.4"/><circle class="gs-bubble gs-d1" cx="168" cy="65" r="2.6"/><circle class="gs-bubble gs-d2" cx="208" cy="61" r="3"/></g></svg>',
+};
+
+function grossScene(key) {
+  if (!key || !Object.prototype.hasOwnProperty.call(GROSS_SCENES, key)) return '';
+  return `<div class="gross-scene gross-scene--${escapeHTML(key)}" aria-hidden="true">${GROSS_SCENES[key]}</div>`;
+}
+
 function questionMarkup(q, options, time, untimed = false) {
   const tag = q.c !== undefined ? APP_CATS[q.c] : 'Recall practice';
   return `<div class="question-context">${escapeHTML(tag)}${q.l !== undefined ? ` <span>· ${LEVELS[q.l]}</span>` : ''}</div>
-    <section class="question-card"><div class="question-text">${escapeHTML(q.q)}${q.flagCountry ? canonFlagMarkup(q.flagCountry, 'canon-flag-question') : ''}</div>${untimed ? '<div class="timer-track untimed"><span>No clock — take as long as you need</span></div>' : `<div class="timer-track"><i id="questionTimer"></i><span id="questionTime">${time.toFixed(1)}s</span></div>`}</section>
+    <section class="question-card">${grossScene(q.gross)}<div class="question-text">${escapeHTML(q.q)}${q.flagCountry ? canonFlagMarkup(q.flagCountry, 'canon-flag-question') : ''}</div>${untimed ? '<div class="timer-track untimed"><span>No clock — take as long as you need</span></div>' : `<div class="timer-track"><i id="questionTimer"></i><span id="questionTime">${time.toFixed(1)}s</span></div>`}</section>
     <div class="answer-grid">${options.map((option) => `<button class="answer-option" data-answer="${escapeHTML(option)}">${escapeHTML(option)}</button>`).join('')}</div>`;
 }
 
@@ -529,10 +549,12 @@ function category(arg) {
       <button class="world-entry-card" data-go="worldMap"><span class="world-entry-orb" aria-hidden="true">◎</span><span class="world-entry-copy"><b>World Map</b><small>Find the blank country on the globe</small></span><span class="world-entry-link">Start ›</span></button>
       <button class="world-entry-card state-entry-card" data-go="stateMap"><span class="world-entry-orb" aria-hidden="true">US</span><span class="world-entry-copy"><b>US States</b><small>Find the blank state on the globe</small></span><span class="world-entry-link">Start ›</span></button>
     </section>` : '';
+  const grossCard = ci === CATS.length ? `<button class="gross-card" data-go="grossRun"><span class="gross-splat" aria-hidden="true">${GROSS_SPLAT_ICON}</span><span class="gross-card-copy"><b>The Gross Corner</b><small>${BANK.filter((q) => q.gross).length} disgusting-but-true questions</small></span><span class="gross-card-link">Start ›</span></button>` : '';
   show(`${screenHeader(APP_CATS[ci], 'Category course')}
     ${championQuote(CATEGORY_QUOTE_KEYS[ci])}
     <section class="category-intro cat-${ci}"><div class="category-symbol cat-${ci}">${icon(['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'][ci], 29)}</div><div><b>${completed}/${qs.length} completed</b><span>Course progress · completion only</span></div><div class="mini-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></div></section>
     ${mapGames}
+    ${grossCard}
     <div class="content-eyebrow">CHOOSE A LEVEL</div><div class="level-list">${levels}</div>
     <button class="button button-navy full-button" data-go="solo" data-arg="${ci},">Mixed-level practice</button>`, 'drills', 'hub');
   bind({});
@@ -568,6 +590,26 @@ function runSolo(arg = '', untimed = false) {
     }
     const q = questions[index++];
     ask(q, { title: 'Solo Quiz', time: 15, untimed, extra: `${index} of ${questions.length} · ${score} points · streak ${streak}`, description: 'Questions by category, at your speed.', source: 'Solo Quiz', active: 'drills', done: (correct) => {
+      if (correct) { correctCount++; streak++; bestStreak = Math.max(bestStreak, streak); score += (q.l + 1) * 200 * (streak >= 3 ? 2 : 1); }
+      else streak = 0;
+      next();
+    } });
+  };
+  next();
+}
+
+function runGross() {
+  const questions = shuffle(BANK.filter((q) => q.gross));
+  if (!questions.length) return category(CATS.length);
+  let index = 0, score = 0, streak = 0, bestStreak = 0, correctCount = 0;
+  const next = () => {
+    if (index >= questions.length) {
+      store.best = Math.max(store.best, score);
+      save();
+      return resultScreen('The Gross Corner', `<div class="result-number">${score}</div><p>points earned · best streak ${bestStreak}</p><small>Personal best ${store.best}</small>`, runGross, 'drills', correctCount >= Math.ceil(questions.length * 0.7));
+    }
+    const q = questions[index++];
+    ask(q, { title: 'The Gross Corner', time: 15, extra: `${index} of ${questions.length} · ${score} points · streak ${streak}`, description: 'Disgusting-but-true Fun Facts.', source: 'Gross Corner', active: 'drills', done: (correct) => {
       if (correct) { correctCount++; streak++; bestStreak = Math.max(bestStreak, streak); score += (q.l + 1) * 200 * (streak >= 3 ? 2 : 1); }
       else streak = 0;
       next();
@@ -1641,6 +1683,7 @@ const routes = {
   boardRun,
   category,
   solo,
+  grossRun: runGross,
   mixedRun,
   worldMap: worldSetup,
   worldSetup,
