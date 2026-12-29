@@ -416,6 +416,20 @@ function ask(q, { title, time = 15, extra = '', description = '', done, source =
   }, 50);
 }
 
+function dailyCanonTarget() {
+  // The daily Canon step rotates through every course in 10-card segments,
+  // advancing one segment per day (day-of-year), so it never serves the same
+  // cards two days running and cycles all 17 courses over time. Derived only
+  // from the local calendar date, so the target is stable all day.
+  const segments = [];
+  for (const course of CANON_COURSES) {
+    for (let start = 0; start < course.entries.length; start += 10) segments.push({ id: course.id, start });
+  }
+  const now = new Date();
+  const dayOfYear = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(now.getFullYear(), 0, 0)) / 86400000);
+  return segments[(dayOfYear - 1) % segments.length];
+}
+
 function home() {
   const daily = dailyState();
   const steps = [
@@ -466,7 +480,7 @@ function home() {
     <div class="ads-note">A note on ads: Trivia Trainer is free with light ads to help keep the lights on. Prefer none? There's a one-time $2.99 remove-ads option in the Android app. No subscriptions, ever.</div>
     <div class="ads-note">Get the app: Trivia Trainer is free on <a href="https://play.google.com/store/apps/details?id=com.nelsonapp.triviatrainer" target="_blank" rel="noopener">Google Play for Android</a>. On an iPhone? There's no App Store version — this web version is the iPhone version. Tap Share, then “Add to Home Screen,” and it works like an app.</div>`, 'home', 'hub');
   bind({
-    todayCanon: () => studySession('presidents', 20, 10, true),
+    todayCanon: () => { const target = dailyCanonTarget(); studySession(target.id, target.start, 10, true); },
     todayMisses: () => misses(),
     todayPavlov: () => pavlov(),
     category,
@@ -1338,7 +1352,6 @@ function finishMapRound() {
 }
 
 function lobby() {
-  if (!store.roomCode) store.roomCode = Array.from({ length: 4 }, () => pick('ABCDEFGHJKLMNPQRSTUVWXYZ')).join('');
   if (store.matchCategory === undefined) store.matchCategory = -1;
   if (!Number.isInteger(store.matchLevel)) store.matchLevel = store.level;
   if (!Number.isInteger(store.botCount)) store.botCount = 2;
@@ -1350,40 +1363,18 @@ function lobby() {
   const bots = ['Ada', 'Niels'].slice(0, store.botCount);
   const categoryLabel = selected < 0 ? 'All categories' : APP_CATS[selected];
   show(`${screenHeader('Play Together', 'Lobby · buzzer match')}
-    <p class="mode-description">One phone, your whole crew — take turns and buzz in.</p>
-    <section class="room-code-hero"><div class="room-code-label">ROOM CODE</div><div class="room-code-line"><div class="room-code-value">${escapeHTML(store.roomCode.slice(0, 2))}<span>${escapeHTML(store.roomCode.slice(2))}</span></div><button class="copy-button" id="copyRoom">${icon('copy', 19)} <b>Copy</b></button></div><small id="copyStatus">No accounts. Share the code.</small></section>
+    <p class="mode-description">One phone, your whole crew — take turns and buzz in. Bots fill the empty seats.</p>
     <section class="lobby-players"><h2>ROOM · ${humans.length} PLAYER + ${bots.length} BOTS</h2>${humans.map((player, i) => `<div class="human-player"><span class="player-avatar ${i === 0 ? 'host-avatar' : ''}">${escapeHTML(player.initials)}</span><span class="human-player-copy"><b>${escapeHTML(player.name)}</b><small>${i === 0 ? 'Host — tap Start match when everyone is ready' : 'Ready to play'}</small></span><span class="ready-badge ${player.host ? 'host-badge' : ''}">${player.host ? 'HOST' : 'READY'}</span></div>`).join('')}
       <div class="bot-divider"><i></i><span>BOTS FILLING EMPTY SEATS</span><i></i><button class="bot-edit" id="editBots">Edit</button></div>${bots.map((bot) => `<div class="bot-player"><span class="bot-avatar">${bot.slice(0, 2).toUpperCase()}</span><span class="bot-player-copy"><b>${bot}</b><small>Bot · ${escapeHTML(LEVELS[selectedLevel])} level</small></span><span class="bot-badge">BOT</span></div>`).join('')}</section>
     <section class="category-select"><div class="section-label-row"><h2>CATEGORY</h2><button class="more-pill" id="moreCategories">More ›</button></div><div class="category-chips" id="categoryChips">${chips}</div></section>
     <section class="lobby-level-select"><h2>LEVEL</h2><div class="level-chips">${LEVELS.map((level, i) => `<button class="level-chip-option ${selectedLevel === i ? 'selected' : ''}" data-level="${i}">${escapeHTML(level)}</button>`).join('')}</div></section>
     <div class="lobby-status"><b>${humans.length} players + ${bots.length} bots · ${escapeHTML(categoryLabel)} · ${escapeHTML(LEVELS[selectedLevel])}</b><span>Misses log to your Miss Deck.</span></div>
-    <button class="button button-primary full-button start-match" data-go="startMatch">Start match</button>
-    <section class="join-room"><b>Have a room code?</b><div class="join-row"><input id="joinCode" maxlength="4" placeholder="4-letter code" aria-label="Room code"><button class="button button-quiet" id="joinRoomButton">Join</button></div></section>
-    <button class="text-button" id="newRoom">Create a new room</button>`, 'play', 'social');
+    <button class="button button-primary full-button start-match" data-go="startMatch">Start match</button>`, 'play', 'social');
   bind({ startMatch: () => startMatch(), worldMap: () => worldSetup(), stateMap: () => stateSetup() });
   document.getElementById('moreCategories').onclick = () => document.getElementById('categoryChips').scrollBy({ left: 230, behavior: 'smooth' });
   document.getElementById('editBots').onclick = () => { store.botCount = store.botCount >= 2 ? 0 : store.botCount + 1; save(); lobby(); };
   app.querySelectorAll('[data-category]').forEach((button) => (button.onclick = () => { store.matchCategory = Number(button.dataset.category); save(); lobby(); }));
   app.querySelectorAll('[data-level]').forEach((button) => (button.onclick = () => { store.matchLevel = Number(button.dataset.level); save(); lobby(); }));
-  document.getElementById('copyRoom').onclick = async () => {
-    try {
-      await navigator.clipboard.writeText(store.roomCode);
-      document.getElementById('copyStatus').textContent = 'Room code copied.';
-    } catch {
-      try {
-        const temp = document.createElement('textarea'); temp.value = store.roomCode; document.body.appendChild(temp); temp.select(); document.execCommand('copy'); temp.remove();
-        document.getElementById('copyStatus').textContent = 'Room code copied.';
-      } catch {
-        document.getElementById('copyStatus').textContent = 'Select the code above to copy it.';
-      }
-    }
-  };
-  document.getElementById('joinRoomButton').onclick = () => {
-    const code = document.getElementById('joinCode').value.trim().toUpperCase();
-    if (code.length === 4) { store.roomCode = code; save(); lobby(); }
-    else document.getElementById('joinCode').focus();
-  };
-  document.getElementById('newRoom').onclick = () => { store.roomCode = Array.from({ length: 4 }, () => pick('ABCDEFGHJKLMNPQRSTUVWXYZ')).join(''); save(); lobby(); };
 }
 
 const BOTS = [['Ada', 0.8], ['Niels', 0.65]];
@@ -1560,12 +1551,14 @@ function accuracy() {
 }
 
 function drills() {
+  const buzzerBestMs = store.buzzerStats.bestMs;
+  const missDueToday = allMisses().filter((item) => item.nextAt <= dayEnd()).length;
   const items = [
     ['Solo Quiz', `Timed or your own pace · ${BANK.length} Qs`, 'Questions by category, at your speed.', 'match', () => solo('')],
     ['Mixed Run', 'All categories · shuffled', 'Questions from every category, shuffled — no picking just one subject.', 'globe', () => mixedRun()],
     ['Pavlov Sprint', '5 min round', 'One fast clue, 4 seconds to answer — train instant recall.', 'drills', pavlov],
-    ['Buzzer Trainer', '10 clues · Best 188 ms', 'Buzz as soon as you know it — wrong buzzes lose the clue.', 'timer', buzzer],
-    ['Miss Deck', '14 due today', 'Every question you miss becomes a flashcard until you own it.', 'book', misses],
+    ['Buzzer Trainer', buzzerBestMs === null ? `${BUZZER_CLUES.length} clues · No runs yet` : `${BUZZER_CLUES.length} clues · Best ${buzzerBestMs} ms`, 'Buzz as soon as you know it — wrong buzzes lose the clue.', 'timer', buzzer],
+    ['Miss Deck', missDueToday ? `${missDueToday} due today` : 'Nothing due', 'Every question you miss becomes a flashcard until you own it.', 'book', misses],
   ];
   const completionIds = new Set(store.courseCompleted);
   const categories = APP_CATS.map((name, ci) => {
