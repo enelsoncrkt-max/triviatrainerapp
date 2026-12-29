@@ -369,9 +369,12 @@ function saveReviewRating(item, rating) {
   save();
 }
 
-function resultScreen(title, body, again, active = 'drills') {
+function resultScreen(title, body, again, active = 'drills', win = false) {
   const musicMode = active === 'canon' ? 'study' : active === 'play' ? 'social' : 'speed';
-  show(`${screenHeader(title, 'Session complete')}<section class="result-card"><div class="result-mark">${icon('check', 28)}</div>${body}</section>
+  const confettiColors = ['#ff9f0a', '#f5bb55', '#239c67', '#df3c36', '#46689b', '#b83a6e'];
+  const confetti = win ? `<div class="confetti" aria-hidden="true">${Array.from({ length: 16 }, (_, i) => `<i style="left:${4 + (i * 61) % 92}%;background:${confettiColors[i % confettiColors.length]};--drift:${((i * 37) % 61) - 30}px;--spin:${220 + (i * 53) % 340}deg;animation-delay:${(i % 6) * 0.07}s"></i>`).join('')}</div>` : '';
+  const mark = win ? `<img class="result-wink" src="assets/sampson-badge-wink.png" alt="Trivia Trainer mascot">` : `<div class="result-mark">${icon('check', 28)}</div>`;
+  show(`${screenHeader(title, 'Session complete')}<section class="result-card${win ? ' result-win' : ''}">${confetti}${mark}${body}</section>
     <button class="button button-navy full-button" data-go="again">Run it again</button><button class="button button-quiet full-button" data-go="home">Back to training</button>`, active, musicMode);
   bind({ again });
 }
@@ -446,7 +449,7 @@ function home() {
     const qs = BANK.filter((q) => q.c === ci);
     const completed = qs.filter((q) => completionIds.has(q.id)).length;
     const icons = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'];
-    return `<button class="course-row" data-go="category" data-arg="${ci}"><span class="course-row-icon">${icon(icons[ci], 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${qs.length} Qs</span></button>`;
+    return `<button class="course-row cat-${ci}" data-go="category" data-arg="${ci}"><span class="course-row-icon cat-${ci}">${icon(icons[ci], 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${qs.length} Qs</span></button>`;
   }).join('');
   const bankChips = BANK_RANGES.map(([start, end], i) => {
     const total = end - start + 1;
@@ -454,10 +457,10 @@ function home() {
     for (let id = start; id <= end; id++) if (completionIds.has(id)) done++;
     return `<button class="level-chip-option bank-chip ${store.banks.includes(i) ? 'selected' : ''}" data-bank="${i}">Bank ${i + 1} <small>${Math.round(done / total * 100)}%</small></button>`;
   }).join('');
-  show(`<header class="home-top"><div class="brand-title"><img class="home-badge" src="assets/sampson-badge.png" alt="Trivia Trainer mascot"><span class="brand-title-text">Trivia <span>Trainer</span></span></div>
+  show(`<header class="home-top"><div class="brand-title"><span class="brand-title-text">Trivia <span>Trainer</span></span></div>
       <div class="home-tools"><div class="streak-chip"><span class="flame">♨</span>${store.streak.count ? `${store.streak.count}-day streak` : 'Start a streak'}</div>
       <label class="level-chip"><span>Level:</span><select id="levelSelect" aria-label="Difficulty">${LEVELS.map((level, i) => `<option value="${i}" ${store.level === i ? 'selected' : ''}>${level}</option>`).join('')}</select><span>▾</span></label></div>
-      <p class="home-headline">Train like the <b>champions</b> train.</p>
+      <div class="home-hero"><span class="hero-badge"><img src="assets/sampson-badge.png" alt="Trivia Trainer mascot"></span><p class="home-headline">Train like the <b>champions</b> train.</p></div>
     </header>
     ${championQuote('home')}
     <section class="today-card"><div class="today-head"><span>TODAY’S TRAINING</span><b>${doneCount} of 3 done</b></div>
@@ -509,7 +512,7 @@ function allCourses() {
     const questions = BANK.filter((q) => q.c === ci);
     const completed = questions.filter((q) => completionIds.has(q.id)).length;
     const glyph = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'][ci];
-    return `<button class="course-row" data-go="category" data-arg="${ci}"><span class="course-row-icon">${icon(glyph, 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${questions.length ? completed / questions.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${questions.length} Qs</span></button>`;
+    return `<button class="course-row cat-${ci}" data-go="category" data-arg="${ci}"><span class="course-row-icon cat-${ci}">${icon(glyph, 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${questions.length ? completed / questions.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${questions.length} Qs</span></button>`;
   }).join('');
   show(`${screenHeader('Category courses', 'Completion tracks answered questions.')}
     <div class="course-list all-course-list">${rows}</div>`, 'drills', 'hub');
@@ -528,7 +531,7 @@ function category(arg) {
     </section>` : '';
   show(`${screenHeader(APP_CATS[ci], 'Category course')}
     ${championQuote(CATEGORY_QUOTE_KEYS[ci])}
-    <section class="category-intro"><div class="category-symbol">${icon(['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'][ci], 29)}</div><div><b>${completed}/${qs.length} completed</b><span>Course progress · completion only</span></div><div class="mini-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></div></section>
+    <section class="category-intro cat-${ci}"><div class="category-symbol cat-${ci}">${icon(['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'][ci], 29)}</div><div><b>${completed}/${qs.length} completed</b><span>Course progress · completion only</span></div><div class="mini-progress"><i style="width:${qs.length ? completed / qs.length * 100 : 0}%"></i></div></section>
     ${mapGames}
     <div class="content-eyebrow">CHOOSE A LEVEL</div><div class="level-list">${levels}</div>
     <button class="button button-navy full-button" data-go="solo" data-arg="${ci},">Mixed-level practice</button>`, 'drills', 'hub');
@@ -556,16 +559,16 @@ function runSolo(arg = '', untimed = false) {
   const l = parts[1] === undefined ? Number(store.level) : parts[1] === '' ? NaN : Number(parts[1]);
   const pool = bankPool((q) => (Number.isNaN(c) || q.c === c) && (Number.isNaN(l) || q.l === l));
   const questions = shuffle(pool).slice(0, 5);
-  let index = 0, score = 0, streak = 0, bestStreak = 0;
+  let index = 0, score = 0, streak = 0, bestStreak = 0, correctCount = 0;
   const next = () => {
     if (index >= questions.length) {
       store.best = Math.max(store.best, score);
       save();
-      return resultScreen('Solo Quiz', `<div class="result-number">${score}</div><p>points earned · best streak ${bestStreak}</p><small>Personal best ${store.best}</small>`, () => runSolo(arg, untimed), 'drills');
+      return resultScreen('Solo Quiz', `<div class="result-number">${score}</div><p>points earned · best streak ${bestStreak}</p><small>Personal best ${store.best}</small>`, () => runSolo(arg, untimed), 'drills', correctCount >= Math.ceil(questions.length * 0.7));
     }
     const q = questions[index++];
     ask(q, { title: 'Solo Quiz', time: 15, untimed, extra: `${index} of ${questions.length} · ${score} points · streak ${streak}`, description: 'Questions by category, at your speed.', source: 'Solo Quiz', active: 'drills', done: (correct) => {
-      if (correct) { streak++; bestStreak = Math.max(bestStreak, streak); score += (q.l + 1) * 200 * (streak >= 3 ? 2 : 1); }
+      if (correct) { correctCount++; streak++; bestStreak = Math.max(bestStreak, streak); score += (q.l + 1) * 200 * (streak >= 3 ? 2 : 1); }
       else streak = 0;
       next();
     } });
@@ -587,7 +590,7 @@ function runMixed(untimed = false) {
       const weak = APP_CATS.map((_, ci) => ci).filter((ci) => runStats[ci].n && runStats[ci].r / runStats[ci].n < 0.7);
       const strong = APP_CATS.map((_, ci) => ci).filter((ci) => runStats[ci].n && runStats[ci].r / runStats[ci].n >= 0.7);
       const listBlock = (title, list, emptyText) => `<div class="scoreboard mixed-list ${title === 'Study up on' ? 'study-up' : 'you-know'}"><h3>${title}</h3>${list.length ? list.map(rowFor).join('') : `<div><span>${emptyText}</span><b></b></div>`}</div>`;
-      return resultScreen('Mixed Run', `<div class="result-number">${score}</div><p>points earned · best streak ${bestStreak}</p>${listBlock('Study up on', weak, 'Nothing here — strong run.')}${listBlock('You know these', strong, 'Not yet — keep at it.')}<small>Misses from this run are saved in your Miss Deck.</small>`, () => runMixed(untimed), 'drills');
+      return resultScreen('Mixed Run', `<div class="result-number">${score}</div><p>points earned · best streak ${bestStreak}</p>${listBlock('Study up on', weak, 'Nothing here — strong run.')}${listBlock('You know these', strong, 'Not yet — keep at it.')}<small>Misses from this run are saved in your Miss Deck.</small>`, () => runMixed(untimed), 'drills', runStats.reduce((sum, row) => sum + row.r, 0) >= Math.ceil(questions.length * 0.7));
     }
     const q = questions[index++];
     ask(q, { title: 'Mixed Run', time: 15, untimed, extra: `${index} of ${questions.length} · ${score} points · streak ${streak}`, description: 'Questions from every category, shuffled.', source: 'Mixed Run', active: 'drills', done: (correct) => {
@@ -625,7 +628,7 @@ function canonCourses() {
     const mastered = new Set(store.canonMastery[course.id] || []);
     const progress = Math.round(mastered.size / course.entries.length * 100);
     const title = course.id === 'shakespeare' ? 'Shakespeare' : course.name;
-    return `<button class="canon-course-card" data-go="canonDetail" data-arg="${course.id}"><span class="course-icon">${icon(courseIcons[course.id] || 'book', 23)}</span><span class="canon-course-copy"><b>${title}</b><small>${descriptions[course.id] || ''}</small><span class="small-progress"><i style="width:${progress}%"></i></span></span><span class="canon-course-count">${mastered.size}/${course.entries.length} mastered</span></button>`;
+    return `<button class="canon-course-card cat-${course.category}" data-go="canonDetail" data-arg="${course.id}"><span class="course-icon cat-${course.category}">${icon(courseIcons[course.id] || 'book', 23)}</span><span class="canon-course-copy"><b>${title}</b><small>${descriptions[course.id] || ''}</small><span class="small-progress"><i style="width:${progress}%"></i></span></span><span class="canon-course-count">${mastered.size}/${course.entries.length} mastered</span></button>`;
   }).join('');
   show(`${screenHeader('The Canon', 'The facts champions memorize cold: presidents, capitals, Shakespeare, element symbols, flags, and more.')}
     ${championQuote('canon')}
@@ -721,12 +724,12 @@ function masteryDrill(id) {
   }
   let mastered = new Set(store.canonMastery[id] || []);
   let pool = shuffle(course.entries.filter((entry) => !mastered.has(entry.id))).slice(0, 6);
-  if (!pool.length) return resultScreen('Mastery drill', '<div class="result-number">✓</div><p>This course is mastered.</p>', () => canonDetail(id), 'canon');
+  if (!pool.length) return resultScreen('Mastery drill', '<div class="result-number">✓</div><p>This course is mastered.</p>', () => canonDetail(id), 'canon', true);
   let index = 0, correctCount = 0;
   const next = () => {
     if (index >= pool.length) {
       store.canonMastery[id] = [...mastered]; save();
-      return resultScreen('Mastery drill', `<div class="result-number">${correctCount}/${pool.length}</div><p>answers correct · ${mastered.size}/${course.entries.length} mastered</p>`, () => canonDetail(id), 'canon');
+      return resultScreen('Mastery drill', `<div class="result-number">${correctCount}/${pool.length}</div><p>answers correct · ${mastered.size}/${course.entries.length} mastered</p>`, () => canonDetail(id), 'canon', correctCount >= Math.ceil(pool.length * 0.7));
     }
     const entry = pool[index++];
     const answerChoices = [...new Set(course.entries.map((item) => item.answer).filter((answer) => answer !== entry.answer))];
@@ -833,7 +836,7 @@ function pavlov(categoryIndex = null, startNow = false) {
       store.pavlovStats.bestAverage = store.pavlovStats.bestAverage === null ? average : Math.min(store.pavlovStats.bestAverage || average, average);
       save();
       markDaily('pavlov');
-      return resultScreen('Pavlov Sprint', `<div class="result-number">${averageTimes.filter((x) => x.correct).length}/${questions.length}</div><p>correct · average recall ${average.toFixed(1)} seconds</p><small>Best run ${store.pavlovStats.bestStreak} in a row</small>`, () => pavlov(categoryIndex), 'drills');
+      return resultScreen('Pavlov Sprint', `<div class="result-number">${averageTimes.filter((x) => x.correct).length}/${questions.length}</div><p>correct · average recall ${average.toFixed(1)} seconds</p><small>Best run ${store.pavlovStats.bestStreak} in a row</small>`, () => pavlov(categoryIndex), 'drills', averageTimes.filter((x) => x.correct).length >= Math.ceil(questions.length * 0.7));
     }
     finished = false;
     const q = questions[index];
@@ -841,7 +844,7 @@ function pavlov(categoryIndex = null, startNow = false) {
     show(`${screenHeader('Pavlov Sprint', 'One hint, four seconds. No thinking.')}
       <div class="telemetry-row"><span class="telemetry-badge">Round <b>${index + 1}/${questions.length}</b></span><span class="telemetry-badge"><span class="flame">♨</span> Streak <b>${streak}</b></span><span class="telemetry-badge">Avg time <b>${averageTimes.length ? (averageTimes.reduce((a, b) => a + b.seconds, 0) / averageTimes.length).toFixed(1) : '—'} s</b></span></div>
       <div class="sprint-timer"><div class="sprint-track"><i id="sprintFill"></i><b id="sprintTime">4.0 s left</b></div><span>4-second clock</span></div>
-      <section class="sprint-prompt"><span class="category-tag">${APP_CATS[q.c]}</span><p>${escapeHTML(q.prompt)}</p></section>
+      <section class="sprint-prompt"><span class="category-tag cat-${q.c}">${APP_CATS[q.c]}</span><p>${escapeHTML(q.prompt)}</p></section>
       <div class="answer-grid sprint-options">${options.map((option) => `<button class="answer-option" data-sprint-answer="${escapeHTML(option)}">${escapeHTML(option)}</button>`).join('')}</div>
       <p class="miss-reminder">Misses or timeouts go straight to your Miss Deck.</p>`, 'drills', 'speed');
     bind({});
@@ -1364,7 +1367,7 @@ function lobby() {
   const selected = store.matchCategory;
   const selectedLevel = store.matchLevel;
   const chips = [{ name: 'All categories', value: -1 }, ...APP_CATS.map((name, i) => ({ name, value: i }))].map(({ name, value }) =>
-    `<button class="category-chip ${selected === value ? 'selected' : ''}" data-category="${value}">${escapeHTML(name)}</button>`).join('');
+    `<button class="category-chip ${value >= 0 ? `cat-${value}` : ''} ${selected === value ? 'selected' : ''}" data-category="${value}">${escapeHTML(name)}</button>`).join('');
   const humans = [{ name: store.name, initials: store.name.slice(0, 2).toUpperCase(), host: true }];
   const bots = ['Ada', 'Niels'].slice(0, store.botCount);
   const categoryLabel = selected < 0 ? 'All categories' : APP_CATS[selected];
@@ -1473,7 +1476,7 @@ function boardRun() {
   const render = (message = 'Roll to move. Answer to earn a category badge.') => {
     const spaces = Array.from({ length: 12 }, (_, i) => `<span class="board-space ${position === i ? 'current' : ''}">${position === i ? '●' : APP_CATS[i % APP_CATS.length].slice(0, 3)}</span>`).join('');
     show(`${screenHeader('Board Run', `Collect all ${APP_CATS.length} category badges.`, 'drills')}
-      <section class="run-board">${spaces}</section><section class="run-status"><b>${wedges.size}/${APP_CATS.length} badges</b><span>Turn ${turns}</span><div class="badge-row">${APP_CATS.map((name, i) => `<i class="${wedges.has(i) ? 'earned' : ''}" title="${name}">${wedges.has(i) ? icon('check', 14) : '·'}</i>`).join('')}</div><p>${escapeHTML(message)}</p></section>
+      <section class="run-board">${spaces}</section><section class="run-status"><b>${wedges.size}/${APP_CATS.length} badges</b><span>Turn ${turns}</span><div class="badge-row">${APP_CATS.map((name, i) => `<i class="cat-${i} ${wedges.has(i) ? 'earned' : ''}" title="${name}">${wedges.has(i) ? icon('check', 14) : '·'}</i>`).join('')}</div><p>${escapeHTML(message)}</p></section>
       <button class="button button-navy full-button" data-go="roll">Roll to move</button>`, 'drills', 'speed');
     bind({ roll: () => {
       const roll = 1 + Math.floor(Math.random() * 6);
@@ -1482,7 +1485,7 @@ function boardRun() {
       render(`You rolled ${roll}. Landed on ${APP_CATS[c]}.`);
       later(() => ask(pick(bankPool((q) => q.c === c)), { title: 'Board Run', time: 15, source: 'Board Run', active: 'drills', done: (correct) => {
         if (correct) wedges.add(c);
-        if (wedges.size === APP_CATS.length) return resultScreen('Board Run complete', `<div class="result-number">${APP_CATS.length}/${APP_CATS.length}</div><p>category badges · ${turns} turns</p>`, boardRun, 'drills');
+        if (wedges.size === APP_CATS.length) return resultScreen('Board Run complete', `<div class="result-number">${APP_CATS.length}/${APP_CATS.length}</div><p>category badges · ${turns} turns</p>`, boardRun, 'drills', true);
         render(correct ? `${APP_CATS[c]} badge earned.` : 'Not this time. Roll again.');
       } }), 450);
     } });
@@ -1544,7 +1547,7 @@ function accuracy() {
   const leakMisses = leak ? savedMisses.filter((item) => item.c === leak.categoryIndex).length : 0;
   const leakName = leak ? APP_CATS[leak.categoryIndex] : 'your weak spots';
   const leakDiagnosis = leak ? diagnoseLeak(leak.categoryIndex, savedMisses) : 'Finish a few questions to see where your recall needs work.';
-  const categoryBars = rows.map((row) => `<button class="accuracy-row" data-go="category" data-arg="${row.categoryIndex}"><span class="accuracy-row-main"><span class="accuracy-heading"><b class="${leak?.categoryIndex === row.categoryIndex ? 'leak-label' : ''}">${escapeHTML(APP_CATS[row.categoryIndex])}</b><span>${row.known ? `${row.accuracy}%` : '—'}</span></span><span class="accuracy-track"><i class="${leak?.categoryIndex === row.categoryIndex ? 'leak-fill' : ''}" style="width:${row.accuracy}%"></i></span></span><span class="accuracy-chevron">›</span></button>`).join('');
+  const categoryBars = rows.map((row) => `<button class="accuracy-row cat-${row.categoryIndex}" data-go="category" data-arg="${row.categoryIndex}"><span class="accuracy-row-main"><span class="accuracy-heading"><b class="${leak?.categoryIndex === row.categoryIndex ? 'leak-label' : ''}">${escapeHTML(APP_CATS[row.categoryIndex])}</b><span>${row.known ? `${row.accuracy}%` : '—'}</span></span><span class="accuracy-track"><i class="${leak?.categoryIndex === row.categoryIndex ? 'leak-fill' : ''}" style="width:${row.accuracy}%"></i></span></span><span class="accuracy-chevron">›</span></button>`).join('');
   const reviewText = leak?.categoryIndex === 3 ? `Review ${leakMisses} Literature misses (flashcards) ›` : leakMisses ? `Review ${leakMisses} ${leakName} misses (flashcards) ›` : 'Open Miss Deck ›';
   const sprintText = leak?.categoryIndex === 3 ? 'Pavlov Sprint: Literature — 4-second clues' : `Pavlov Sprint: ${leakName} — 4-second clues`;
   show(`${screenHeader('Accuracy', `Your weakest subjects · last ${attempts} answers`, 'profile')}
@@ -1561,7 +1564,7 @@ function drills() {
   const missDueToday = allMisses().filter((item) => item.nextAt <= dayEnd()).length;
   const funFactCount = BANK.filter((q) => q.c === CATS.length).length;
   const items = [
-    ['Solo Quiz', `Timed or your own pace · ${BANK.length - funFactCount} bank Qs + ${funFactCount} Fun Facts`, 'Questions by category, at your speed.', 'match', () => solo('')],
+    ['Solo Quiz', 'Timed or your own pace', `${BANK.length - funFactCount} bank Qs + ${funFactCount} Fun Facts · Questions by category, at your speed.`, 'match', () => solo('')],
     ['Mixed Run', 'All categories · shuffled', 'Questions from every category, shuffled — no picking just one subject.', 'globe', () => mixedRun()],
     ['Pavlov Sprint', '5 min round', 'One fast clue, 4 seconds to answer — train instant recall.', 'drills', pavlov],
     ['Buzzer Trainer', buzzerBestMs === null ? `${BUZZER_CLUES.length} clues · No runs yet` : `${BUZZER_CLUES.length} clues · Best ${buzzerBestMs} ms`, 'Buzz as soon as you know it — wrong buzzes lose the clue.', 'timer', buzzer],
@@ -1572,7 +1575,7 @@ function drills() {
     const questions = BANK.filter((q) => q.c === ci);
     const completed = questions.filter((q) => completionIds.has(q.id)).length;
     const glyph = ['globe', 'history', 'flask', 'literature', 'arts', 'sports', 'match', 'spark'][ci];
-    return `<button class="course-row" data-go="category" data-arg="${ci}"><span class="course-row-icon">${icon(glyph, 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${questions.length ? completed / questions.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${questions.length} Qs</span></button>`;
+    return `<button class="course-row cat-${ci}" data-go="category" data-arg="${ci}"><span class="course-row-icon cat-${ci}">${icon(glyph, 22)}</span><span class="course-row-main"><b>${name}</b><span class="course-progress"><i style="width:${questions.length ? completed / questions.length * 100 : 0}%"></i></span></span><span class="course-fraction">${completed}/${questions.length} Qs</span></button>`;
   }).join('');
   show(`${screenHeader('Drills', 'Pick a practice round')}
     <p class="mode-description">Short rounds that make the facts stick. Every one says what it does — tap one and go.</p>
