@@ -1559,8 +1559,9 @@ function accuracy() {
 function drills() {
   const buzzerBestMs = store.buzzerStats.bestMs;
   const missDueToday = allMisses().filter((item) => item.nextAt <= dayEnd()).length;
+  const funFactCount = BANK.filter((q) => q.c === CATS.length).length;
   const items = [
-    ['Solo Quiz', `Timed or your own pace · ${CORE_BANK.length} bank Qs + ${BANK.length - CORE_BANK.length} Fun Facts`, 'Questions by category, at your speed.', 'match', () => solo('')],
+    ['Solo Quiz', `Timed or your own pace · ${BANK.length - funFactCount} bank Qs + ${funFactCount} Fun Facts`, 'Questions by category, at your speed.', 'match', () => solo('')],
     ['Mixed Run', 'All categories · shuffled', 'Questions from every category, shuffled — no picking just one subject.', 'globe', () => mixedRun()],
     ['Pavlov Sprint', '5 min round', 'One fast clue, 4 seconds to answer — train instant recall.', 'drills', pavlov],
     ['Buzzer Trainer', buzzerBestMs === null ? `${BUZZER_CLUES.length} clues · No runs yet` : `${BUZZER_CLUES.length} clues · Best ${buzzerBestMs} ms`, 'Buzz as soon as you know it — wrong buzzes lose the clue.', 'timer', buzzer],

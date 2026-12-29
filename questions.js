@@ -1,7 +1,7 @@
 /*
  TEMPLATE NOTES — question data format
  Each entry: [category, level, form, prompt, answer, wrong1, wrong2, wrong3]
-   category: 0 Geography, 1 History, 2 Science, 3 Literature, 4 Arts, 5 Sports, 6 Pop Culture
+   category: 0 Geography, 1 History, 2 Science, 3 Literature, 4 Arts, 5 Sports, 6 Pop Culture, 7 Fun Facts (main.js assigns 7 to the fun-facts.js rows; a bank row may also carry 7)
    level: 0 Junior, 1 High School, 2 College, 3 Trivia PhD
    form: "Q" straight question, "P" Pavlov trigger, "B" before-and-after, "C" common bond
  To grow the bank, append rows. Points = (level + 1) * 200.
@@ -117,7 +117,7 @@ const RAW = [
   [5, 0, 'Q', 'How many innings are in a regulation baseball game?', '9', '7', '8', '10'],
   [5, 0, 'Q', 'Fill the blank: A marathon covers about ____ miles.', '26.2', '13.1', '20', '31.1'],
   [5, 1, 'Q', 'Who has won the most Olympic medals of all time?', 'Michael Phelps', 'Usain Bolt', 'Simone Biles', 'Larisa Latynina'],
-  [5, 1, 'C', "What do the terms 'checkmate', 'stalemate', and 'castling' share?", 'They are chess terms', 'They are fencing terms', 'They are poker terms', 'They are sailing terms'],
+  [7, 1, 'C', "What do the terms 'checkmate', 'stalemate', and 'castling' share?", 'They are chess terms', 'They are fencing terms', 'They are poker terms', 'They are sailing terms'],
   [5, 1, 'Q', 'Basketball was invented in 1891 by which physical education instructor?', 'James Naismith', 'William Morgan', 'Walter Camp', 'John Wooden'],
   [6, 1, 'B', "Connect these two meanings: Disney's first full-length animated feature film, and the fairy-tale heroine who lived with seven dwarfs.", 'Snow White', 'Cinderella', 'Sleeping Beauty', 'Rapunzel'],
   [5, 2, 'P', '“The Fastest Man Alive”', 'Usain Bolt', 'Carl Lewis', 'Jesse Owens', 'Noah Lyles'],
@@ -595,7 +595,7 @@ const RAW = [
   [4, 0, 'B', 'Connect these two meanings: how high or low a note sounds, and the black tar used to seal roofs.', 'Pitch', 'Tone', 'Sound', 'Tar'],
   [6, 0, 'Q', 'Who played Harry Potter in the eight \'Harry Potter\' films?', 'Daniel Radcliffe', 'Rupert Grint', 'Elijah Wood', 'Tom Felton'],
   [0, 0, 'C', 'What do Crete, Sicily, and Sardinia share?', 'They are islands in the Mediterranean Sea', 'They are islands in the Baltic Sea', 'They are peninsulas of Greece', 'They are volcanoes in Italy'],
-  [1, 0, 'Q', 'The Taj Mahal was built in which country?', 'India', 'Pakistan', 'Iran', 'Turkey'],
+  [1, 0, 'Q', 'Which Mughal emperor commissioned the construction of the Taj Mahal in 1632?', 'Shah Jahan', 'Akbar', 'Aurangzeb', 'Humayun'],
   [2, 0, 'C', 'What do rain, snow, and hail share?', 'They are forms of precipitation', 'They are clouds', 'They are winds', 'They are seasons'],
   [3, 0, 'Q', "Fill the blank: In 'The Hobbit', Bilbo Baggins lives in the ____.", 'Shire', 'Gondor', 'Rohan', 'Mordor'], // (BLANK),
   [4, 1, 'P', '“Les Demoiselles d\'Avignon”', 'Pablo Picasso', 'Georges Braque', 'Henri Matisse', 'Salvador Dalí'],
@@ -2108,7 +2108,7 @@ export const CANON_COURSES = [
         "answer": "Ciudad de la Paz",
         "date": "Capital city",
         "meta": "Geography",
-        "detail": "Ciudad de la Paz is the capital of Equatorial Guinea."
+        "detail": "Ciudad de la Paz (formerly Oyala) became the official capital of Equatorial Guinea, replacing the longtime former capital, Malabo."
       },
       {
         "id": "capital-54",
